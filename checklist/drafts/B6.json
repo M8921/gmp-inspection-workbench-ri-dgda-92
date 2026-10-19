@@ -1,0 +1,1187 @@
+{
+ "tag": "B6",
+ "items": [
+  {
+   "category": "Vaccine-OPV",
+   "item": "Does the product name of each OPV state the poliovirus serotype(s) it contains and whether the vaccine is a novel OPV (nOPV) or a Sabin OPV?",
+   "activity": 1,
+   "risk": "Minor",
+   "system": 4,
+   "elements": [
+    15
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    13
+   ],
+   "ref": {
+    "doc": "WHO TRS 1045, Annex 2",
+    "clause": "A.1.1",
+    "citation": "Paraphrase: the international name is poliomyelitis vaccine (oral, live, attenuated) and should include the serotype(s) contained and indicate whether the product is a novel OPV or a Sabin OPV; only vaccines meeting all the recommendations may use the name.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-OPV",
+   "item": "Does the establishment comply with the current WHO Global Action Plan for poliovirus containment (GAPIV) and the WHO guidelines for the safe production and quality control of poliomyelitis vaccines and its amendment?",
+   "activity": 2,
+   "risk": "Critical",
+   "system": 1,
+   "elements": [
+    1,
+    12
+   ],
+   "areas": [
+    1,
+    2
+   ],
+   "paths": [
+    4,
+    13
+   ],
+   "ref": {
+    "doc": "WHO TRS 1045, Annex 2",
+    "clause": "A.2",
+    "citation": "Paraphrase: in addition to WHO GMP for pharmaceutical and biological products, the establishment should comply with current global poliovirus containment recommendations, namely GAPIV, the WHO guidelines for safe production and quality control of poliomyelitis vaccines and its amendment.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-OPV",
+   "item": "Where additional cell bank characterization is required, have MCB or WCB cells been grown to or beyond the maximum in vitro age used for production and tested for retroviruses and for tumorigenicity in an animal system?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    14,
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 1045, Annex 2",
+    "clause": "A.3.1.1",
+    "citation": "Paraphrase: additional tests may include growing MCB or WCB cells to or beyond the maximum in vitro age for production and testing for retroviruses and tumorigenicity in an animal system.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-OPV",
+   "item": "Is the maximum number of passages or population doublings from the cell seed through MCB and WCB to the production passage defined by the manufacturer and approved by the NRA?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 3,
+   "elements": [
+    14,
+    4
+   ],
+   "areas": [
+    1,
+    2
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 1045, Annex 2",
+    "clause": "A.3.1.1",
+    "citation": "Paraphrase: the manufacturer should define the maximum number of passages or population doublings from cell seed through MCB and WCB to the production passage level, and the NRA should approve that limit; the WHO Vero reference cell bank 10-87 is considered a suitable cell seed.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-OPV",
+   "item": "Where validated molecular (NAT) assays replace cell-culture tests of bovine serum for bovine viruses, has the NRA approved the replacement, and is any gamma irradiation of serum recognized as non-sterilizing with resistant viruses considered?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 3,
+   "elements": [
+    14,
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 1045, Annex 2",
+    "clause": "A.3.1.3",
+    "citation": "Paraphrase: validated molecular tests for bovine viruses may replace cell culture tests of bovine sera where the NRA approves; gamma irradiation may inactivate potential contaminant viruses although some viruses are resistant.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-OPV",
+   "item": "Have the sequence heterogeneities across the entire genome of each OPV virus strain been determined by high-throughput sequencing (HTS) and documented as a reference for future seed characterization?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    15,
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 1045, Annex 2",
+    "clause": "A.3.2.1",
+    "citation": "Paraphrase: sequence heterogeneities across the entire genome of each OPV strain should be determined by HTS and documented to serve as a reference for characterization of future seed lots.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-OPV",
+   "item": "Where a sub-master seed lot is used, was it prepared by a single passage from the WHO (or qualified nOPV) master seed and characterized as extensively as the master seed before working seeds were made from it?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 6,
+   "elements": [
+    14,
+    16
+   ],
+   "areas": [
+    1,
+    2
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 1045, Annex 2",
+    "clause": "A.3.2.2",
+    "citation": "Paraphrase: a sub-master seed lot is prepared by a single passage from the master seed at a multiplicity of infection giving CPE in a suitable time, used where the WHO master seed supply is insufficient or derived from qualified nOPV master seeds, and must be characterized as extensively as the master seed.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-OPV",
+   "item": "Do all virus seed lots other than the WHO-supplied Sabin master seeds, including sub-master seeds derived from them, conform to the requirements for single harvests (A.4.3) and monovalent bulks (A.4.4.1-A.4.4.4), with their control cell cultures conforming to A.4.1?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    16,
+    17
+   ],
+   "areas": [
+    1,
+    2
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 1045, Annex 2",
+    "clause": "A.3.2.3",
+    "citation": "Paraphrase: WHO-supplied Sabin master seeds are well characterized; all other seed lots, including sub-masters derived from the WHO master seed, should be tested as described in this section and should conform to A.4.3 and A.4.4.1-A.4.4.4, and control cell cultures for seed production should conform to A.4.1.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-OPV",
+   "item": "Is the need to test seed lots for SV40 and other specific agents based on a documented risk assessment of the cell substrate and raw materials, with specific NAT assays for bovine polyomavirus, porcine parvovirus and porcine circovirus where indicated?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    1,
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 1045, Annex 2",
+    "clause": "A.3.2.3.1",
+    "citation": "Paraphrase: freedom from adventitious viruses and from detectable SV40 DNA should be shown by validated NAT; the need to test for SV40 and other agents should be based on a risk assessment of the cell substrate and raw materials, and where necessary bovine polyomavirus, porcine parvovirus and porcine circovirus should be screened by specific NAT assays, with sterility testing for bacteria, fungi and mycoplasmas always performed.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-OPV",
+   "item": "For nOPV, have the new working seed and at least three consecutive monovalent bulks derived from it been characterized by HTS, focusing on the regions modified relative to the Sabin parent, and confirming the absence of undesirable 5' UTR changes, particularly in domain V base pairing?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    16,
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 1045, Annex 2",
+    "clause": "A.3.2.3.2",
+    "citation": "Paraphrase: for nOPV, the seed and at least three consecutive monovalent bulks from each new working seed should be characterized by HTS with attention to regions modified relative to the Sabin parent, and HTS should confirm the absence of undesirable changes in the 5' UTR, particularly in domain V base pairing.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-OPV",
+   "item": "Is any HTS assay used for molecular consistency of seeds validated with appropriate standards, with acceptance criteria approved by the NRA and updated periodically?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    4,
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 1045, Annex 2",
+    "clause": "A.3.2.3.2",
+    "citation": "Paraphrase: new seed lots should be evaluated with a suitable test such as HTS meeting NRA-approved acceptance criteria; any HTS assay should be validated with appropriate standards and its acceptance criteria approved by the NRA and updated periodically.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-OPV",
+   "item": "For Sabin-derived seeds, is the neurovirulence test (MNVT or TgmNVT) performed per Appendix 2 and the WHO SOP by an NRA-approved method, and is full in vivo plus HTS characterization performed after any major process change?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    4,
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 1045, Annex 2",
+    "clause": "A.3.2.3.3",
+    "citation": "Paraphrase: new Sabin-derived seeds, except the WHO master seed, should be tested for neurovirulence by MNVT or TgmNVT per Appendix 2 and the WHO SOP using an NRA-approved method; where the TgmNVT is approved for batch release and the working seed is produced by the same process, the seed may be qualified by TgmNVT with supporting in vitro data alone, but major process changes require full characterization by an in vivo test and HTS.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-OPV",
+   "item": "For nOPV seeds, has the NRA approved the neurovirulence testing strategy (master and/or working seed) and the method (MNVT and/or TgmNVT), with testing per Appendix 2 and the applicable WHO SOP and acceptance limits derived from clinically safe batches?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    4,
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 1045, Annex 2",
+    "clause": "A.3.2.3.4",
+    "citation": "Paraphrase: nOPV seeds should be evaluated for neurovirulence; the NRA should approve the testing strategy (master and/or working seed) and the method (MNVT and/or TgmNVT) following Appendix 2 and the applicable WHO SOP; the current WHO MNVT reference preparation derived from a Sabin strain is suitable for nOPV; initial acceptance limits should be based on clinically safe batches that met in vivo criteria and refined with experience.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-OPV",
+   "item": "Where production uses bioreactors, have the size and treatment of the control cell sample been defined and approved by the NRA?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 6,
+   "elements": [
+    4,
+    16
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 1045, Annex 2",
+    "clause": "A.4.1",
+    "citation": "Paraphrase: control cells equal to at least 5% of the total, or 500 ml of cell suspension, or 1x10^8 cells should be set aside; where bioreactors are used the NRA should determine the sample size and its treatment.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-OPV",
+   "item": "Where specific validated assays (NAT or HTS) are used in place of cell-culture testing of control cell supernatants for selected viruses, is this validated and approved, and are samples held at -60 C or below if testing is delayed?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    4,
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 1045, Annex 2",
+    "clause": "A.4.1.3",
+    "citation": "Paraphrase: specific validated assays such as NAT or HTS may be used for selected viruses in the test of control cell supernatant fluids; if testing is not done immediately samples should be stored at -60 C or below.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-OPV",
+   "item": "For nOPV, have the incubation temperature range and the maximum interval between inoculation and harvest been established and validated for the strain (rather than applying the Sabin 33-35 C / 96 hour limits)?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 6,
+   "elements": [
+    4,
+    16
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 1045, Annex 2",
+    "clause": "A.4.3.1",
+    "citation": "Paraphrase: inoculated and control cultures should be held at a fixed validated temperature, for example 33-35 C for Sabin strains, controlled within about 0.5 C; nOPV may require a different validated range, and Sabin virus should be harvested no later than 96 hours after inoculation with similar limits set for nOPV.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-OPV",
+   "item": "Where single harvests are pooled before all their test results are available, is the earlier pooling justified and is there a procedure to discard the monovalent bulk if any pooled harvest subsequently fails?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 6,
+   "elements": [
+    1,
+    16
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 1045, Annex 2",
+    "clause": "A.4.3.1",
+    "citation": "Paraphrase: each single harvest should be kept identifiable and separate until all test results are available; if harvests are pooled earlier this should be justified and a procedure should exist to discard the monovalent bulk if any of the pooled harvests fails.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-OPV",
+   "item": "Where broad molecular detection methods (degenerate or random-primer NAT, HTS) supplement or replace cell-culture adventitious agent testing of neutralized single harvests, are they validated and NRA-approved, and is any incubation below 35-37 C justified and validated?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    4,
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 1045, Annex 2",
+    "clause": "A.4.3.3.3",
+    "citation": "Paraphrase: broad molecular detection methods such as degenerate NAT, random-primer NAT or HTS may supplement or replace the tests after validation and NRA approval; incubation is at 35-37 C for at least 14 days, with lower temperatures allowed only if justified and validated.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-OPV",
+   "item": "Is each monovalent bulk prepared by pooling single harvests of the same serotype into a single vessel and filtering to remove cell debris, with further purification applied where the NRA requires it for continuous cell line harvests?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 6,
+   "elements": [
+    16
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 1045, Annex 2",
+    "clause": "A.4.4.1",
+    "citation": "Paraphrase: single harvests of the same serotype are pooled into one vessel and filtered to remove cell debris; the NRA may require further purification of harvests from continuous cell lines, which is not required for human diploid or primary monkey kidney cell harvests.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-OPV",
+   "item": "Is each filtered monovalent bulk compared against the seed lot or a reference virus to confirm that the virus has not changed during the production culture?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    16,
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 1045, Annex 2",
+    "clause": "A.4.4.7",
+    "citation": "Paraphrase: tests to monitor virus molecular characteristics compare the filtered monovalent bulk with the seed lot or a reference virus to confirm that the virus has not changed during the production culture.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-OPV",
+   "item": "For nOPV monovalent bulks, is a suitable test such as whole-genome HTS used instead of MAPREC, and is any non-radioactive MAPREC method introduced only after validation and NRA approval?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    4,
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 1045, Annex 2",
+    "clause": "A.4.4.7.1.1",
+    "citation": "Paraphrase: MAPREC applies to all three Sabin OPV serotypes while nOPV should instead use a suitable test such as whole-genome HTS; non-radioactive MAPREC methods may be introduced after validation and NRA approval.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-OPV",
+   "item": "Where HTS replaces MAPREC for monovalent bulk release, has equivalent or better sensitivity been demonstrated, validated and approved by the NRA, with suitable reference materials in place?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    4,
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 1045, Annex 2",
+    "clause": "A.4.4.7.1.2",
+    "citation": "Paraphrase: HTS may replace MAPREC if it is shown to have equivalent or better sensitivity, after validation and NRA approval; existing MAPREC reference materials may be useful or new ones may be needed.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-OPV",
+   "item": "Where the in vivo neurovirulence test for Sabin OPV monovalent bulks is omitted, has manufacturing consistency been established from both in vivo and whole-genome HTS results with NRA agreement, and is the TgmNVT's validated scope for the strain in use documented?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    4,
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 1045, Annex 2",
+    "clause": "A.4.4.7.2",
+    "citation": "Paraphrase: the in vivo neurovirulence test may be omitted once manufacturing consistency is established through both in vivo and whole-genome HTS results; the WHO TgmNVT SOP is validated for Behringwerke SO-derived type 1 and 2 and RSO type 3 seeds, and derivative strains carrying additional mutations may require further validation.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-OPV",
+   "item": "For nOPV, are only monovalent bulks meeting the criteria of a validated HTS assay used to formulate final product, with mutation limits at variable positions based on bulks shown safe and immunogenic in clinical studies or passing an in vivo test?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    16,
+    17
+   ],
+   "areas": [
+    1,
+    2
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 1045, Annex 2",
+    "clause": "A.4.4.7.3",
+    "citation": "Paraphrase: once the NRA is satisfied that attenuation is genetically stable the in vivo MNVT may be omitted for routine nOPV control; only bulks meeting a validated HTS assay's criteria may be used to formulate final product, and mutation limits at variable positions should be based on bulks shown safe and immunogenic in clinical studies or that passed an in vivo test.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-OPV",
+   "item": "If mutations appear at new genome positions in an nOPV bulk, is a documented risk assessment performed and an in vivo neurovirulence test run where the assessment requires it, with HTS criteria updated periodically with NRA approval?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    1,
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 1045, Annex 2",
+    "clause": "A.4.4.7.3",
+    "citation": "Paraphrase: if mutations appear at new positions a risk assessment should be performed and an in vivo test run if the assessment requires it; HTS acceptance criteria should be updated periodically on the basis of manufacturing experience with NRA approval.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-OPV",
+   "item": "Does each final bulk contain only serotypes of the same strain type (all Sabin or all nOPV), with no mixing of Sabin and nOPV strains?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 6,
+   "elements": [
+    16
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    4,
+    13
+   ],
+   "ref": {
+    "doc": "WHO TRS 1045, Annex 2",
+    "clause": "A.4.5",
+    "citation": "Paraphrase: the final bulk may contain one or more serotypes, all of which should be of the same strain type, either Sabin or nOPV.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-OPV",
+   "item": "Is any final filtration step before filling defined, and are the storage conditions, shipping conditions and shelf-life of the filled product supported by stability data and approved by the NRA?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 6,
+   "elements": [
+    4,
+    16
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    13
+   ],
+   "ref": {
+    "doc": "WHO TRS 1045, Annex 2",
+    "clause": "A.5",
+    "citation": "Paraphrase: WHO GMP principles apply to filling; single- and multi-dose containers are permitted; a final filtration step may be included just before filling; storage conditions, shipping conditions and shelf-life must be supported by stability data and approved by the NRA.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-OPV",
+   "item": "Are final lot specifications supported by the quality attributes of clinical lots shown to be safe and sufficiently immunogenic, and approved by the NRA?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 5,
+   "elements": [
+    1,
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    13
+   ],
+   "ref": {
+    "doc": "WHO TRS 1045, Annex 2",
+    "clause": "A.6",
+    "citation": "Paraphrase: samples are taken from each final lot and tested on labelled final containers by NRA-approved validated methods; specifications should be supported by the quality attributes of clinical lots shown to be safe and sufficiently immunogenic and approved by the NRA.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-OPV",
+   "item": "Is an upper potency limit set to ensure lot-to-lot consistency (e.g. mean CCID50 plus 3 standard deviations, informed by human safety data) and approved by the NRA, with nOPV potency specifications based on lots that induced adequate protective immunity in clinical trials?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    1,
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    13
+   ],
+   "ref": {
+    "doc": "WHO TRS 1045, Annex 2",
+    "clause": "A.6.6",
+    "citation": "Paraphrase: manufacturers may set an upper potency limit to ensure lot-to-lot consistency, for example mean CCID50 plus 3 standard deviations, subject to NRA approval and using available human safety data; nOPV potency specifications should be based on lots that induced adequate protective immunity in clinical trials.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-OPV",
+   "item": "Is thermal stability tested on three final containers per lot after 48 h at 37 C, with exposed and unexposed containers titrated together against a validated reference, within the approved limit (0.5 log10 for Sabin tOPV, 0.6 where accepted for mOPV/bOPV)?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    4,
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    13
+   ],
+   "ref": {
+    "doc": "WHO TRS 1045, Annex 2",
+    "clause": "A.6.7",
+    "citation": "Paraphrase: three final containers per final lot are incubated at 37 C for 48 hours and virus content in exposed and unexposed containers measured at the same time against a validated reference; loss must be within the NRA-approved limit, no more than 0.5 log10 CCID50 per human dose for Sabin tOPV, with 0.6 log10 accepted by NRAs and WHO prequalification for some mOPV and bOPV formulations; a suitable validated thermal stability test must still be established for nOPV.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-OPV",
+   "item": "Where routine lot-release testing for residual antibiotics has been omitted, is this justified by demonstrated production consistency and agreed by the NRA?",
+   "activity": 1,
+   "risk": "Others",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    13
+   ],
+   "ref": {
+    "doc": "WHO TRS 1045, Annex 2",
+    "clause": "A.6.8",
+    "citation": "Paraphrase: if antibiotics are used in production the residual content should be measured and kept within NRA-approved limits; routine lot-release testing may be omitted once the NRA is satisfied that production is consistent.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-OPV",
+   "item": "Are shelf-life and intermediate hold times set from real-time, real-condition stability studies approved by the NRA, including the WHO guidelines on extended controlled temperature conditions where applicable, and is post-licensure stability monitored under an NRA-approved programme?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 5,
+   "elements": [
+    1,
+    15
+   ],
+   "areas": [
+    2,
+    3
+   ],
+   "paths": [
+    13
+   ],
+   "ref": {
+    "doc": "WHO TRS 1045, Annex 2",
+    "clause": "A.11.1",
+    "citation": "Paraphrase: stability testing should follow the WHO stability evaluation guidelines and the guidelines for extended controlled temperature conditions; shelf-life and intermediate hold times should be set from real-time real-condition studies approved by the NRA, accelerated testing is optional, and stability should be monitored after licensure under an NRA-approved programme.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-OPV",
+   "item": "Where potency loss occurs during permitted storage (e.g. 6 months at 2-8 C), is a higher potency release limit applied so that lots still meet the minimum titre at the end of shelf-life?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    1,
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    13
+   ],
+   "ref": {
+    "doc": "WHO TRS 1045, Annex 2",
+    "clause": "A.11.1",
+    "citation": "Paraphrase: the formulation should minimize potency loss; if loss occurs, for example at 2-8 C for 6 months, a higher potency limit should be set at release so that lots still meet the minimum at the end of shelf-life.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-OPV",
+   "item": "For stockpiled material, are real-time stability studies run on monovalent bulks at -40 C or below, or on finished mono-, bi- or trivalent vaccine at -20 C?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 5,
+   "elements": [
+    15
+   ],
+   "areas": [
+    2,
+    4
+   ],
+   "paths": [
+    4,
+    13
+   ],
+   "ref": {
+    "doc": "WHO TRS 1045, Annex 2",
+    "clause": "A.11.1",
+    "citation": "Paraphrase: for stockpiling, real-time stability studies should be run on monovalent bulks held at -40 C or below, or on finished mono-, bi- or trivalent vaccines held at -20 C.",
+    "verbatim": false
+   },
+   "old_ids": []
+  }
+ ],
+ "crosswalk": [],
+ "recite": [
+  {
+   "code": "Vaccine-OPV 001",
+   "item": "Are all persons in OPV production areas healthy, regularly examined and immune to poliomyelitis, and are monkey-quarters staff screened for tuberculosis?",
+   "new_clause": "A.2",
+   "citation": "Paraphrase: staff should be healthy and medically examined at regular intervals, steps should be taken to ensure everyone in production areas is immune to poliomyelitis, and staff working in monkey quarters should be screened for tuberculosis.",
+   "status": "same"
+  },
+  {
+   "code": "Vaccine-OPV 002",
+   "item": "Does the establishment comply with current WHO global poliovirus containment recommendations, and is only one cell type introduced or handled in the production area at any one time?",
+   "new_clause": "A.2",
+   "citation": "Paraphrase: the establishment should comply with current global poliovirus containment recommendations, now specified as GAPIV, the WHO guidelines for safe production and quality control of poliomyelitis vaccines and its amendment; the single-cell-type statement is not repeated in A.2 of the revision.",
+   "status": "changed: containment reference now explicit (GAPIV + safe-production guidelines and amendment); one-cell-type-at-a-time no longer stated in A.2"
+  },
+  {
+   "code": "Vaccine-OPV 003",
+   "item": "Are cell banks used within NRA-approved maximum passage levels and shown free of adventitious agents, and are serum and trypsin tested free of bacteria, fungi, mycoplasmas and viruses, with no human serum or beta-lactam antibiotics used?",
+   "new_clause": "A.3.1.1; A.3.1.3",
+   "citation": "Paraphrase: a cell bank system with NRA-approved maximum passage/population doubling limits and banks free of relevant adventitious agents; serum and bovine/porcine trypsin tested free of bacteria, fungi, mycoplasmas and infectious viruses; human serum not used; penicillin and other beta-lactams not used at any stage.",
+   "status": "same"
+  },
+  {
+   "code": "Vaccine-OPV 004",
+   "item": "Is OPV produced under an NRA-approved seed lot system with unpurified seed lots stored in dedicated, monitored freezers at or below -60 C?",
+   "new_clause": "A.3.2.2",
+   "citation": "Paraphrase: production should be based on a seed lot system, seed lots should not be purified, each working seed prepared by a single NRA-approved passage, and master, sub-master and working seeds stored per WHO GMP for biological products, e.g. in temperature-monitored freezers at -60 C or below.",
+   "status": "changed: sub-master seed lot now part of the seed lot system"
+  },
+  {
+   "code": "Vaccine-OPV 005",
+   "item": "Are control cell cultures (at least 5% / 500 ml / 1E8 cells) set aside, incubated at least two weeks and tested for haemadsorbing viruses and in a second indicator cell line, with the test invalid if more than 20% are discarded?",
+   "new_clause": "A.4.1; A.4.1.1-A.4.1.3",
+   "citation": "Paraphrase: control cells of at least 5% of total, or 500 ml, or 1x10^8 cells set aside, treated as production cultures but uninoculated, incubated at least 2 weeks, tested for haemadsorbing viruses and in indicator cell lines; no more than 20% of cultures may be discarded for validity.",
+   "status": "changed: for bioreactors the NRA determines sample size and treatment; validated NAT/HTS may be used for selected viruses"
+  },
+  {
+   "code": "Vaccine-OPV 006",
+   "item": "Is virus growth incubated at 33-35 C (varying by no more than 0.5 C) with harvest not later than four days after inoculation, and is each single harvest tested for identity, adventitious agents, sterility, mycoplasma and mycobacteria?",
+   "new_clause": "A.4.3.1; A.4.3.3.1-A.4.3.3.5",
+   "citation": "Paraphrase: cultures held at a fixed validated temperature, e.g. 33-35 C for Sabin strains controlled within about 0.5 C, Sabin harvest no later than 96 hours after inoculation; each single harvest tested for identity, virus content, adventitious agents, bacterial/fungal/mycoplasma sterility and mycobacteria.",
+   "status": "changed: temperature range and harvest interval now strain-specific and validated; nOPV may need a different validated range and its own harvest limit"
+  },
+  {
+   "code": "Vaccine-OPV 007",
+   "item": "Is MAPREC fully validated and applied to each monovalent bulk (type 3 rejected if mutant content exceeds 1.0%), with only MAPREC-passing bulks proceeding to an NRA-approved neurovirulence test?",
+   "new_clause": "A.4.4.7.1.1; A.4.4.7.2",
+   "citation": "Paraphrase: MAPREC applies to all three Sabin serotypes, must be fully validated per the WHO SOP, type 3 (472-C) batches rejected above 1.0% normalized to the international standard, failing bulks not used and the process evaluated with the NRA, passing bulks proceeding to in vivo neurovirulence testing.",
+   "status": "changed: nOPV uses whole-genome HTS instead of MAPREC; HTS may replace MAPREC for Sabin OPV after validation; in vivo test may be omitted once consistency is shown by in vivo plus HTS data"
+  },
+  {
+   "code": "Vaccine-OPV 008",
+   "item": "Is each OPV final lot tested for thermal stability (loss not greater than 0.5 log10 after 48 h at 37 C for tOPV) in addition to potency on at least three containers?",
+   "new_clause": "A.6.6; A.6.7",
+   "citation": "Paraphrase: potency on at least three randomly selected containers titrated individually in a single assay against a reference; thermal stability on three final containers after 48 hours at 37 C with loss not more than 0.5 log10 CCID50 per human dose for Sabin tOPV.",
+   "status": "changed: 0.6 log10 limit accepted for some mOPV/bOPV formulations; a validated thermal stability test still to be established for nOPV; upper potency limit may be set"
+  },
+  {
+   "code": "Vaccine-OPV 009",
+   "item": "Has stability been demonstrated on at least three consecutive final lots, with shelf-life assigned to in-process materials and stockpiled monovalent bulks tested in real time at the storage temperature?",
+   "new_clause": "A.11.1",
+   "citation": "Paraphrase: stability to expiry at the recommended storage temperature should be demonstrated on at least three consecutive final lots, hold times for intermediates set from real-time studies, and stockpiled monovalent bulks studied in real time at -40 C or below (finished vaccine at -20 C).",
+   "status": "changed: stockpile study temperatures now specified; ECTC guidelines and post-licensure stability monitoring added"
+  },
+  {
+   "code": "Vaccine-OPV 010",
+   "item": "Are OPV lots kept continuously frozen below -20 C before release, with any 2-8 C storage not exceeding six months in total and freeze-thaw effects validated?",
+   "new_clause": "A.11.2",
+   "citation": "Paraphrase: before release final containers are kept at a temperature minimizing potency loss, e.g. frozen below -20 C; OPV may be held at 2-8 C for up to 6 months during shipping and field distribution; manufacturers must study thaw/refreeze temperatures and the maximum number of freeze-thaw cycles.",
+   "status": "same"
+  },
+  {
+   "code": "",
+   "item": "Are all WCB containers treated identically and, once removed from storage, never returned to the cell bank stock?",
+   "new_clause": "A.3.2.2 / cell bank sections",
+   "citation": "Paraphrase: cell bank handling under the WHO recommendations for animal cell substrates applies; the once-removed-never-returned statement is not restated in Part A of the revision.",
+   "status": "changed: not restated in TRS 1045 Annex 2 Part A; governed by the referenced WHO cell substrate recommendations"
+  },
+  {
+   "code": "",
+   "item": "Are NRA-approved identity tests performed on the MCB and WCB (WCB identified by e.g. biochemical, immunological or genetic markers)?",
+   "new_clause": "A.3.1.2",
+   "citation": "Paraphrase: identity tests on the MCB and WCBs should follow the WHO cell culture/cell bank characterization recommendations using biochemical, immunological, cytogenetic marker or DNA fingerprinting/sequencing methods, approved by the NRA.",
+   "status": "same"
+  },
+  {
+   "code": "",
+   "item": "Are the sources of animal-derived culture medium components (serum, trypsin, albumin) approved and compliant with WHO TSE guidelines, with irradiation or other treatment of reagents validated so biological properties are retained?",
+   "new_clause": "A.3.1.3",
+   "citation": "Paraphrase: sources of animal components should be NRA-approved and comply with WHO TSE guidelines; if trypsin is irradiated the dose should be reproducible, validated and NRA-approved, and irradiation is not a sterilizing process.",
+   "status": "same"
+  },
+  {
+   "code": "",
+   "item": "Are the poliovirus production strains identified by historical records covering origin and subsequent manipulation, and are only NRA-approved strains used?",
+   "new_clause": "A.3.2.1",
+   "citation": "Paraphrase: strains identified by historical records of origin, subsequent manipulation or passage and any recombinant DNA steps; only NRA-approved strains used.",
+   "status": "changed: whole-genome sequence heterogeneity by HTS must now be documented as reference, and recombinant DNA steps recorded (nOPV)"
+  },
+  {
+   "code": "",
+   "item": "Are virus seed lots unpurified and prepared by a single passage from the strain/master seed lot as defined for the approved seed lot system?",
+   "new_clause": "A.3.2.2",
+   "citation": "Paraphrase: seed lots should not be purified and each working seed lot should be prepared by a single passage from the master or sub-master seed lot at an NRA-approved method and passage level.",
+   "status": "same"
+  },
+  {
+   "code": "",
+   "item": "Have master, submaster and working seed lots been shown free of detectable extraneous viruses and SV40 DNA, with the sensitivity of the PCR assays established?",
+   "new_clause": "A.3.2.3.1",
+   "citation": "Paraphrase: seed lots should be free from detectable adventitious viruses and detectable SV40 DNA where applicable, shown by validated NAT, with the need to test based on a risk assessment of substrate and raw materials.",
+   "status": "changed: risk-assessment basis and added NAT screens (bovine polyomavirus, porcine parvovirus, porcine circovirus)"
+  },
+  {
+   "code": "",
+   "item": "Are seed viruses tested by MAPREC or temperature-sensitivity (rct40) assays, with at least three consecutive monovalent bulks from a new seed meeting the in vitro criteria?",
+   "new_clause": "A.3.2.3.2",
+   "citation": "Paraphrase: new seed lots should be evaluated by a suitable test such as HTS meeting NRA-approved criteria; Sabin-derived seeds may instead be evaluated by MAPREC per A.4.4.7.1, and at least three consecutive monovalent bulks from each new seed should meet the in vitro criteria.",
+   "status": "changed: rct40 test removed from the recommendations; HTS now the preferred in vitro method"
+  },
+  {
+   "code": "",
+   "item": "Has each new working seed been evaluated for neurovirulence in an NRA-approved test (nonhuman primate test per Appendix 2 or TgmNVT) meeting the acceptance criteria of A.4.4.7.2?",
+   "new_clause": "A.3.2.3.3",
+   "citation": "Paraphrase: new Sabin-derived seeds should be tested for neurovirulence by MNVT or TgmNVT per Appendix 2 and the WHO SOP, and the working seed and at least three consecutive monovalent bulks from it should meet the criteria of A.4.4.7.2.",
+   "status": "changed: clause renumbered; TgmNVT-only qualification allowed where TgmNVT is approved for release and process unchanged; separate nOPV clause A.3.2.3.4 added"
+  },
+  {
+   "code": "",
+   "item": "Where genotype characterization (e.g. sequencing) of seeds is used, are the methods scientifically validated and approved?",
+   "new_clause": "A.3.2.3.2",
+   "citation": "Paraphrase: genotypic characterization is now a defined expectation, with HTS validated against appropriate standards and NRA-approved, periodically updated acceptance criteria.",
+   "status": "changed: from an optional method to an expected, validated HTS-based characterization"
+  },
+  {
+   "code": "",
+   "item": "Are control-cell haemadsorption tests (25% of cultures; guinea-pig red cells stored <=7 days at 2-8 C; readings at 2-8 C and 20-25 C) and indicator cell tests (10 ml pooled fluid, >=1:4 dilution, 35-37 C for >=14 days) performed as specified?",
+   "new_clause": "A.4.1.2; A.4.1.3",
+   "citation": "Paraphrase: at least 25% of control cells tested with guinea-pig red cells stored up to 7 days at 2-8 C, read after 30 min at 2-8 C then 30 min at 20-25 C; 10 ml of pooled supernatant in a different cell batch and a second indicator line, diluted no more than 1 in 4, incubated 35-37 C for at least 14 days.",
+   "status": "same"
+  },
+  {
+   "code": "",
+   "item": "Are the control cells identified at production level by NRA-approved identity tests?",
+   "new_clause": "A.4.1.4",
+   "citation": "Paraphrase: control cells identified by NRA-approved methods such as isoenzyme analysis, immunological or cytogenetic tests, or DNA fingerprinting/sequencing.",
+   "status": "same"
+  },
+  {
+   "code": "",
+   "item": "Is each production culture examined for degeneration on the day of inoculation, with cultures showing adventitious agents not used, and serum-containing medium washed out and replaced with serum-free maintenance medium?",
+   "new_clause": "A.4.2.1",
+   "citation": "Paraphrase: each culture examined on the day of inoculation for degeneration, cultures showing adventitious agents discarded, and serum-containing medium removed, cells washed and replaced with serum-free maintenance medium.",
+   "status": "same"
+  },
+  {
+   "code": "",
+   "item": "Is each single harvest kept identifiable and separate until all its test results have been obtained?",
+   "new_clause": "A.4.3.1",
+   "citation": "Paraphrase: each single harvest kept identifiable and separate until all control cell and single harvest test results are available.",
+   "status": "changed: earlier pooling now permitted if justified with a procedure to discard the monovalent bulk on any harvest failure"
+  },
+  {
+   "code": "",
+   "item": "Are single harvests and monovalent bulks sampled immediately, with samples for delayed tests held at <=-60 C and subjected to no more than one freeze-thaw cycle?",
+   "new_clause": "A.4.3.2; A.4.4.2",
+   "citation": "Paraphrase: samples taken immediately at harvest and at bulk preparation; if adventitious agent testing is not immediate, store at -60 C or below with no more than one freeze-thaw cycle.",
+   "status": "same"
+  },
+  {
+   "code": "",
+   "item": "Are neutralized single harvests tested for adventitious agents (>=10 ml per harvest, total >=50 ml or 500 doses) using non-human, non-monkey antiserum, in human cells and another sensitive system for >=14 days, with any harvest showing CPE discarded?",
+   "new_clause": "A.4.3.3.3",
+   "citation": "Paraphrase: at least 10 ml per harvest tested and at least 50 ml or 500 final doses withheld; non-human, non-monkey antisera; tested in human cells and at least one other sensitive system at 35-37 C for at least 14 days; harvest discarded on cytopathic change.",
+   "status": "changed: broad molecular methods (degenerate/random-primer NAT, HTS) may supplement or replace after validation; lower incubation temperature allowed if justified"
+  },
+  {
+   "code": "",
+   "item": "Are identity tests on single harvests, monovalent bulks and each final lot performed by immunological assay or validated molecular method, with antisera checked for monospecificity against homotypic and heterotypic viruses?",
+   "new_clause": "A.4.3.3.1; A.4.4.3; A.6.4",
+   "citation": "Paraphrase: identity by NRA-approved immunological assay or validated molecular method distinguishing the production seed from other polioviruses handled on site and the three serotypes, with monospecific sera checked against homotypic and heterotypic viruses.",
+   "status": "same"
+  },
+  {
+   "code": "",
+   "item": "Are virus titres of harvests and monovalent bulks determined against a reference preparation, with the bulk titre used to set neurovirulence test dose and final bulk formulation by approved procedures?",
+   "new_clause": "A.4.3.3.2; A.4.4.4",
+   "citation": "Paraphrase: virus titre per ml determined in cell culture against a reference preparation and meeting the NRA-approved specification; the bulk titre determines the neurovirulence test quantity and final bulk formulation.",
+   "status": "same"
+  },
+  {
+   "code": "",
+   "item": "Where MAPREC is applied to single harvests, are its acceptance and rejection criteria updated periodically and approved?",
+   "new_clause": "A.4.3.3.6",
+   "citation": "Paraphrase: producers may monitor molecular characteristics of single harvests or monovalent bulks using the in vitro tests of A.3.2.3.2 to support demonstrated manufacturing consistency.",
+   "status": "changed: cross-reference is now to the HTS/MAPREC in vitro tests of A.3.2.3.2 rather than MAPREC alone"
+  },
+  {
+   "code": "",
+   "item": "Is the monovalent bulk prepared by filtration through a filter able to retain cell debris, with further purification applied where required for continuous cell line harvests?",
+   "new_clause": "A.4.4.1",
+   "citation": "Paraphrase: single harvests of the same serotype pooled and filtered to remove cell debris, with further purification required by the NRA for continuous cell line harvests only.",
+   "status": "same"
+  },
+  {
+   "code": "",
+   "item": "Is each monovalent bulk tested for bacterial and fungal sterility and freedom from mycobacteria, with molecular assays replacing culture only after validation and approval?",
+   "new_clause": "A.4.4.5; A.4.4.6",
+   "citation": "Paraphrase: each monovalent bulk tested for bacterial and fungal sterility per the WHO sterility requirements and shown free of mycobacteria by an NRA-approved method, with NAT replacing culture only after validation and NRA agreement.",
+   "status": "same"
+  },
+  {
+   "code": "",
+   "item": "Are MAPREC results trended with manufacturer- and working-seed-specific warning (e.g. +/-2 SD) and rejection (e.g. +/-3 SD) limits updated with each bulk, with any inconsistent batch investigated and failing bulks excluded from production?",
+   "new_clause": "A.4.4.7.1.1",
+   "citation": "Paraphrase: warning limits of +/-2 SD and rejection limits of +/-3 SD from the historical mean, specific to each manufacturer and working seed and updated as bulks are produced; a failing bulk cannot be used and the process including the working seed must be evaluated with the NRA.",
+   "status": "same"
+  },
+  {
+   "code": "",
+   "item": "For the temperature-sensitivity (rct40) test, are incubation temperatures controlled to +/-0.1 C, the bulk passing only if the 36 C titre exceeds the 40 C titre by >=5.0 log10, and the test repeated if reference viruses are out of range?",
+   "new_clause": "-",
+   "citation": "Paraphrase: the rct40 temperature-sensitivity test has been removed from the revised Recommendations; A.4.4.7.1.2 is now HTS, which may replace MAPREC after validation and NRA approval.",
+   "status": "dropped"
+  },
+  {
+   "code": "",
+   "item": "Has a laboratory performing the transgenic mouse neurovirulence test (TgmNVT) completed the standard implementation process and does it routinely monitor test performance?",
+   "new_clause": "A.4.4.7.2",
+   "citation": "Paraphrase: the TgmNVT must follow the WHO SOP, and laboratories must complete qualification (standard implementation) and ongoing performance monitoring.",
+   "status": "same"
+  },
+  {
+   "code": "",
+   "item": "Is final bulk prepared by NRA-approved dilution and mixing procedures that avoid contamination of the product?",
+   "new_clause": "A.4.5",
+   "citation": "Paraphrase: final bulk preparation must avoid contamination and dilution and mixing procedures require NRA approval.",
+   "status": "changed: all serotypes in a final bulk must be of the same strain type (Sabin or nOPV)"
+  },
+  {
+   "code": "",
+   "item": "Has any stabilizer been shown to improve stability at the concentration used without impairing safety, and are bulk tests performed on samples taken before stabilizer addition?",
+   "new_clause": "A.4.5.1",
+   "citation": "Paraphrase: stabilizers must improve stability at the concentrations used without impairing safety, and where possible the A.4.3.3/A.4.4 tests should be run on samples taken before stabilizer addition.",
+   "status": "same"
+  },
+  {
+   "code": "",
+   "item": "Is each final bulk and each final lot tested for bacterial and fungal sterility?",
+   "new_clause": "A.4.5.2; A.6.5",
+   "citation": "Paraphrase: final bulk and final lot tested for bacterial and fungal sterility per Part A section 5.2 of the WHO general requirements for sterility, or NRA-approved methods.",
+   "status": "same"
+  },
+  {
+   "code": "",
+   "item": "Have container materials been shown not to adversely affect virus content under recommended storage conditions, with stability data covering storage and shipping?",
+   "new_clause": "A.5",
+   "citation": "Paraphrase: storage conditions, shipping conditions and shelf-life must be supported by stability data and approved by the NRA; WHO GMP principles apply to filling and containers.",
+   "status": "changed: expressed as stability-data support for storage/shipping/shelf-life, and a final filtration step before filling is permitted"
+  },
+  {
+   "code": "",
+   "item": "Are final lot tests performed on samples from each filling lot, using labelled containers and validated methods with approved limits?",
+   "new_clause": "A.6",
+   "citation": "Paraphrase: samples from each final lot tested on labelled final containers with NRA-approved validated methods unless otherwise justified and authorized.",
+   "status": "changed: specifications must now be supported by quality attributes of clinical lots shown safe and sufficiently immunogenic"
+  },
+  {
+   "code": "",
+   "item": "Is every container of each final lot inspected visually or mechanically with abnormal containers discarded and appearance (form, colour) described?",
+   "new_clause": "A.6.1; A.6.1.1",
+   "citation": "Paraphrase: every container inspected visually or mechanically, defective containers discarded safely, each abnormality recorded, and appearance meeting NRA-approved form and colour specifications.",
+   "status": "same"
+  },
+  {
+   "code": "",
+   "item": "Are extractable volume/drop count (>=5 containers) and pH (on a pooled sample, limit set to guarantee virus stability) tested on each final lot?",
+   "new_clause": "A.6.2; A.6.3",
+   "citation": "Paraphrase: extractable volume measured in at least five containers in ml and in drops with the approved dropper, and pH within a range shown to preserve virus stability.",
+   "status": "same"
+  },
+  {
+   "code": "",
+   "item": "Is potency determined for each serotype separately (type-specific antisera neutralizing the other types) against a reference, meeting minimum titres (tOPV >=10^6.0, 10^5.0, 10^5.5 CCID50 for types 1,2,3) with 95% CI within 0.3 log10?",
+   "new_clause": "A.6.6",
+   "citation": "Paraphrase: at least three containers tested individually in a single assay, each type titrated separately with type-specific antiserum neutralizing the others, against a reference; recommended Sabin tOPV mean titres 10^6.0, 10^5.0 and 10^5.5 CCID50 per dose with 95% confidence intervals differing by no more than 0.3 log10.",
+   "status": "changed: upper potency limit may be set for consistency; nOPV specifications derive from clinical lots"
+  },
+  {
+   "code": "",
+   "item": "Are residual antibiotics (where used) and stabilizer content determined on final lots and kept within approved limits?",
+   "new_clause": "A.6.8; A.6.9",
+   "citation": "Paraphrase: residual antibiotics (if used) and stabilizer content measured and kept within NRA-approved limits.",
+   "status": "changed: routine lot-release antibiotic testing may be omitted once consistency is demonstrated"
+  },
+  {
+   "code": "",
+   "item": "Are OPV production and control records and retained samples kept in accordance with WHO GMP for biological products (sections 8 and 9.5)?",
+   "new_clause": "A.7; A.8",
+   "citation": "Paraphrase: records per section 17 and retained samples per section 16 of the WHO GMP for biological products.",
+   "status": "changed: cross-references updated to sections 17 (records) and 16 (retained samples)"
+  },
+  {
+   "code": "",
+   "item": "Do OPV labels state each poliovirus strain, minimum virus amount per type per dose, cell substrate, nature/amount of stabilizer, 'not to be injected', doses per vial and dose volume?",
+   "new_clause": "A.9",
+   "citation": "Paraphrase: labelling per section 14 of WHO GMP for biological products, stating strain designations, minimum virus amount of each type per human dose, cell substrate, nature and amount of stabilizer, that the vaccine is not to be injected, doses per vial and dose volume.",
+   "status": "same"
+  },
+  {
+   "code": "",
+   "item": "Is OPV distributed and transported in accordance with GMP and WHO model guidance for time- and temperature-sensitive pharmaceutical products?",
+   "new_clause": "A.10",
+   "citation": "Paraphrase: distribution and shipping per WHO GMP for biological products and the WHO model guidance on storage and transport of time- and temperature-sensitive pharmaceutical products.",
+   "status": "same"
+  },
+  {
+   "code": "",
+   "item": "Is the stability programme approved and does it define stability parameters, data-sharing procedures and rejection criteria, with shelf-life extensions only after approval?",
+   "new_clause": "A.11.1",
+   "citation": "Paraphrase: a stability programme approved by the NRA with real-time real-condition studies, post-licensure monitoring and shelf-life extension only with data and NRA approval.",
+   "status": "same"
+  },
+  {
+   "code": "",
+   "item": "Are stability data supporting 2-8 C storage after thawing generated for each formulation and the permitted number of freeze-thaw cycles defined?",
+   "new_clause": "A.11.2",
+   "citation": "Paraphrase: OPV may be held at 2-8 C for up to 6 months during shipping and field distribution, and manufacturers must study thaw/refreeze temperatures and the maximum number of freeze-thaw cycles.",
+   "status": "same"
+  },
+  {
+   "code": "",
+   "item": "Is the expiry date based on approved shelf-life, calculated from the filling date or date of first valid post-filling potency titration, with only one storage temperature and one expiry date on the label?",
+   "new_clause": "A.11.3",
+   "citation": "Paraphrase: expiry date based on NRA-approved, stability-supported shelf-life with a specified, approved dating start point such as the filling date or the first valid potency test on the final lot.",
+   "status": "same"
+  }
+ ],
+ "unreached": [
+  {
+   "doc": "WHO TRS 1045, Annex 2 Part B (nonclinical) and Part E (primary monkey kidney cells)",
+   "reason": "Part B/E could not be retrieved: the fetch of that portion of the PDF was refused by the content filter of the fetching model. Part A (A.1-A.11) was fully reviewed in six passes."
+  }
+ ],
+ "review": [
+  {
+   "doc": "WHO TRS 1045, Annex 2",
+   "title": "Recommendations to assure the quality, safety and efficacy of poliomyelitis vaccines (oral, live, attenuated), revised 2022 (published 2023); includes novel OPV",
+   "year": 2023,
+   "status": "current (supersedes WHO TRS 980, Annex 2)",
+   "existing_items": 48,
+   "added": 34,
+   "sections_reviewed": "A.1-A.2, A.3.1 (A.3.1.1-A.3.1.3), A.3.2 (A.3.2.1-A.3.2.3.4), A.4.1 (A.4.1-A.4.1.4), A.4.2.1, A.4.3 (A.4.3.1-A.4.3.3.6), A.4.4 (A.4.4.1-A.4.4.7.3), A.4.5-A.4.5.2, A.5, A.6 (A.6.1-A.6.9), A.7-A.11.3",
+   "source_urls": [
+    "https://www.who.int/publications/m/item/recommendations-to-assure-the-quality--safety-and-efficacy-of-poliomyelitis-vaccines-(oral--live--attenuated)--annex-2",
+    "https://cdn.who.int/media/docs/default-source/biologicals/annex-2---recommenations-polio-vaccines-who_trs_1045_web.pdf?sfvrsn=e47991d8_1&download=true"
+   ],
+   "note": "Only new/changed requirements versus TRS 980 Annex 2 were added (nOPV seeds and HTS-based genetic stability, GAPIV containment, sub-master seed lots, risk-based adventitious agent NAT panel, removal of rct40, nOPV neurovirulence strategy, same-strain-type final bulk, revised thermal stability and stockpile stability). A full recite of all 48 existing/B3 OPV items against TRS 1045 clauses is in the 'recite' key."
+  }
+ ]
+}

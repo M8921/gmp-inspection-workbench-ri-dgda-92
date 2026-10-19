@@ -1,0 +1,3762 @@
+{
+ "tag": "A8",
+ "items": [
+  {
+   "category": "Validation",
+   "item": "Where continuous manufacturing is used, are raw and starting materials traceable through the process, supported by an understanding of residence time distribution and process dynamics?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 6,
+   "elements": [
+    16,
+    14
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1067, Annex 2",
+    "clause": "4",
+    "citation": "Paraphrase: Raw and starting materials used in a product should be traceable and consistently meet predefined specifications. This will require understanding of residence time distribution and process dynamics.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Validation",
+   "item": "Does the continuous manufacturing control strategy detect process departures and parameter drift, with defined sampling and a validated system for diverting potentially non-conforming material?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 6,
+   "elements": [
+    16,
+    4
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1067, Annex 2",
+    "clause": "5; 6",
+    "citation": "Paraphrase: Appropriate means should be identified for the detection and handling of non-conforming material (5). The control strategy should have the ability to detect process departures; mechanisms should be in place to identify any drift in parameters or data trend; sampling should be defined; validated systems should be in place to manage diversion of potentially non-conforming materials (6).",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Validation",
+   "item": "Does process validation of the continuous process give specific attention to start-up and shutdown, and is the root cause of significant transient events identified and acted upon?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 6,
+   "elements": [
+    4,
+    1
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1067, Annex 2",
+    "clause": "6; 9",
+    "citation": "Paraphrase: The root cause should be identified for significant transient events to ensure that appropriate action is taken (6). In process validation, specific attention should be given to start-up and shutdown of the process (9).",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Validation",
+   "item": "Are computerized systems controlling and monitoring the continuous process validated, fit for intended use and able to ensure data integrity, and does equipment remain within operating specifications for the full run duration?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 1,
+   "elements": [
+    4,
+    13,
+    15
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1067, Annex 2",
+    "clause": "4; 8",
+    "citation": "Paraphrase: Equipment should remain within operating specifications over the duration of the CM process (4). Computerized systems should be appropriately validated and be able to ensure the integrity of data, and should be appropriate for their intended use (8).",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Basic",
+   "item": "Are excipients (including adjuvant components) sourced only from approved suppliers under a written procedure for supplier approval and ongoing supplier monitoring?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 3,
+   "elements": [
+    8,
+    14
+   ],
+   "areas": [
+    4
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1060, Annex 3",
+    "clause": "13.1; 13.2",
+    "citation": "Paraphrase: Materials, including raw materials and packaging materials, should be sourced from approved suppliers. A procedure for supplier approval and supplier monitoring should be followed.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Basic",
+   "item": "Does the user perform on-site audits of excipient manufacturing sites where appropriate, based on risk?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 3,
+   "elements": [
+    8
+   ],
+   "areas": [
+    4
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1060, Annex 3",
+    "clause": "Appendix 2",
+    "citation": "Paraphrase: FPP manufacturers should perform on-site audit of the manufacturing site of the excipient, where appropriate.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Basic",
+   "item": "Are incoming excipients inspected and tested on receipt (beyond reliance on the supplier certificate of analysis) before release for use in manufacture?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    14,
+    17
+   ],
+   "areas": [
+    2,
+    4
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1060, Annex 3",
+    "clause": "13.6; Appendix 2",
+    "citation": "Paraphrase: Specific tests, based on risk assessment of the material and pharmacopoeial requirements, should be done where applicable (13.6). FPP manufacturers should conduct appropriate testing upon receipt of supplies and before use, and perform robust inspection of incoming goods, quality control testing and material release (Appendix 2).",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Basic",
+   "item": "Is a documented risk assessment available for each excipient used, covering its source, manufacturing route, contamination risks and changes of supplier?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 5,
+   "elements": [
+    1,
+    14
+   ],
+   "areas": [
+    2,
+    4
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1060, Annex 3",
+    "clause": "Appendix 1, 3.5; 4.1; 10.1",
+    "citation": "Paraphrase: Risk assessment should be done for every excipient; it should be thorough, comprehensive and appropriately documented. Risk assessment and risk controls should be reviewed when changes are considered, including changes in suppliers.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Basic",
+   "item": "Are excipients of animal origin controlled for TSE/BSE risk and are excipients protected from microbial contamination and cross-contamination?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 3,
+   "elements": [
+    14
+   ],
+   "areas": [
+    4
+   ],
+   "paths": [
+    "STERILE"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1060, Annex 3",
+    "clause": "9.1; 14.9; 14.10",
+    "citation": "Paraphrase: Excipients for pharmaceutical use should be protected from contamination and possible cross-contamination; materials posing transmissible spongiform encephalopathy (TSE)/bovine spongiform encephalopathy (BSE) risk should be appropriately controlled.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Basic",
+   "item": "Are excipient batches traceable through the supply chain to the excipient manufacturer, and distributed through traceable routes under labelled transport conditions?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 3,
+   "elements": [
+    14,
+    2
+   ],
+   "areas": [
+    4
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1060, Annex 3",
+    "clause": "13.9; 18.5; 18.6; Appendix 2",
+    "citation": "Paraphrase: Materials should be traceable; excipients should be distributed through traceable routes and transported in accordance with the conditions stated on the labels; manufacturers should ensure full batch traceability from manufacture through the supply chain to customers.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Basic",
+   "item": "Are excipients assigned a retest or expiry date based on scientific data and stored in suitable containers under appropriate conditions?",
+   "activity": 2,
+   "risk": "Minor",
+   "system": 3,
+   "elements": [
+    14
+   ],
+   "areas": [
+    4
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1060, Annex 3",
+    "clause": "16.14; 18.3",
+    "citation": "Paraphrase: An expiry or retest date should be allocated based on scientific data. Excipients should be stored in suitable containers, under appropriate storage conditions.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Validation",
+   "item": "Is each technology transfer governed by formal written agreements defining the responsibilities of the sending unit, receiving unit, sponsor and marketing authorization holder?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 5,
+   "elements": [
+    7,
+    1
+   ],
+   "areas": [
+    1,
+    2
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1044, Annex 4",
+    "clause": "5.2; 5.3",
+    "citation": "Paraphrase: There should be formal written agreements, signed between the parties involved in technology transfer. The responsibilities of the SU, RU, sponsor and marketing authorization holder should be defined in writing.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Validation",
+   "item": "Was the readiness of the receiving unit (personnel, premises, equipment, quality system) assessed and a documented gap analysis performed, with quality unit participation, before the transfer started?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 5,
+   "elements": [
+    1,
+    4
+   ],
+   "areas": [
+    1,
+    2
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1044, Annex 4",
+    "clause": "4.2; 4.3; 5.12",
+    "citation": "Paraphrase: The suitability and degree of preparedness of the RU should be assessed prior to the start of the transfer. The gap analysis should be performed by a team of appropriately qualified persons; quality units of SU and RU should participate.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Validation",
+   "item": "Is there an authorized technology transfer master plan or protocol defining phases, activities, team roles, timelines and pre-defined acceptance criteria?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 5,
+   "elements": [
+    4,
+    15
+   ],
+   "areas": [
+    1,
+    2
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1044, Annex 4",
+    "clause": "5.16; 7.1; 12.9",
+    "citation": "Paraphrase: An authorized technology transfer document, for example a master plan, should list phases, activities, team roles, timing and acceptance criteria; strategy and acceptance criteria should be documented a priori in the technology transfer protocol.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Validation",
+   "item": "Is quality risk management applied systematically to the transfer, with level of formality commensurate with risk and records retained?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 5,
+   "elements": [
+    1
+   ],
+   "areas": [
+    1,
+    2
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1044, Annex 4",
+    "clause": "6.5; 6.6; 6.8; 6.9",
+    "citation": "Paraphrase: Quality risk management should be implemented as a systematic process and described in writing; the level of effort, formality and documentation should match the level of risk; QRM procedures and records should be retained.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Validation",
+   "item": "Has the transfer team defined a control strategy (CQAs, CPPs, material attributes, specifications, test procedures, acceptance criteria) and confirmed starting material specifications are consistent with the sending unit?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 6,
+   "elements": [
+    16,
+    14
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1044, Annex 4",
+    "clause": "1.10; 12.10; 12.11",
+    "citation": "Paraphrase: The CQAs, CPPs and control strategy should be available; the team should develop a control strategy including risks, material attributes, test procedures, specifications and acceptance criteria; starting material specifications and critical material attributes should be consistent with the SU unless a planned, approved change applies.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Validation",
+   "item": "Was a side-by-side comparison of SU and RU equipment and batch sizes performed, with gaps addressed and the impact on existing products at the receiving site assessed?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 1,
+   "elements": [
+    13,
+    4
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1044, Annex 4",
+    "clause": "9.2; 9.4; 9.5; 9.6",
+    "citation": "Paraphrase: A review and side-by-side comparison of equipment and instruments should be carried out; where gaps or differences are identified appropriate action should be taken; batch sizes should be compared; the impact of the product to be transferred on existing products on site should be assessed.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Validation",
+   "item": "Were equipment and instruments at the receiving unit qualified and calibrated before use in transfer activities?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 1,
+   "elements": [
+    4,
+    13
+   ],
+   "areas": [
+    1,
+    2
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1044, Annex 4",
+    "clause": "10.2; 12.27",
+    "citation": "Paraphrase: Equipment and instruments should be qualified and calibrated before using them; the RU should ensure that the necessary QC equipment is available and qualified.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Validation",
+   "item": "Were analytical procedures transferred under a protocol with experimental design, defined number of analysts and acceptance criteria, and completed before testing process validation samples?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    17,
+    4
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1044, Annex 4",
+    "clause": "12.24; 12.25; 12.30; 12.34",
+    "citation": "Paraphrase: Analytical transfer should be implemented at the testing laboratory before testing of process validation samples; a protocol and test transfer plan should be prepared; an experimental design with acceptance criteria should be prepared; the number of analysts should be defined and justified.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Validation",
+   "item": "Are cleaning procedures site-specific and validated at the receiving unit, using residue limit information and rationale provided by the sending unit?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 6,
+   "elements": [
+    4,
+    3
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1044, Annex 4",
+    "clause": "10.5; 12.38; 12.40; 12.41",
+    "citation": "Paraphrase: Cleaning procedures and their validation should normally be site specific. The SU should provide information on product residue limits and rationale. Cleaning procedures should be designed at the RU considering residue characteristics and equipment.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Validation",
+   "item": "Was a training programme implemented for receiving unit staff covering the transferred product and process, with training effectiveness evaluated and recorded?",
+   "activity": 1,
+   "risk": "Minor",
+   "system": 5,
+   "elements": [
+    10
+   ],
+   "areas": [
+    1,
+    2
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1044, Annex 4",
+    "clause": "5.14",
+    "citation": "Paraphrase: A training programme should be implemented covering various topics; training effectiveness should be evaluated and recorded.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Validation",
+   "item": "Were changes and deviations during the transfer handled through change control/deviation procedures with risk assessment and investigation?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 5,
+   "elements": [
+    1,
+    15
+   ],
+   "areas": [
+    1,
+    2
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1044, Annex 4",
+    "clause": "5.15; 12.43",
+    "citation": "Paraphrase: Changes during the project should follow a standard procedure with risk assessment. Deviations and changes should be documented and investigated, where appropriate.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Validation",
+   "item": "Do technology transfer data and records comply with ALCOA+ principles?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 5,
+   "elements": [
+    15
+   ],
+   "areas": [
+    1,
+    2
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1044, Annex 4",
+    "clause": "5.18; 7.3",
+    "citation": "Paraphrase: Data should be in accordance with ALCOA+ principles. Records should be maintained of the activities performed during the technology transfer process.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Validation",
+   "item": "Is there a technology transfer report summarizing results against acceptance criteria, authorized by responsible persons and stating whether the transfer is complete?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 5,
+   "elements": [
+    4,
+    15
+   ],
+   "areas": [
+    1,
+    2
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1044, Annex 4",
+    "clause": "12.45; 12.46",
+    "citation": "Paraphrase: A technology transfer report should be prepared based on the data and information obtained; it should be authorized by the appropriate responsible person(s) and should state whether the transfer is complete.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Validation",
+   "item": "Has the sending unit provided health, safety and environmental information (including waste and emergency planning) to the receiving unit?",
+   "activity": 1,
+   "risk": "Minor",
+   "system": 5,
+   "elements": [
+    7,
+    12
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1044, Annex 4",
+    "clause": "8.2",
+    "citation": "Paraphrase: The SU should provide the RU with information on relevant health, safety and environmental issues, including waste and emergency planning.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Basic",
+   "item": "Is a product specification file maintained for each investigational product, forming the basis for certification and release of batches?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 5,
+   "elements": [
+    15,
+    1
+   ],
+   "areas": [
+    1,
+    2
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1044, Annex 7",
+    "clause": "7.10; 7.11",
+    "citation": "Paraphrase: A product specification file should contain, or refer to, files containing all the information; it should form the basis for assessment of the suitability for certification and release.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Basic",
+   "item": "Are clear written manufacturing instructions available for each investigational product operation, with changes authorized by a responsible person?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 6,
+   "elements": [
+    15,
+    16
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1044, Annex 7",
+    "clause": "7.12; 7.13",
+    "citation": "Paraphrase: Every manufacturing operation or supply should have clear written instructions for personnel. Changes should be authorized by a responsible person.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Basic",
+   "item": "Are processing, packaging and testing records of investigational product batches kept in sufficient detail to reconstruct the sequence of operations?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 6,
+   "elements": [
+    15
+   ],
+   "areas": [
+    1,
+    2
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1044, Annex 7",
+    "clause": "7.28",
+    "citation": "Paraphrase: Processing, packaging and testing records should be kept in sufficient detail for the sequence of operations to be accurately determined.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Basic",
+   "item": "Where investigational products share facilities with commercial products, are line clearance and validated/verified cleaning procedures applied, and dedicated or self-contained facilities considered based on risk?",
+   "activity": 2,
+   "risk": "Critical",
+   "system": 1,
+   "elements": [
+    12,
+    3,
+    16
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1044, Annex 7",
+    "clause": "8.3; 8.4; 8.5",
+    "citation": "Paraphrase: Attention should be paid to line clearance to avoid mix-ups; validated or verified cleaning and sanitization procedures should be followed; based on risk, dedicated and self-contained facilities should be considered.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Basic",
+   "item": "Are procedures in place for generation, security, distribution, handling and retention of randomization and blinding codes, with a code-break mechanism that identifies the actual treatment?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 4,
+   "elements": [
+    15,
+    16
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1044, Annex 7",
+    "clause": "7.29; 7.30",
+    "citation": "Paraphrase: Procedures should be established for the generation, security, distribution, handling and retention of randomization codes. The coding system must permit the determination of the identity of the actual treatment product.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Basic",
+   "item": "Are controls applied to verify similarity of appearance of blinded products, and is the blind maintained until identification is required?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 4,
+   "elements": [
+    16
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1044, Annex 7",
+    "clause": "11.9; 11.11",
+    "citation": "Paraphrase: The blind should be maintained until it is required; controls should be applied to verify the similarity in appearance and other physical characteristics.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Basic",
+   "item": "Is labelling of investigational products (including relabelling/expiry extension) performed per GMP and SOPs, recorded in trial documentation and batch records, with label specimens kept in the batch packaging record?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 4,
+   "elements": [
+    16,
+    15
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1044, Annex 7",
+    "clause": "7.18; 7.22; 7.27",
+    "citation": "Paraphrase: Additional labelling should be recorded in both trial documentation and batch records; a copy of each type of label should be kept in the batch packaging record; labelling should be performed in accordance with GMP principles and SOPs.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Basic",
+   "item": "Is each investigational product batch tested against the product specification file before release by the designated responsible person?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 5,
+   "elements": [
+    17,
+    1
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1044, Annex 7",
+    "clause": "6.6; 12.2; 12.9",
+    "citation": "Paraphrase: A person should be designated to be responsible for release of batches. Each batch should be tested in accordance with the specifications in the product specification file. Release should only occur after the designated responsible person has certified the batch.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Basic",
+   "item": "Are reference and retention samples of each investigational product batch kept at least until the clinical report is submitted, at a location defined in a technical agreement?",
+   "activity": 2,
+   "risk": "Minor",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1044, Annex 7",
+    "clause": "12.4; 12.5; 12.6",
+    "citation": "Paraphrase: Reference and retention samples of each batch should be retained until the clinical report has been submitted; storage location should be defined in a technical agreement.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Basic",
+   "item": "Are investigational products shipped per written procedures with defined temperature/light conditions and confirmation of receipt by the correct addressee?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 3,
+   "elements": [
+    2
+   ],
+   "areas": [
+    3
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1044, Annex 7",
+    "clause": "17.1; 17.2; 17.4",
+    "citation": "Paraphrase: Shipping should be carried out in accordance with written procedures; acceptable shipping conditions including temperature and light protection should be defined; the sponsor should ensure the shipment is received and acknowledged by the correct addressee.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Basic",
+   "item": "Is there a written recall procedure for investigational products, tested by mock recall with results recorded?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 5,
+   "elements": [
+    6
+   ],
+   "areas": [
+    3
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1044, Annex 7",
+    "clause": "15.1; 15.4",
+    "citation": "Paraphrase: There should be a written procedure for managing a recall of investigational products. The recall process should be tested routinely and results of mock recall recorded.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Basic",
+   "item": "Are returned investigational products clearly identified and stored in a dedicated area, and destroyed only with sponsor authorization after discrepancy investigation, with a certificate of destruction?",
+   "activity": 2,
+   "risk": "Minor",
+   "system": 3,
+   "elements": [
+    14,
+    15
+   ],
+   "areas": [
+    4
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1044, Annex 7",
+    "clause": "16.2; 18.1; 18.3; 18.5",
+    "citation": "Paraphrase: Returned products should be identified and stored in a dedicated area. They should not be destroyed without prior sponsor authorization; destruction only after discrepancies are investigated; a certificate of destruction should be available.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Basic",
+   "item": "Are complaints concerning investigational product defects recorded with original details and investigated?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 5,
+   "elements": [
+    5
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1044, Annex 7",
+    "clause": "14.2",
+    "citation": "Paraphrase: Any complaint concerning a product defect should be recorded with all the original details and investigated.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Basic",
+   "item": "Are persons responsible for production and quality of investigational products clearly identified and independent of each other?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 5,
+   "elements": [
+    9
+   ],
+   "areas": [
+    1,
+    2
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1044, Annex 7",
+    "clause": "6.5",
+    "citation": "Paraphrase: Persons responsible for production and quality should be clearly identified and independent of each other.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Validation",
+   "item": "Are maximum hold times established for intermediates and bulk products (including bulk vaccine, adjuvanted bulk and final bulk) and supported by data?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 6,
+   "elements": [
+    16,
+    4
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 992, Annex 4",
+    "clause": "1",
+    "citation": "Paraphrase: Maximum acceptable holding periods should be established to ensure that intermediates and bulk product can be held without adverse effect; the choice of maximum holding period should be supported by relevant data.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Validation",
+   "item": "Are intermediates and bulk products held within the established hold times during routine production?",
+   "activity": 2,
+   "risk": "Critical",
+   "system": 6,
+   "elements": [
+    16
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 992, Annex 4",
+    "clause": "1; 4",
+    "citation": "Paraphrase: Normally, intermediate and bulk products should not be stored beyond the established hold time.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Validation",
+   "item": "Are hold-time studies performed according to a written protocol (title, reference, version, materials, sampling, tests, acceptance criteria) and reported?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 6,
+   "elements": [
+    4,
+    15
+   ],
+   "areas": [
+    1,
+    2
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 992, Annex 4",
+    "clause": "4",
+    "citation": "Paraphrase: A written protocol, procedure or programme should be followed which includes the activities to be performed; the protocol and report should generally include title, reference number, version, date and other defined elements.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Validation",
+   "item": "Were hold times determined before marketing and confirmed during commercial-scale process validation, and does change control assess the need for new hold-time studies?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 6,
+   "elements": [
+    4,
+    1
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 992, Annex 4",
+    "clause": "4",
+    "citation": "Paraphrase: Hold times should normally be determined prior to marketing and confirmed during process validation of commercial-scale processing; risk assessment of changes in processes, equipment or storage conditions should include whether further hold-time studies should be performed.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Validation",
+   "item": "Do hold-time studies include microbiological attributes where appropriate and use validated stability-indicating methods?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    17,
+    4
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 992, Annex 4",
+    "clause": "4",
+    "citation": "Paraphrase: For certain products microbiological aspects should also be considered; all testing of bulk intermediates and product should be performed using validated stability-indicating methods.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Validation",
+   "item": "Are hold-time samples stored in the same container type as in production (any reduced size justified, headspace ratio worst-case) under the same environmental conditions as the quarantine/manufacturing stage?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 6,
+   "elements": [
+    4
+   ],
+   "areas": [
+    1,
+    2
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 992, Annex 4",
+    "clause": "4",
+    "citation": "Paraphrase: Containers should be the same pack as used in production; reducing container size should be justified; headspace-to-contents ratio should be at least as great as the maximum; environmental conditions should be the same as those of the quarantine area/manufacture stage.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Validation",
+   "item": "Is a sampling plan defined for hold-time intervals, with results compared to baseline and trended statistically where appropriate?",
+   "activity": 1,
+   "risk": "Minor",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 992, Annex 4",
+    "clause": "4",
+    "citation": "Paraphrase: A sampling plan should be established and followed; results should be compared with initial baseline data; where appropriate statistical analysis should be performed to identify trends.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Validation",
+   "item": "Are finished product batches made from intermediates held to the maximum hold time considered for long-term stability testing, and is shelf-life calculated from the defined start point irrespective of hold time?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    17,
+    4
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 992, Annex 4",
+    "clause": "4",
+    "citation": "Paraphrase: Batches made from intermediates/bulk subjected to a hold-time study should be considered for long-term stability testing; shelf-life should be measured from the time the active ingredients are mixed (or as defined) irrespective of hold times.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Water",
+   "item": "Where WFI is produced by methods other than distillation, does the user requirement specification address feed-water quality, sequence of purification stages, pretreatment, sampling points, avoidance of dead legs and in-line monitoring?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 1,
+   "elements": [
+    4,
+    12
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    "STERILE"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1025, Annex 3",
+    "clause": "5.4",
+    "citation": "Paraphrase: Where production methods other than distillation are used, specific attention should be given to: appropriateness of user requirement specifications; feed-water quality; sequence of purification stages; extent of pretreatment; appropriately designed and located sampling points; controls to prevent dead legs; in-line monitoring.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Water",
+   "item": "Is QRM applied to each life-cycle stage of WFI production, storage and distribution, with risks evaluated to define the scope of validation and reviewed on an ongoing basis?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 5,
+   "elements": [
+    1,
+    4
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    "STERILE"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1025, Annex 3",
+    "clause": "4.3; 5.2; 5.3",
+    "citation": "Paraphrase: Principles of risk management and data governance should be applied in each stage; risks and controls should be identified for each stage; risks should be analysed to determine scope and extent of validation; risk management should be ongoing.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Water",
+   "item": "Is the non-distillation WFI system qualified and validated and maintained in a validated state throughout its life-cycle?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 1,
+   "elements": [
+    4
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    "STERILE"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1025, Annex 3",
+    "clause": "6.1; 7.7",
+    "citation": "Paraphrase: The WFI system should be appropriately qualified and validated. The system should remain in a validated state throughout its life-cycle.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Water",
+   "item": "Is a control strategy defined to eliminate or control identified contamination risks for WFI produced, stored and circulated?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 1,
+   "elements": [
+    4,
+    3
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    "STERILE"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1025, Annex 3",
+    "clause": "6.2; 6.3",
+    "citation": "Paraphrase: There should be controls to minimize the risk of contamination of WFI produced, stored or circulated. An appropriate control strategy should be defined to ensure all risks identified are eliminated or controlled.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Water",
+   "item": "Are materials of construction of the WFI system non-reactive, non-additive, non-absorptive and compatible with the sanitization method used?",
+   "activity": 2,
+   "risk": "Major",
+   "system": 1,
+   "elements": [
+    12,
+    13
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    "STERILE"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1025, Annex 3",
+    "clause": "6.4",
+    "citation": "Paraphrase: Materials for construction should not be reactive, additive, absorptive or adversely affect the quality of water, and should be suitable for the sanitizing method used.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Water",
+   "item": "Does pretreatment ensure adequate removal of chemicals and contaminants (e.g. chlorine, hardness) without damaging downstream membranes or components?",
+   "activity": 2,
+   "risk": "Major",
+   "system": 1,
+   "elements": [
+    13
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    "STERILE"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1025, Annex 3",
+    "clause": "6.5",
+    "citation": "Paraphrase: Treatment of water entering the system should ensure adequate removal of chemicals; it should not have a detrimental effect on materials of construction or downstream components.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Water",
+   "item": "Is the WFI system sanitized (thermal and/or chemical) by a validated method at specified intervals per a documented procedure?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 1,
+   "elements": [
+    3,
+    4
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    "STERILE"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1025, Annex 3",
+    "clause": "6.7",
+    "citation": "Paraphrase: The system should allow for sanitization; the method should be appropriate, effective and validated; sanitization should be done at specified intervals in accordance with a documented procedure.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Water",
+   "item": "Is WFI feed water of drinking water quality (or better), and is the system monitored online for TOC and conductivity combined with offline testing?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    1,
+    2
+   ],
+   "paths": [
+    "STERILE"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1025, Annex 3",
+    "clause": "7.1; 7.5",
+    "citation": "Paraphrase: WFI should be prepared from water that complies with WHO drinking water guidelines or better; a combination of online and offline monitoring should be done; TOC and conductivity should be monitored with online instruments.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Water",
+   "item": "Is the reverse osmosis outlet monitored to detect membrane breaches?",
+   "activity": 2,
+   "risk": "Critical",
+   "system": 1,
+   "elements": [
+    13,
+    17
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    "STERILE"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1025, Annex 3",
+    "clause": "7.6",
+    "citation": "Paraphrase: The outlet of reverse osmosis systems should be monitored to ensure that potential breaches are identified.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Water",
+   "item": "Are WFI results trended and reviewed routinely, with alert and action limits defined in addition to specifications and revised based on trend data?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    "STERILE"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1025, Annex 3",
+    "clause": "7.2; 7.3",
+    "citation": "Paraphrase: Results of water testing should be trended and reviewed routinely; appropriate alert and action limits in addition to specification limits should be specified; trend data should be used to revise limits where appropriate.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Water",
+   "item": "Are appropriate sampling techniques and defined sampling locations used for WFI testing?",
+   "activity": 2,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    1,
+    2
+   ],
+   "paths": [
+    "STERILE"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1025, Annex 3",
+    "clause": "6.8",
+    "citation": "Paraphrase: Appropriate sampling techniques should be used to sample water for analysis, at defined sampling locations.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "HVAC",
+   "item": "Are detailed, current HVAC schematic drawings available for support/non-sterile areas showing supply and return air, pressure differentials and airflow directions?",
+   "activity": 1,
+   "risk": "Minor",
+   "system": 1,
+   "elements": [
+    12,
+    15
+   ],
+   "areas": [
+    1,
+    4
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1010, Annex 8",
+    "clause": "4.10; 5",
+    "citation": "Paraphrase: Detailed schematic diagrams should be maintained showing air supply and return, pressure differentials and airflow directions; documentation including schematic drawings should reflect the current situation.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "HVAC",
+   "item": "Are non-sterile and support areas (e.g. weighing/dispensing, packaging, warehouses, QC) classified with defined conditions (as-built/at-rest/operational) based on product and process needs?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 1,
+   "elements": [
+    12
+   ],
+   "areas": [
+    1,
+    4
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1010, Annex 8",
+    "clause": "4.1; 4.5",
+    "citation": "Paraphrase: Non-sterile manufacture should take place in a controlled environment defined by the manufacturer; air cleanliness should reflect products and processes; the manufacturer should state whether classification applies to as-built, at-rest or operational condition.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "HVAC",
+   "item": "Are pressure differentials defined with displayed normal operating range, alert and action limits, calibrated gauges with tamper-proof zero, and alarms with justified delay times?",
+   "activity": 2,
+   "risk": "Major",
+   "system": 1,
+   "elements": [
+    12,
+    13
+   ],
+   "areas": [
+    1,
+    4
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1010, Annex 8",
+    "clause": "7.7; 7.8; 7.9; 7.10",
+    "citation": "Paraphrase: Pressure indication should be provided with normal operating range, alert and action limits defined and displayed; devices should be calibrated and recorded; linked to an alarm set from risk analysis with justified dead times; gauge zero settings should be tamper-proof and checked.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "HVAC",
+   "item": "Where cross-contamination is a risk, are airlock doors prevented from opening simultaneously by interlocks, warnings or procedures?",
+   "activity": 2,
+   "risk": "Major",
+   "system": 1,
+   "elements": [
+    12
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1010, Annex 8",
+    "clause": "4.13; 4.14",
+    "citation": "Paraphrase: Where cross-contamination is a risk, airlock doors should not open simultaneously; interlocks, warnings or procedures should be used. Swing doors should normally open to the high-pressure side and have self-closers.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "HVAC",
+   "item": "Do weighing, dispensing and sampling areas provide containment, operator and product protection under conditions required for the next processing stage, without airflow disturbing balances?",
+   "activity": 2,
+   "risk": "Major",
+   "system": 1,
+   "elements": [
+    12,
+    14
+   ],
+   "areas": [
+    1,
+    4
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1010, Annex 8",
+    "clause": "4.15; 4.16; 4.17",
+    "citation": "Paraphrase: Sampling, weighing and dispensing areas should provide containment, operator protection and product protection and should occur under the conditions required for the next processing stage. Airflow should not disrupt balance accuracy.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "HVAC",
+   "item": "Are HEPA filters (where installed) at least H13 per EN 1822, and is recirculation of air containing solvents or highly hazardous materials avoided?",
+   "activity": 2,
+   "risk": "Major",
+   "system": 1,
+   "elements": [
+    12,
+    13
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1010, Annex 8",
+    "clause": "6.2; 6.5",
+    "citation": "Paraphrase: Where HEPA filters are installed they should be at least EN 1822 H13 or equivalent. Air that may contain organic solvents or highly hazardous materials should normally not be recirculated.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "HVAC",
+   "item": "Is dust controlled at source, with extraction designed to prevent backflow, adequate duct transfer velocity and periodic checks for dust build-up in ducting?",
+   "activity": 2,
+   "risk": "Major",
+   "system": 1,
+   "elements": [
+    12,
+    3
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1010, Annex 8",
+    "clause": "9.1; 9.2; 9.5",
+    "citation": "Paraphrase: Dust should be controlled, ideally removed at source; dust should not flow backward on failure; transfer velocity should prevent settling; periodic checks should confirm no dust build-up in ducting.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "HVAC",
+   "item": "Are temperature and relative humidity limits defined, controlled, monitored and recorded for areas where materials and products are handled or stored?",
+   "activity": 2,
+   "risk": "Major",
+   "system": 1,
+   "elements": [
+    12
+   ],
+   "areas": [
+    1,
+    4
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1010, Annex 8",
+    "clause": "8.1; 8.2",
+    "citation": "Paraphrase: Temperature and humidity should be controlled, monitored and recorded where appropriate; minimum and maximum limits should suit the materials and products.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "HVAC",
+   "item": "Is the HVAC system for non-sterile/support areas qualified under a risk-based master plan using ISO 14644 test methods, with requalification frequency justified and changes subject to change control?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 1,
+   "elements": [
+    4
+   ],
+   "areas": [
+    1,
+    4
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1010, Annex 8",
+    "clause": "12.1; 12.2; 12.3; 12.4; 12.9; 12.10",
+    "citation": "Paraphrase: HVAC systems should be qualified; scope should be risk-based; a master plan should define testing; test procedures should follow ISO 14644; revalidation frequency should be risk-based; changes should follow change control.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "HVAC",
+   "item": "Are there automated monitoring and alarms for out-of-limit conditions and critical component (e.g. fan) failures, with the GXP monitoring system validated?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 1,
+   "elements": [
+    13,
+    4
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1010, Annex 8",
+    "clause": "5.13; 5.14; 5.15",
+    "citation": "Paraphrase: Automated monitoring should alarm on out-of-limit conditions; GXP systems should be validated; alarms should alert personnel to critical component failures; effect of fan failure should be assessed.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "HVAC",
+   "item": "Is AHU switch-off avoided or, where used, justified, with documented start-up/shutdown procedures and records?",
+   "activity": 1,
+   "risk": "Minor",
+   "system": 1,
+   "elements": [
+    13,
+    15
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1010, Annex 8",
+    "clause": "5.16; 5.17",
+    "citation": "Paraphrase: Periodic AHU switch-offs should be avoided; where they occur they require justification, proven procedures and documentation. Start-up and shutdown sequences should have procedures and records.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "HVAC",
+   "item": "Is there a planned preventive maintenance programme for HVAC, with HEPA filter changes by competent persons followed by installed-filter leak testing?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 1,
+   "elements": [
+    13
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1010, Annex 8",
+    "clause": "13.4; 13.6",
+    "citation": "Paraphrase: A planned preventive maintenance programme should match criticality; HEPA filters should be changed by a competent person, followed by installed-filter leakage testing.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "HVAC",
+   "item": "Has a science-based risk assessment (e.g. FMEA) of HVAC/AHU failure been performed with controls identified to reduce risks to an acceptable level?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 5,
+   "elements": [
+    1,
+    12
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1019, Annex 2",
+    "clause": "2.1",
+    "citation": "Paraphrase: A science-based risk assessment should identify risks from HVAC and AHU failure using a tool such as FMEA or fault tree analysis; controls should be identified to eliminate or reduce risks.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "HVAC",
+   "item": "Are HVAC design parameters defined for all areas (storage, manufacture, handling, equipment, personnel and contamination control)?",
+   "activity": 1,
+   "risk": "Minor",
+   "system": 1,
+   "elements": [
+    12
+   ],
+   "areas": [
+    1,
+    4
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1019, Annex 2",
+    "clause": "2.2",
+    "citation": "Paraphrase: Manufacturers should define HVAC design parameters for all areas covering storage, manufacture, handling, equipment function, personnel and contamination control.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "HVAC",
+   "item": "Are pressure differential operating ranges between adjacent non-sterile rooms defined without overlap (guidance 5–20 Pa), with cumulative instrument tolerances unable to mask airflow reversal?",
+   "activity": 2,
+   "risk": "Others",
+   "system": 1,
+   "elements": [
+    12
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1019, Annex 2",
+    "clause": "5.1; 7",
+    "citation": "Paraphrase: A minimum pressure differential of 5 Pa is recommended; pressure differentials of 5 to 20 Pa are suggested; operating ranges between adjacent rooms should not overlap; cumulative instrument tolerances should not allow undetected airflow reversal.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "HVAC",
+   "item": "Are air change rates in non-sterile areas sufficient (guidance 6–20 ACH) with recovery verified?",
+   "activity": 2,
+   "risk": "Others",
+   "system": 1,
+   "elements": [
+    12
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1019, Annex 2",
+    "clause": "7",
+    "citation": "Paraphrase: Air-change rates should be sufficient; a guidance value is 6 to 20 air changes per hour, with recovery of about 15 to 20 minutes.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "HVAC",
+   "item": "Are humidification systems designed without evaporative/mist sprays, without filters directly downstream, with good drainage and no condensate accumulation?",
+   "activity": 2,
+   "risk": "Major",
+   "system": 1,
+   "elements": [
+    12,
+    13
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1019, Annex 2",
+    "clause": "8",
+    "citation": "Paraphrase: Humidification systems should drain well with no condensate accumulation; evaporative systems, atomizers and water mist sprays should not be used; air filters should not be installed immediately downstream of humidifiers; cold surfaces should be insulated.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "HVAC",
+   "item": "Does a dust extractor avoid serving rooms processing different products simultaneously?",
+   "activity": 2,
+   "risk": "Major",
+   "system": 1,
+   "elements": [
+    12
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1019, Annex 2",
+    "clause": "9",
+    "citation": "Paraphrase: A dust extractor should normally not serve rooms processing different products at the same time; dust should be removed at source where possible.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "HVAC",
+   "item": "Do periodic HVAC requalification tests cover temperature, RH, airflow volumes, pressures, airflow patterns, particle counts, microbiological counts and installed HEPA leak tests per ISO 14644, with traceable smoke-test records?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 1,
+   "elements": [
+    4
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1019, Annex 2",
+    "clause": "12",
+    "citation": "Paraphrase: Tests should be repeated at defined intervals and typically cover temperature, RH, airflow volumes, pressures, airflow patterns, velocities, particle counts, duct leakage, microbiological counts, dust extraction; HEPA penetration and installed filter leak tests per ISO 14644; smoke-test recordings should be labelled and traceable.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Biological",
+   "item": "Is a documented risk assessment available identifying hazards to operators and the environment (airborne and liquid effluent) from hazardous substances/agents, considering occupational exposure limits?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 5,
+   "elements": [
+    1
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    "BIO"
+   ],
+   "ref": {
+    "doc": "WHO TRS 957, Annex 3",
+    "clause": "4.1; 4.3; 4.4",
+    "citation": "Paraphrase: Risk assessments should identify hazards to operators and the environment, including airborne and liquid effluent contamination; toxicological data such as OELs should be considered; national OEL requirements should be taken into account.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Biological",
+   "item": "Are hazardous products manufactured in closed systems where possible, and in dedicated, self-contained facilities where required by risk assessment?",
+   "activity": 2,
+   "risk": "Critical",
+   "system": 1,
+   "elements": [
+    12,
+    16
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    "BIO"
+   ],
+   "ref": {
+    "doc": "WHO TRS 957, Annex 3",
+    "clause": "1.4; 2.2; 2.3",
+    "citation": "Paraphrase: Products should be made in closed systems wherever possible; certain products should be made in separate, dedicated, self-contained facilities determined by risk assessment; such facilities should be regarded as containment facilities.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Biological",
+   "item": "Are operators protected with suitable PPE (suits, double gloves sealed to sleeves, eye/face protection) and trained/assessed before entering containment areas?",
+   "activity": 2,
+   "risk": "Major",
+   "system": 6,
+   "elements": [
+    11,
+    9
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    "BIO"
+   ],
+   "ref": {
+    "doc": "WHO TRS 957, Annex 3",
+    "clause": "6.1; 6.2",
+    "citation": "Paraphrase: Operators should be protected with protective suits, footwear, gloves and eye/face protection; double gloves where direct contact cannot be avoided, taped/sealed to suit sleeves; personnel should be trained and assessed before entering the area.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Biological",
+   "item": "Where breathing air is supplied, is it oil-free, filtered to ISO 8573-1/EN 12021 with H13 final filters, with 100% backup, automatic changeover and alarms to a manned location?",
+   "activity": 2,
+   "risk": "Critical",
+   "system": 1,
+   "elements": [
+    13,
+    11
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    "BIO"
+   ],
+   "ref": {
+    "doc": "WHO TRS 957, Annex 3",
+    "clause": "6.2; 6.4; 6.5; 6.6",
+    "citation": "Paraphrase: Compressors should be oil-free or fitted with oil removal filters; final filter H13; central systems should have 100% back-up with automatic changeover; alarms for supply failure and out-of-specification CO2/CO etc. to a permanently manned location; filtration per ISO 8573-1 and EN 12021.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Biological",
+   "item": "Are containment airlocks, change rooms and pass boxes interlocked to prevent simultaneous door opening, with exit showers where required?",
+   "activity": 2,
+   "risk": "Major",
+   "system": 1,
+   "elements": [
+    12
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    "BIO"
+   ],
+   "ref": {
+    "doc": "WHO TRS 957, Annex 3",
+    "clause": "8.2; 8.3",
+    "citation": "Paraphrase: Entry points should have interlocks preventing more than one door opening at once; changing rooms should include a step-over bench, and exit-side facilities should include showers.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Biological",
+   "item": "Are areas with exposed hazardous product held at negative pressure to the environment, with the facility well sealed and the final airlock to non-GMP areas positive?",
+   "activity": 2,
+   "risk": "Critical",
+   "system": 1,
+   "elements": [
+    12
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    "BIO"
+   ],
+   "ref": {
+    "doc": "WHO TRS 957, Annex 3",
+    "clause": "8.10; 8.11; 9.3",
+    "citation": "Paraphrase: Areas with exposed product should be at negative pressure relative to the environment; facility should be well sealed; the final containment airlock facing a non-GMP area should be at positive pressure relative to the environment.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Biological",
+   "item": "Are plans available showing room designations, pressure cascades, personnel/material flows and ventilation inlet/outlet positions for the containment facility?",
+   "activity": 1,
+   "risk": "Minor",
+   "system": 1,
+   "elements": [
+    12,
+    15
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    "BIO"
+   ],
+   "ref": {
+    "doc": "WHO TRS 957, Annex 3",
+    "clause": "8.6; 8.7; 8.9; 9.7",
+    "citation": "Paraphrase: Plans should show room designations and conditions of use; flows of people and products should be marked; plans should show ventilation inlets and outlets; a system description with schematics, filter specifications, air changes, pressure gradients and classes should be available.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Biological",
+   "item": "Are pressure alarms in place for cascade reversal, room pressure visible in each room, and supply/exhaust fans interlocked to maintain negative pressure during start/stop and failures?",
+   "activity": 2,
+   "risk": "Critical",
+   "system": 1,
+   "elements": [
+    12,
+    13
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    "BIO"
+   ],
+   "ref": {
+    "doc": "WHO TRS 957, Annex 3",
+    "clause": "9.3; 9.8; 10.6",
+    "citation": "Paraphrase: Pressure alarms should warn of cascade reversal; supply and exhaust fans should start and stop in sync; room pressure should be visible; fans should be interlocked so a failure does not cause airflow reversal.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Biological",
+   "item": "Is exhaust air from containment areas HEPA-filtered through safe-change/bag-in-bag-out housings and not recirculated (except within the same area with additional HEPA)?",
+   "activity": 2,
+   "risk": "Critical",
+   "system": 1,
+   "elements": [
+    12,
+    13
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    "BIO"
+   ],
+   "ref": {
+    "doc": "WHO TRS 957, Annex 3",
+    "clause": "9.3; 10.5; 11.1; 11.2",
+    "citation": "Paraphrase: Exhaust should go through HEPA filters and not be recirculated except within the same area with additional HEPA on return; exhaust should pass through safe-change or bag-in-bag-out housings; final filters H13.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Biological",
+   "item": "Are exhaust HEPA filters fitted with differential pressure gauges, monitored to prevent overloading, and leak-tested in situ per ISO 14644-3?",
+   "activity": 2,
+   "risk": "Major",
+   "system": 1,
+   "elements": [
+    13,
+    4
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    "BIO"
+   ],
+   "ref": {
+    "doc": "WHO TRS 957, Annex 3",
+    "clause": "11.4; 11.5; 11.7; 11.8",
+    "citation": "Paraphrase: All filter banks should have differential pressure gauges; filters monitored regularly; gauges show clean and change-out values; installed filters leak-tested per ISO 14644-3.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Biological",
+   "item": "Are exhaust outlets located high and away from air intakes, considering prevailing winds?",
+   "activity": 2,
+   "risk": "Major",
+   "system": 1,
+   "elements": [
+    12
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    "BIO"
+   ],
+   "ref": {
+    "doc": "WHO TRS 957, Annex 3",
+    "clause": "11.12",
+    "citation": "Paraphrase: Exhaust outlets should be far from air intakes and placed high, considering prevailing winds.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Biological",
+   "item": "Are records kept of safe disposal of contaminated filters and dust?",
+   "activity": 1,
+   "risk": "Minor",
+   "system": 1,
+   "elements": [
+    15,
+    3
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    "BIO"
+   ],
+   "ref": {
+    "doc": "WHO TRS 957, Annex 3",
+    "clause": "11.15",
+    "citation": "Paraphrase: Records of safe disposal of contaminated filters and dust must be kept.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Biological",
+   "item": "Are measures in place to prevent contaminants leaving on personnel garments (air/mist showers, change into clean garments after showering)?",
+   "activity": 2,
+   "risk": "Major",
+   "system": 6,
+   "elements": [
+    11,
+    3
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    "BIO"
+   ],
+   "ref": {
+    "doc": "WHO TRS 957, Annex 3",
+    "clause": "12.1; 12.2; 12.5",
+    "citation": "Paraphrase: Measures should prevent contaminants leaving on personnel garments; air showers should be designed to extract dust; personnel should change into clean garments after showering.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Biological",
+   "item": "Is hazardous product and residue prevented from escaping to atmosphere or directly to normal drains, with liquid effluent treated (e.g. inactivated) before discharge?",
+   "activity": 2,
+   "risk": "Critical",
+   "system": 1,
+   "elements": [
+    12,
+    3
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    "BIO"
+   ],
+   "ref": {
+    "doc": "WHO TRS 957, Annex 3",
+    "clause": "7.1; 7.3",
+    "citation": "Paraphrase: Product and residues must not escape to the atmosphere or enter normal drains directly; liquid effluent posing a risk should be treated before discharge to a municipal drain.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Biological",
+   "item": "Is all liquid and solid waste disposed of safely and documented, with external disposal contractors certified to handle hazardous products?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 5,
+   "elements": [
+    3,
+    7
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    "BIO"
+   ],
+   "ref": {
+    "doc": "WHO TRS 957, Annex 3",
+    "clause": "13.1; 13.2",
+    "citation": "Paraphrase: Liquid and solid waste should be handled so it poses no risk; disposal should be safe and documented; external contractors must be certified for hazardous products.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Biological",
+   "item": "Are containment premises and equipment designed for cleaning and decontamination?",
+   "activity": 2,
+   "risk": "Major",
+   "system": 1,
+   "elements": [
+    12,
+    3
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    "BIO"
+   ],
+   "ref": {
+    "doc": "WHO TRS 957, Annex 3",
+    "clause": "8.5",
+    "citation": "Paraphrase: Premises and equipment should be designed for cleaning and decontamination.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Biological",
+   "item": "Is emergency power considered to maintain safe containment operation during power failure?",
+   "activity": 2,
+   "risk": "Major",
+   "system": 1,
+   "elements": [
+    12
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    "BIO"
+   ],
+   "ref": {
+    "doc": "WHO TRS 957, Annex 3",
+    "clause": "9.9",
+    "citation": "Paraphrase: Emergency power should be considered to maintain safe operation.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Biological",
+   "item": "Is regular maintenance performed to keep containment HVAC parameters within tolerances, and are containment systems qualified per WHO guidance?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 1,
+   "elements": [
+    13,
+    4
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    "BIO"
+   ],
+   "ref": {
+    "doc": "WHO TRS 957, Annex 3",
+    "clause": "14.1; 15.1",
+    "citation": "Paraphrase: Regular maintenance should keep all parameters within specified tolerances; system qualification and validation should follow WHO guidelines.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Basic",
+   "item": "Are waste materials stored safely pending disposal (separate enclosed storage for toxic/flammable) and removed regularly without accumulation?",
+   "activity": 2,
+   "risk": "Minor",
+   "system": 1,
+   "elements": [
+    3,
+    12
+   ],
+   "areas": [
+    1,
+    4
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1025, Annex 6",
+    "clause": "4 (citing TRS 986 A2 14.44; 14.45)",
+    "citation": "Paraphrase: Provisions should be made for the proper and safe storage of waste materials awaiting disposal; waste material should not be allowed to accumulate and should be removed at regular, frequent intervals.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Basic",
+   "item": "Does the site maintain a risk assessment for contaminants (including antimicrobials and biological agents) released to the environment via waste streams?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 5,
+   "elements": [
+    1
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1025, Annex 6",
+    "clause": "4",
+    "citation": "Paraphrase: Manufacturers should consider keeping a risk assessment for all contaminants released to the environment and the associated AMR risk; waste-stream analysis should be repeated whenever production changes affect waste streams.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Basic",
+   "item": "Are records kept of waste quantity and nature, analytical data, and collection, treatment and disposal reports, at the facility even when contractors are used?",
+   "activity": 1,
+   "risk": "Minor",
+   "system": 5,
+   "elements": [
+    15,
+    7
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1025, Annex 6",
+    "clause": "4",
+    "citation": "Paraphrase: Records should cover waste quantity and nature, analytical data, collection, treatment and disposal reports; documentation should be kept at the facility even when an external contractor is used.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Basic",
+   "item": "Is the rationale and risk assessment for the chosen effluent decontamination/inactivation method documented, with analytical data demonstrating effectiveness?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 5,
+   "elements": [
+    4,
+    15
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1025, Annex 6",
+    "clause": "4",
+    "citation": "Paraphrase: Analytical data showing conversion to non-hazardous material should be available and up to date; documentation of the rationale and risk assessment for the chosen decontamination method should be kept.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Basic",
+   "item": "Where effluent treatment is not yet in place for all streams, is a time-limited strategy with milestones documented?",
+   "activity": 1,
+   "risk": "Minor",
+   "system": 5,
+   "elements": [
+    1
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1025, Annex 6",
+    "clause": "4",
+    "citation": "Paraphrase: If treatment is not yet in place for all streams, a time-limited strategy with milestones should be documented.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Basic",
+   "item": "Do self-inspections cover environmental aspects of waste and effluent control?",
+   "activity": 1,
+   "risk": "Others",
+   "system": 5,
+   "elements": [
+    8
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1025, Annex 6",
+    "clause": "4",
+    "citation": "Paraphrase: Manufacturers should use these points in self-audits.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Basic",
+   "item": "Do QC laboratories have procedures for safe removal of toxic chemical and biological waste, reagents, samples, solvents and air filters?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    3,
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1025, Annex 6",
+    "clause": "4 (citing TRS 957 A1 7.6)",
+    "citation": "Paraphrase: Procedures should be in place for the safe removal of types of waste, including toxic chemical and biological waste, reagents, samples, solvents and air filters.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "QC",
+   "item": "Are chromatographic systems selected via vendor qualification and qualified (URS, DQ, IQ, OQ, PQ) under a risk-based approach described in an authorized document?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    4,
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1025, Annex 4",
+    "clause": "3.2; 4.1; 4.2; 4.3",
+    "citation": "Paraphrase: Supplier selection and vendor qualification should confirm suitability; scope of qualification should be set by risk management covering hardware and software; approach described in an authorized document; stages may include URS, DQ, FAT, SAT, IQ, OQ, PQ.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "QC",
+   "item": "Were CDS password control, audit trail, access and privileges verified during qualification?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    4,
+    15
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1025, Annex 4",
+    "clause": "4.6",
+    "citation": "Paraphrase: Password control, audit trail, access and privileges should be described and verified during qualification.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "QC",
+   "item": "Are chromatography instruments maintained and calibrated per written procedures, with out-of-calibration impact assessed and CAPA documented?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    13,
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1025, Annex 4",
+    "clause": "4.7; 4.8",
+    "citation": "Paraphrase: Maintenance, preventive maintenance and calibration should follow written procedures with records; out-of-calibration results require root cause, impact and risk assessment and documented CAPA.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "QC",
+   "item": "Is CDS user access managed by SOP with current user/group lists, justified privileges matching procedures, and administrator rights not given to analysts?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    15
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1025, Annex 4",
+    "clause": "5.1; 5.2; 5.4; 5.5; 5.6",
+    "citation": "Paraphrase: An SOP should govern creating and deleting users and privileges; an up-to-date record should be maintained; privileges should be justified; procedures should reflect privileges set electronically; administrator rights should not be given to other users.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "QC",
+   "item": "Are full CDS audit trails enabled from installation throughout the life-cycle and stored with each analysis data set?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    15
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1025, Annex 4",
+    "clause": "6.1; 6.2; 6.4",
+    "citation": "Paraphrase: Audit trails should record users, dates, times, original data, changes and reasons; full audit trails should be enabled from installation and remain enabled throughout the life-cycle; audit trails should be stored with the data set.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "QC",
+   "item": "Are CDS audit trails reviewed per SOP both per sequence/sample set and periodically, with evidence of review?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    15,
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1025, Annex 4",
+    "clause": "6.3",
+    "citation": "Paraphrase: Audit trails should be reviewed under an SOP covering system and project audit trails; review should be regular (per sequence or sample set) and periodic, with evidence.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "QC",
+   "item": "Are CDS date/time settings locked with controlled access to changes?",
+   "activity": 2,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    15
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1025, Annex 4",
+    "clause": "7.1; 7.2; 7.3",
+    "citation": "Paraphrase: Date and time functions should be enabled and locked, with controlled access to changes including time zone; all GMP actions should be date- and time-tracked.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "QC",
+   "item": "Are chromatography systems networked with central data storage, or stand-alone systems controlled by a risk assessment covering access, audit trail, backup and data management?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    15
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1025, Annex 4",
+    "clause": "8.3; 8.4",
+    "citation": "Paraphrase: Systems should preferably be networked with data stored on a centralized server; stand-alone systems should be managed under a risk assessment covering access, privileges, date and time, audit trail, backup and data management.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "QC",
+   "item": "Are mobile phases, buffers and solvents prepared, labelled and used within justified time limits per procedures, with preparation records and appropriate grade reagents?",
+   "activity": 2,
+   "risk": "Minor",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1025, Annex 4",
+    "clause": "9.1; 9.2; 9.3; 9.4",
+    "citation": "Paraphrase: Solvents, buffers and mobile phases should be prepared, stored and used per authorized procedures within justified timelines; records should be kept; chemicals should be of appropriate grade; mobile phases filtered and degassed when required.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "QC",
+   "item": "Are columns from approved suppliers, verified on receipt, uniquely identified with a usage log (injections, washing) and stored properly?",
+   "activity": 2,
+   "risk": "Minor",
+   "system": 2,
+   "elements": [
+    13,
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1025, Annex 4",
+    "clause": "10.2; 10.3; 10.8; 10.9; 10.10",
+    "citation": "Paraphrase: Columns should come from approved suppliers; be verified on receipt; column use should be traceably recorded with unique ID, injection count and washing history; washed per procedures; stored so they are not damaged.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "QC",
+   "item": "Are samples, standards and solutions traceable to receipt/preparation records and used within defined time limits?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    17,
+    15
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1025, Annex 4",
+    "clause": "11.2; 11.4; 11.5; 11.6",
+    "citation": "Paraphrase: Received samples should be recorded; samples, blanks and standards prepared per specifications with records; standards traceable to purchase, preparation and storage records; solutions used within defined timelines.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "QC",
+   "item": "Is the injection sequence defined and verified before the run, including blanks for carry-over and bracketing standards at defined intervals?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1025, Annex 4",
+    "clause": "11.7; 11.8; 11.12",
+    "citation": "Paraphrase: The sample set should be defined and vials verified for correct injection sequence; carry-over should be controlled e.g. with blanks; bracketing standards should be included at defined intervals.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "QC",
+   "item": "Are trial/system-check injections prohibited or, if allowed, governed by authorized procedure with results retained with the sample set and using only standards?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    15,
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1025, Annex 4",
+    "clause": "11.9",
+    "citation": "Paraphrase: Trial and system check injections are not recommended; exceptions need authorized procedures and results should be saved with the sample set results; normally only standards are used.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "QC",
+   "item": "Is system suitability part of each sample set with predefined acceptance criteria met before and throughout the analysis?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1025, Annex 4",
+    "clause": "11.10; 11.11",
+    "citation": "Paraphrase: SST should be part of the sample set and must meet criteria before and throughout analysis; acceptance criteria should be set for SST, bracketing standards, relative retention and peak shape.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "QC",
+   "item": "Are processing methods created by authorized personnel and not modified without approval, with changes traceable in the audit trail?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    15
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1025, Annex 4",
+    "clause": "12.3; 12.4",
+    "citation": "Paraphrase: Methods should be created and saved by authorized personnel; saved methods should not be modified unless approved; methods should be traceable and reflected in the audit trail.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "QC",
+   "item": "Is manual integration permitted only per authorized procedure, in exceptional justified cases, by trained users, with authorization and justification recorded?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    15,
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1025, Annex 4",
+    "clause": "13.1; 13.5; 13.6",
+    "citation": "Paraphrase: Peak areas should be integrated accurately and consistently; manual integration should follow authorized procedures with records of authorization and justification; manual baseline setting only in exceptional cases by trained users.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "QC",
+   "item": "Are atypical peak shapes investigated and integration of unresolved peaks governed by a defined, justified policy?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1025, Annex 4",
+    "clause": "13.3; 13.4",
+    "citation": "Paraphrase: For unresolved peaks the laboratory should have clear policies describing and justifying the integration type; atypical peak shapes should be investigated.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "QC",
+   "item": "Are chromatographic data backed up per procedure with backups stored at a separate location, restoration periodically tested and disaster recovery defined?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    15
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1025, Annex 4",
+    "clause": "14.3; 14.4; 14.6; 14.7",
+    "citation": "Paraphrase: Data should be backed up per procedures with proof recorded; backups kept at a separate location with random restoration checks; recovery procedures for disasters; complete data retained for appropriate periods.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Stability",
+   "item": "Is there a written ongoing stability programme protocol with results in a formal report available on site?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    17,
+    15
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1010, Annex 10",
+    "clause": "2.2.13",
+    "citation": "Paraphrase: The ongoing stability programme should be described in a written protocol and results presented in a formal report available on site.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Stability",
+   "item": "Is at least one production batch per year per strength and primary pack type added to the ongoing stability programme (unless none produced)?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1010, Annex 10",
+    "clause": "2.2.13",
+    "citation": "Paraphrase: At least one batch per year per strength and primary pack type should be included, unless none is produced.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Stability",
+   "item": "Are OOS results and significant atypical trends in stability studies investigated and confirmed significant changes reported immediately to the competent authority?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    17,
+    1
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1010, Annex 10",
+    "clause": "2.1.11; 2.2.13",
+    "citation": "Paraphrase: OOS results and significant atypical trends must be investigated; OOS results or confirmed significant change must be reported immediately to the relevant competent authorities; a written summary must be available on site and periodically reviewed.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Stability",
+   "item": "Are stability storage chambers controlled within defined tolerances, monitored and recorded, with excursions (especially >24 h) assessed and reported?",
+   "activity": 2,
+   "risk": "Major",
+   "system": 1,
+   "elements": [
+    13,
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1010, Annex 10",
+    "clause": "2.1.7; 2.2.7",
+    "citation": "Paraphrase: Equipment must control conditions within defined tolerances; conditions must be monitored and recorded; excursions due to equipment failure should be assessed and reported; excursions beyond tolerance for more than 24 hours must be described and their effects assessed.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Stability",
+   "item": "Are stability samples tested with validated stability-indicating methods at defined time points, with deviations from schedule recorded and justified?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1010, Annex 10",
+    "clause": "2.2.5; 2.2.6",
+    "citation": "Paraphrase: Analytical procedures should be fully validated and stability-indicating; time points should be defined relative to t0; testing should be completed as soon as possible and deviations recorded and justified.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Stability",
+   "item": "Are stability studies conducted on product in the proposed/marketed primary container-closure system, with orientation defined where closure contact may affect stability?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1010, Annex 10",
+    "clause": "2.2.4; 2.2.7",
+    "citation": "Paraphrase: Testing should use the proposed primary container-closure system; the protocol should state product orientation and its rationale where closure contact may affect stability.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Stability",
+   "item": "Are stability studies or commitments initiated when changes (variations) may affect product stability?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 5,
+   "elements": [
+    1,
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1010, Annex 10",
+    "clause": "2.2.12",
+    "citation": "Paraphrase: Stability studies or commitments are required when changes may affect stability.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Stability",
+   "item": "Is the label storage statement directly linked to demonstrated stability data and is an expiry date shown on the container label?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 4,
+   "elements": [
+    17,
+    15
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1010, Annex 10",
+    "clause": "2.2.10",
+    "citation": "Paraphrase: A direct link must exist between the label storage statement and demonstrated stability; an expiry date should be displayed on the container label; storage statements must not compensate for inadequate packaging.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Stability",
+   "item": "Are in-use stability studies (e.g. multidose vials after opening) performed simulating practical use, and bulk hold times over 30 days evaluated?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1010, Annex 10",
+    "clause": "2.2.11",
+    "citation": "Paraphrase: In-use testing should simulate practical use including withdrawal and preservative content, using at least two batches; bulk hold times exceeding 30 days should be evaluated and studied.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Basic",
+   "item": "Is temperature mapping performed for storage areas, cold rooms, refrigerators and freezers (and humidity mapping where relevant)?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 3,
+   "elements": [
+    2,
+    4
+   ],
+   "areas": [
+    4
+   ],
+   "paths": [
+    "VAX"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1025, Annex 7",
+    "clause": "12.36",
+    "citation": "Paraphrase: Temperature mapping should be carried out in storage areas, refrigerators and freezers, and humidity mapping where relevant.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Basic",
+   "item": "Are storage temperatures controlled, monitored at regular intervals and recorded, with records reviewed and monitoring equipment calibrated?",
+   "activity": 2,
+   "risk": "Critical",
+   "system": 3,
+   "elements": [
+    2
+   ],
+   "areas": [
+    4
+   ],
+   "paths": [
+    "VAX"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1025, Annex 7",
+    "clause": "12.22; 12.37",
+    "citation": "Paraphrase: Storage areas should stay within specified temperature limits; temperature and relative humidity should be controlled and monitored at regular intervals; data should be recorded and reviewed; monitoring equipment calibrated.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Basic",
+   "item": "Are cold-chain products handled as a priority on receipt, with transport temperature data reviewed before acceptance?",
+   "activity": 2,
+   "risk": "Major",
+   "system": 3,
+   "elements": [
+    2
+   ],
+   "areas": [
+    4
+   ],
+   "paths": [
+    "VAX"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1025, Annex 7",
+    "clause": "12.16; 18.8",
+    "citation": "Paraphrase: Temperature-controlled products should be handled as a priority; transport temperature data should be reviewed on receipt; products requiring specific storage should be processed without delay.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Basic",
+   "item": "Is stock rotated according to FEFO, with products nearing expiry removed from usable stock?",
+   "activity": 2,
+   "risk": "Minor",
+   "system": 3,
+   "elements": [
+    14
+   ],
+   "areas": [
+    4
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1025, Annex 7",
+    "clause": "12.30; 13.4",
+    "citation": "Paraphrase: Stock should be rotated and FEFO followed; stock should be checked regularly for items nearing expiry and removed from usable stock.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Basic",
+   "item": "Are rejected, recalled, returned and suspected falsified products segregated in secure, clearly identified areas?",
+   "activity": 2,
+   "risk": "Major",
+   "system": 3,
+   "elements": [
+    14,
+    6
+   ],
+   "areas": [
+    4
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1025, Annex 7",
+    "clause": "12.18; 20.3",
+    "citation": "Paraphrase: Rejected products should be segregated and securely stored; suspected substandard/falsified products should be stored in a secure, segregated, clearly identified area with controlled access.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Basic",
+   "item": "Are returned products quarantined under maintained storage conditions and destroyed unless quality is confirmed by authorized critical assessment?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 3,
+   "elements": [
+    14,
+    2
+   ],
+   "areas": [
+    4
+   ],
+   "paths": [
+    "VAX"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1025, Annex 7",
+    "clause": "9.2; 9.3; 9.4",
+    "citation": "Paraphrase: Returned products should be quarantined with storage conditions maintained; destroyed unless quality is confirmed after critical assessment; if quality is in doubt they should not be reissued.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Basic",
+   "item": "Is the recall procedure effectiveness checked annually, with distribution records accessible and a final report reconciling quantities?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 5,
+   "elements": [
+    6
+   ],
+   "areas": [
+    3
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1025, Annex 7",
+    "clause": "10.2; 10.7; 10.8",
+    "citation": "Paraphrase: The procedure's effectiveness should be checked annually; distribution records should be readily accessible; a final recall report should reconcile delivered and recovered quantities.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Basic",
+   "item": "Are transport vehicles and containers qualified where applicable, with cooling systems maintained and transport conditions monitored, recorded and available?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 3,
+   "elements": [
+    2,
+    4
+   ],
+   "areas": [
+    3
+   ],
+   "paths": [
+    "VAX"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1025, Annex 7",
+    "clause": "18.24; 18.25; 18.26",
+    "citation": "Paraphrase: Transport vehicles should be qualified where applicable with a maintenance programme for cooling systems; environmental conditions in transport should be maintained, monitored and recorded; monitoring instruments calibrated.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Basic",
+   "item": "Are written procedures in place for temperature deviations during storage and transit, with deviations reported to supplier and recipient and investigated?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 3,
+   "elements": [
+    2,
+    1
+   ],
+   "areas": [
+    3,
+    4
+   ],
+   "paths": [
+    "VAX"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1025, Annex 7",
+    "clause": "18.40; 18.43",
+    "citation": "Paraphrase: Written procedures should address temperature deviations; deviations in transit should be reported to supplier, distributor and recipient; transit problems should be recorded, reported and investigated.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Basic",
+   "item": "Are precautions defined for shipments using dry ice or liquid nitrogen, and are shipment containers labelled with handling and storage conditions?",
+   "activity": 2,
+   "risk": "Minor",
+   "system": 4,
+   "elements": [
+    2
+   ],
+   "areas": [
+    3
+   ],
+   "paths": [
+    "VAX"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1025, Annex 7",
+    "clause": "18.28; 18.29",
+    "citation": "Paraphrase: Shipment containers should be labelled with handling and storage conditions; care should be taken with dry ice and liquid nitrogen in shipment containers.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Basic",
+   "item": "Are products supplied only to authorized entities after verifying their authorization?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 3,
+   "elements": [
+    2
+   ],
+   "areas": [
+    3
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1025, Annex 7",
+    "clause": "18.32; 18.33",
+    "citation": "Paraphrase: Products should be supplied only to authorized entities with written proof of authorization obtained first; dispatch only after a valid documented order.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Basic",
+   "item": "Are outsourced storage/transport activities covered by written contracts defining GSP/GDP responsibilities, with the contract acceptor assessed and audited?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 5,
+   "elements": [
+    7
+   ],
+   "areas": [
+    3
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 1025, Annex 7",
+    "clause": "19.2; 19.3",
+    "citation": "Paraphrase: A written contract should define responsibilities including GSP/GDP compliance, training and periodic audits; the contract giver should assess the contract acceptor before entering the contract.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Basic",
+   "item": "Are cold rooms, freezer rooms and temperature-controlled stores capable of maintaining set-point ranges across the full annual ambient range, connected to UPS and alarmed?",
+   "activity": 2,
+   "risk": "Critical",
+   "system": 1,
+   "elements": [
+    12,
+    2
+   ],
+   "areas": [
+    4
+   ],
+   "paths": [
+    "VAX"
+   ],
+   "ref": {
+    "doc": "WHO TRS 961, Annex 9",
+    "clause": "4.3",
+    "citation": "Paraphrase: Rooms, cold rooms and freezer rooms should be capable of maintaining the defined temperature range across the site's full annual ambient range, with low-temperature protection, UPS connection and alarms.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Basic",
+   "item": "Are vaccine refrigerators and freezers purpose-built (household units only if independently tested to a pharmaceutical standard)?",
+   "activity": 2,
+   "risk": "Major",
+   "system": 1,
+   "elements": [
+    13
+   ],
+   "areas": [
+    4
+   ],
+   "paths": [
+    "VAX"
+   ],
+   "ref": {
+    "doc": "WHO TRS 961, Annex 9",
+    "clause": "4.3",
+    "citation": "Paraphrase: Refrigerators and freezers should be purpose-built; household units are acceptable only if independently tested against a recognized pharmaceutical standard.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Basic",
+   "item": "Is net cold storage capacity sufficient for peak stock, including transit components such as gel packs/ice packs?",
+   "activity": 2,
+   "risk": "Minor",
+   "system": 1,
+   "elements": [
+    12
+   ],
+   "areas": [
+    4
+   ],
+   "paths": [
+    "VAX"
+   ],
+   "ref": {
+    "doc": "WHO TRS 961, Annex 9",
+    "clause": "4.2",
+    "citation": "Paraphrase: Net storage capacity must cover peak stock, including transit components like gel packs, and allow FIFO or EEFO handling.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Basic",
+   "item": "Were new temperature-controlled stores qualified before use, showing empty and loaded temperature profiles, unsuitable zones and hold-over time during power failure, and requalified after changes?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 1,
+   "elements": [
+    4
+   ],
+   "areas": [
+    4
+   ],
+   "paths": [
+    "VAX"
+   ],
+   "ref": {
+    "doc": "WHO TRS 961, Annex 9",
+    "clause": "4.7",
+    "citation": "Paraphrase: New storage areas and equipment must be qualified before use; qualification should show the air temperature profile when empty and loaded, define zones unsuitable for storage, and show how long temperatures take to exceed limits during power failure; requalify after changes.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Basic",
+   "item": "Are temperature control sensors placed at mapped hot/cold spots and independent of the monitoring system?",
+   "activity": 2,
+   "risk": "Major",
+   "system": 1,
+   "elements": [
+    13
+   ],
+   "areas": [
+    4
+   ],
+   "paths": [
+    "VAX"
+   ],
+   "ref": {
+    "doc": "WHO TRS 961, Annex 9",
+    "clause": "4.5.1",
+    "citation": "Paraphrase: Control sensors should be accurate to ±0.5 °C, calibrated, placed at hot and cold spots identified by temperature mapping, and independent of the monitoring system.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Basic",
+   "item": "Do monitoring sensors record at least six times per hour, with records checked twice daily including holidays and monitoring continuing during power failure?",
+   "activity": 2,
+   "risk": "Major",
+   "system": 1,
+   "elements": [
+    13,
+    15
+   ],
+   "areas": [
+    4
+   ],
+   "paths": [
+    "VAX"
+   ],
+   "ref": {
+    "doc": "WHO TRS 961, Annex 9",
+    "clause": "4.5.2",
+    "citation": "Paraphrase: Monitoring sensors should be accurate to ±0.5 °C (electronic); records at least six times per hour per sensor and checked twice daily including public holidays; monitoring should continue independently during power failure.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Basic",
+   "item": "Do temperature alarms detect worst-case positions with visual/audible and after-hours remote alerts, and are alarms functionally checked at least every six months?",
+   "activity": 2,
+   "risk": "Critical",
+   "system": 1,
+   "elements": [
+    13
+   ],
+   "areas": [
+    4
+   ],
+   "paths": [
+    "VAX"
+   ],
+   "ref": {
+    "doc": "WHO TRS 961, Annex 9",
+    "clause": "4.6.1; 4.10.3",
+    "citation": "Paraphrase: Temperature alarm sensors should be placed to detect worst-case conditions; visual alarms, preferably audible and after-hours SMS alerts; alarms should be functionally checked at least every six months at their set points with records.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Basic",
+   "item": "Are temperature monitoring devices calibrated at least annually against a certified traceable standard across the operating range?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 1,
+   "elements": [
+    13
+   ],
+   "areas": [
+    4
+   ],
+   "paths": [
+    "VAX"
+   ],
+   "ref": {
+    "doc": "WHO TRS 961, Annex 9",
+    "clause": "4.10.1; 4.10.2",
+    "citation": "Paraphrase: Devices should be calibrated at least annually against a certified, traceable standard across their full operating range.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Basic",
+   "item": "Is there a planned preventive maintenance programme for refrigeration equipment and a contingency plan to relocate product on failure?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 1,
+   "elements": [
+    13
+   ],
+   "areas": [
+    4
+   ],
+   "paths": [
+    "VAX"
+   ],
+   "ref": {
+    "doc": "WHO TRS 961, Annex 9",
+    "clause": "4.9",
+    "citation": "Paraphrase: Planned preventive maintenance is required; a contingency plan must move products from failed equipment.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Basic",
+   "item": "Are UPS and generators for cold-chain equipment regularly tested and serviced with records, and is a power-failure contingency plan in place?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 1,
+   "elements": [
+    12,
+    13
+   ],
+   "areas": [
+    4
+   ],
+   "paths": [
+    "VAX"
+   ],
+   "ref": {
+    "doc": "WHO TRS 961, Annex 9",
+    "clause": "3.9.1; 3.9.2",
+    "citation": "Paraphrase: UPS and generators must be regularly tested and serviced with records; a power-failure contingency plan is required.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Basic",
+   "item": "Have shipping routes been profiled and qualified (weather data, laboratory and field tests) to select suitable transport equipment?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 3,
+   "elements": [
+    4,
+    2
+   ],
+   "areas": [
+    3
+   ],
+   "paths": [
+    "VAX"
+   ],
+   "ref": {
+    "doc": "WHO TRS 961, Annex 9",
+    "clause": "6.3",
+    "citation": "Paraphrase: Routes should be profiled and qualified using weather data, laboratory tests and field tests to select suitable equipment for anticipated conditions.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Basic",
+   "item": "Are passive and active shipping containers qualified for the route ambient profile, defining min/max load, thermal mass, conditioning of packs and monitor placement?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 3,
+   "elements": [
+    4,
+    2
+   ],
+   "areas": [
+    3
+   ],
+   "paths": [
+    "VAX"
+   ],
+   "ref": {
+    "doc": "WHO TRS 961, Annex 9",
+    "clause": "6.8.3; 6.8.4",
+    "citation": "Paraphrase: Passive containers including ancillary packs and dunnage must be qualified, defining minimum and maximum load and thermal mass, monitor placement and route ambient profile; active containers must be qualified to maintain product within stability limits.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Basic",
+   "item": "Is vaccine packed exactly per the qualified configuration with protection against freezing, and are freeze indicators/data loggers used and their status recorded on arrival?",
+   "activity": 2,
+   "risk": "Critical",
+   "system": 4,
+   "elements": [
+    2,
+    16
+   ],
+   "areas": [
+    3
+   ],
+   "paths": [
+    "VAX"
+   ],
+   "ref": {
+    "doc": "WHO TRS 961, Annex 9",
+    "clause": "6.5.4; 6.9",
+    "citation": "Paraphrase: Packing must follow the exact qualified configuration and protect against freezing, light, moisture and dry ice effects; freeze indicators or electronic loggers should monitor containers and indicator status must be recorded on arrival.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Basic",
+   "item": "Is transit temperature documented for every internal and external shipment?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 3,
+   "elements": [
+    2,
+    15
+   ],
+   "areas": [
+    3
+   ],
+   "paths": [
+    "VAX"
+   ],
+   "ref": {
+    "doc": "WHO TRS 961, Annex 9",
+    "clause": "6.5.2",
+    "citation": "Paraphrase: Monitoring should record at least six times per hour per sensor, and transit temperatures should be documented for every internal and external shipment.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Basic",
+   "item": "Are products with unacceptable temperature excursions quarantined and evaluated, with excursion action plans rehearsed and records reviewed monthly?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 3,
+   "elements": [
+    2,
+    1
+   ],
+   "areas": [
+    3,
+    4
+   ],
+   "paths": [
+    "VAX"
+   ],
+   "ref": {
+    "doc": "WHO TRS 961, Annex 9",
+    "clause": "8.2.2; 9.1; 9.3.1",
+    "citation": "Paraphrase: Products with unacceptable excursions must be quarantined and all excursions evaluated; action plans for temperature excursions must exist and staff rehearse emergency responses; records reviewed monthly and systematic excursions corrected.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Basic",
+   "item": "Are temperature records kept per batch and retained for at least one year after product shelf-life?",
+   "activity": 1,
+   "risk": "Minor",
+   "system": 3,
+   "elements": [
+    15
+   ],
+   "areas": [
+    4
+   ],
+   "paths": [
+    "VAX"
+   ],
+   "ref": {
+    "doc": "WHO TRS 961, Annex 9",
+    "clause": "9.2.2; 9.2",
+    "citation": "Paraphrase: Temperature records including excursions must be kept per batch; temperature and humidity records kept for at least one year after shelf life.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Basic",
+   "item": "Are staff and drivers handling time- and temperature-sensitive products trained regularly with records kept?",
+   "activity": 1,
+   "risk": "Minor",
+   "system": 5,
+   "elements": [
+    10
+   ],
+   "areas": [
+    3,
+    4
+   ],
+   "paths": [
+    "VAX"
+   ],
+   "ref": {
+    "doc": "WHO TRS 961, Annex 9",
+    "clause": "12.1.1; 12.1.2",
+    "citation": "Paraphrase: Staff and drivers need regular training, with specialist training for controlled or hazardous products, and records must be kept.",
+    "verbatim": false
+   },
+   "old_ids": []
+  }
+ ],
+ "crosswalk": [],
+ "unreached": [],
+ "notes": "Sources read via WebFetch (summaries); all citations are paraphrases (verbatim:false). TRS 1067 A2 read from cdn.who.int; TRS 961 A9 read from EDA Egypt-hosted copy of the WHO PDF; TRS 1025 A6 items cite TRS 986/957 clauses as reproduced in Annex 6 section 4."
+}

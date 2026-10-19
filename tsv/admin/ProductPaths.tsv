@@ -1,0 +1,14 @@
+ID	category1	category2	category3	category4	category5	
+2	Inspected Medicinal Product	Chemical	Chemical Drug Product	Sterile	Terminal Sterilization	
+3	Inspected Medicinal Product	Chemical	Chemical Drug Product	Sterile	Aspetic Processing	
+4	Inspected Medicinal Product	Biological	Biological Drug Substance	Drug Substance-Vaccine	Vaccine-Live	
+5	Inspected Medicinal Product	Biological	Biological Drug Substance	Drug Substance-Vaccine	BSL-3 or BSL-4	
+6	Inspected Medicinal Product	Biological	Biological Drug Substance	Drug Substance-Vaccine	BSL-2	
+7	Inspected Medicinal Product	Biological	Biological Drug Substance	Drug Substance-Vaccine	Killed	
+8	Inspected Medicinal Product	Biological	Biological Drug Substance	Drug Substance-Vaccine	Recombinant	
+9	Inspected Medicinal Product	Biological	Biological Drug Substance	Drug Substance-Blood and Plasma Derived Product		
+10	Inspected Medicinal Product	Biological	Biological Drug Product	Drug Product-Vaccine	Non Live	
+11	Inspected Medicinal Product	Chemical	Chemical Drug Product	Non Sterile		
+12	Inspected Medicinal Product	Biological	Biological Drug Product	Drug Product-Blood and Plasma Derived Products		
+13	Inspected Medicinal Product	Biological	Biological Drug Product	Drug Product-Vaccine	Live	
+14	Inspected Medicinal Product	Chemical	Chemical Drug Substance	API		

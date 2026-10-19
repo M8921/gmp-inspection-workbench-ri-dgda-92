@@ -1,0 +1,7 @@
+app/test/*.png
+app/test/*.doc
+app/test/*.xlsx
+app/test/*.json
+app/test/GMP_Inspection_Workbench.html
+app/test/old.html
+__pycache__/

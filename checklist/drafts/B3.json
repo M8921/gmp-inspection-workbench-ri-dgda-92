@@ -1,0 +1,3377 @@
+{
+ "tag": "B3",
+ "items": [
+  {
+   "category": "Vaccine-OPV",
+   "item": "Are all WCB containers treated identically and, once removed from storage, never returned to the cell bank stock?",
+   "activity": 2,
+   "risk": "Critical",
+   "system": 3,
+   "elements": [
+    14,
+    16
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 2",
+    "clause": "A.1.4",
+    "citation": "Paraphrase: Working cell bank: all containers must be treated identically, and once removed from storage must not be returned.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-OPV",
+   "item": "Are NRA-approved identity tests performed on the MCB and WCB (WCB identified by e.g. biochemical, immunological or genetic markers)?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 2",
+    "clause": "A.3.1.2",
+    "citation": "Paraphrase: Identity tests on the MCB and WCB should be approved by the NRA; the WCB should be identified by means of, inter alia, biochemical tests.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-OPV",
+   "item": "Are the sources of animal-derived culture medium components (serum, trypsin, albumin) approved and compliant with WHO TSE guidelines, with irradiation or other treatment of reagents validated so biological properties are retained?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 3,
+   "elements": [
+    14
+   ],
+   "areas": [
+    4,
+    2
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 2",
+    "clause": "A.3.1.3",
+    "citation": "Paraphrase: The source(s) of animal components should be approved by the NRA and comply with WHO TSE guidelines; human albumin and materials of animal origin should comply with current WHO guidelines; irradiation dose must be low enough for the biological properties of the reagents to be retained; bovine trypsin source approved; recombinant trypsin should not be assumed free from contamination risk.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-OPV",
+   "item": "Are the poliovirus production strains identified by historical records covering origin and subsequent manipulation, and are only NRA-approved strains used?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 3,
+   "elements": [
+    14,
+    15
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 2",
+    "clause": "A.3.2.1",
+    "citation": "Paraphrase: Strains of poliovirus used in the production of OPV should be identified by historical records, which should include information on their origin; only virus strains approved by the NRA should be used.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-OPV",
+   "item": "Are virus seed lots unpurified and prepared by a single passage from the strain/master seed lot as defined for the approved seed lot system?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 6,
+   "elements": [
+    16
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 2",
+    "clause": "A.3.2.2",
+    "citation": "Paraphrase: Vaccine production should be based on the seed lot system. Virus-seed lots should not be purified and should be prepared by a single passage from the virus strain and the virus master seed lot.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-OPV",
+   "item": "Have master, submaster and working seed lots been shown free of detectable extraneous viruses and SV40 DNA, with the sensitivity of the PCR assays established?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 2",
+    "clause": "A.3.2.3",
+    "citation": "Paraphrase: Virus master, submaster and working seed lots should be shown to be free from detectable extraneous viruses and from detectable SV40 DNA; the sensitivity of the PCR assays for the genomic regions used should be established.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-OPV",
+   "item": "Are seed viruses tested by MAPREC or temperature-sensitivity (rct40) assays, with at least three consecutive monovalent bulks from a new seed meeting the in vitro criteria?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 2",
+    "clause": "A.3.2.4.1",
+    "citation": "Paraphrase: Seed viruses should be tested with MAPREC assays or temperature-sensitivity assays; at least three consecutive monovalent bulks prepared from the seed virus should meet the criteria.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-OPV",
+   "item": "Has each new working seed been evaluated for neurovirulence in an NRA-approved test (nonhuman primate test per Appendix 2 or TgmNVT) meeting the acceptance criteria of A.4.4.7.2?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 2",
+    "clause": "A.3.2.4.2",
+    "citation": "Paraphrase: New virus working seeds should be evaluated for neurovirulence; the test should be approved by the NRA; NHP test carried out per Appendix 2; use of TgmNVT approved by the NRA; should meet criteria in A.4.4.7.2.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-OPV",
+   "item": "Where genotype characterization (e.g. sequencing) of seeds is used, are the methods scientifically validated and approved?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    4,
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 2",
+    "clause": "A.3.2.5",
+    "citation": "Paraphrase: Genotype characterization methods should be scientifically validated and approved by the NRA.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-OPV",
+   "item": "Are control-cell haemadsorption tests (25% of cultures; guinea-pig red cells stored <=7 days at 2-8 C; readings at 2-8 C and 20-25 C) and indicator cell tests (10 ml pooled fluid, >=1:4 dilution, 35-37 C for >=14 days) performed as specified?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 2",
+    "clause": "A.4.1.2; A.4.1.3",
+    "citation": "Paraphrase: 25% of control cells tested with guinea-pig red cells stored not more than seven days at 2-8 C, read after 30 min at 2-8 C and further 30 min at 20-25 C; 10 ml pooled fluid tested in cells and a second indicator cell line, dilution not below 1:4, >=3 cm2 cell sheet/ml, incubated 35-37 C for at least 14 days; harvests discarded if CPE; samples kept <=-60 C if tests delayed.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-OPV",
+   "item": "Are the control cells identified at production level by NRA-approved identity tests?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 2",
+    "clause": "A.4.1.4",
+    "citation": "Paraphrase: Cells should be identified by means of tests approved by the NRA at production level.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-OPV",
+   "item": "Is each production culture examined for degeneration on the day of inoculation, with cultures showing adventitious agents not used, and serum-containing medium washed out and replaced with serum-free maintenance medium?",
+   "activity": 2,
+   "risk": "Critical",
+   "system": 6,
+   "elements": [
+    16
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 2",
+    "clause": "A.4.2.1",
+    "citation": "Paraphrase: On the day of inoculation each culture or a sample from each vessel should be examined visually for degeneration; cultures showing evidence of adventitious agents should not be used; if animal serum is used the medium should be removed, cells washed with serum-free medium and replaced with serum-free maintenance medium.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-OPV",
+   "item": "Is each single harvest kept identifiable and separate until all its test results have been obtained?",
+   "activity": 2,
+   "risk": "Major",
+   "system": 6,
+   "elements": [
+    16
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 2",
+    "clause": "A.4.3.1",
+    "citation": "Paraphrase: Each harvest should be kept identifiable and separate until all test results are obtained.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-OPV",
+   "item": "Are single harvests and monovalent bulks sampled immediately, with samples for delayed tests held at <=-60 C and subjected to no more than one freeze-thaw cycle?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2,
+    1
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 2",
+    "clause": "A.4.3.2; A.4.4.2",
+    "citation": "Paraphrase: Single harvests should be sampled immediately on harvesting; if adventitious-agent tests are delayed, samples kept at -60 C or lower and subjected to no more than one freeze-thaw cycle; monovalent bulk sampled immediately and kept at -60 C or below if testing delayed.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-OPV",
+   "item": "Are neutralized single harvests tested for adventitious agents (>=10 ml per harvest, total >=50 ml or 500 doses) using non-human, non-monkey antiserum, in human cells and another sensitive system for >=14 days, with any harvest showing CPE discarded?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 2",
+    "clause": "A.4.3.3.3",
+    "citation": "Paraphrase: At least 10 ml per harvest withheld, total at least 50 ml or 500 doses whichever is greater; neutralizing antiserum of nonhuman origin from animals other than monkeys; tested in human cells and at least one other sensitive system; incubated 35-37 C for at least 14 days; if cytopathic changes occur the virus harvest should be discarded.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-OPV",
+   "item": "Are identity tests on single harvests, monovalent bulks and each final lot performed by immunological assay or validated molecular method, with antisera checked for monospecificity against homotypic and heterotypic viruses?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    4,
+    13
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 2",
+    "clause": "A.4.3.3.1; A.4.4.3; A.6.4",
+    "citation": "Paraphrase: Each single harvest, monovalent bulk and final lot identified by immunological assay with specific antibodies or by validated NRA-approved molecular method; serum samples should be checked for monospecificity against homotypic and heterotypic viruses.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-OPV",
+   "item": "Are virus titres of harvests and monovalent bulks determined against a reference preparation, with the bulk titre used to set neurovirulence test dose and final bulk formulation by approved procedures?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 2",
+    "clause": "A.4.3.3.2; A.4.4.4",
+    "citation": "Paraphrase: Titre per ml determined by comparison with a reference preparation (Appendix 4); this titre sets the virus quantity for neurovirulence tests and the final bulk formulation; detailed procedures should be approved by the NRA.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-OPV",
+   "item": "Where MAPREC is applied to single harvests, are its acceptance and rejection criteria updated periodically and approved?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 2",
+    "clause": "A.4.3.3.6",
+    "citation": "Paraphrase: If MAPREC is run on single harvests the acceptance and rejection criteria should be updated periodically and approved by the NRA.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-OPV",
+   "item": "Is the monovalent bulk prepared by filtration through a filter able to retain cell debris, with further purification applied where required for continuous cell line harvests?",
+   "activity": 2,
+   "risk": "Major",
+   "system": 6,
+   "elements": [
+    16
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 2",
+    "clause": "A.4.4.1",
+    "citation": "Paraphrase: The filter used should be able to retain cell debris; the NRA may require further purification for continuous cell line harvests.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-OPV",
+   "item": "Is each monovalent bulk tested for bacterial and fungal sterility and freedom from mycobacteria, with molecular assays replacing culture only after validation and approval?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 2",
+    "clause": "A.4.4.5; A.4.4.6",
+    "citation": "Paraphrase: Bulk tested for bacterial and fungal sterility; harvest should be free from mycobacteria by NRA-approved method; validated molecular assays may replace culture tests with NRA approval.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-OPV",
+   "item": "Are MAPREC results trended with manufacturer- and working-seed-specific warning (e.g. +/-2 SD) and rejection (e.g. +/-3 SD) limits updated with each bulk, with any inconsistent batch investigated and failing bulks excluded from production?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    1,
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 2",
+    "clause": "A.4.4.7.1.1",
+    "citation": "Paraphrase: Warning limits of +/-2 SD and rejection limits of +/-3 SD may be appropriate; criteria specific to each manufacturer and working seed and updated with each bulk; investigation should take place if a batch is inconsistent; a bulk that fails MAPREC cannot be used in manufacturing the finished product and process and seed evaluated with the NRA.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-OPV",
+   "item": "For the temperature-sensitivity (rct40) test, are incubation temperatures controlled to +/-0.1 C, the bulk passing only if the 36 C titre exceeds the 40 C titre by >=5.0 log10, and the test repeated if reference viruses are out of range?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    17,
+    13
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 2",
+    "clause": "A.4.4.7.1.2",
+    "citation": "Paraphrase: Incubation temperatures controlled within +/-0.1 C; pass if titre at 36 C at least 5.0 log10 higher than at 40 C for bulk and reference; if reference titres are not in line with expected values the test should be repeated.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-OPV",
+   "item": "Has a laboratory performing the transgenic mouse neurovirulence test (TgmNVT) completed the standard implementation process and does it routinely monitor test performance?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    4,
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 2",
+    "clause": "A.4.4.7.2",
+    "citation": "Paraphrase: Laboratories should complete a standard implementation process before performing the TgmNVT and continue to monitor its performance routinely.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-OPV",
+   "item": "Is final bulk prepared by NRA-approved dilution and mixing procedures that avoid contamination of the product?",
+   "activity": 2,
+   "risk": "Major",
+   "system": 6,
+   "elements": [
+    16
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    13
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 2",
+    "clause": "A.4.5",
+    "citation": "Paraphrase: Final bulk preparation operations must avoid contaminating the product; dilution and mixing procedures for final bulk must be approved by the NRA.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-OPV",
+   "item": "Has any stabilizer been shown to improve stability at the concentration used without impairing safety, and are bulk tests performed on samples taken before stabilizer addition?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    16,
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    13
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 2",
+    "clause": "A.4.5.1",
+    "citation": "Paraphrase: Any stabilizer must be shown to improve stability at the concentration used without impairing safety; tests in A.4.3.3 and A.4.4 performed on samples taken before any stabilizer is added.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-OPV",
+   "item": "Is each final bulk and each final lot tested for bacterial and fungal sterility?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    13
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 2",
+    "clause": "A.4.5.2; A.6.5",
+    "citation": "Paraphrase: The final vaccine bulk tested for bacterial and fungal sterility; liquid vaccine final lot tested for bacterial and fungal sterility.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-OPV",
+   "item": "Have container materials been shown not to adversely affect virus content under recommended storage conditions, with stability data covering storage and shipping?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 3,
+   "elements": [
+    14,
+    4
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    13
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 2",
+    "clause": "A.5",
+    "citation": "Paraphrase: Container material must not adversely affect virus content under recommended storage conditions; manufacturer gives adequate data proving stability under storage and shipping conditions.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-OPV",
+   "item": "Are final lot tests performed on samples from each filling lot, using labelled containers and validated methods with approved limits?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    13
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 2",
+    "clause": "A.6",
+    "citation": "Paraphrase: Samples taken from each filling lot; tests A.6.1-A.6.9 performed on each final lot using labelled containers and NRA-approved validated methods; limits approved by NRA.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-OPV",
+   "item": "Is every container of each final lot inspected visually or mechanically with abnormal containers discarded and appearance (form, colour) described?",
+   "activity": 2,
+   "risk": "Major",
+   "system": 6,
+   "elements": [
+    16
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    13
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 2",
+    "clause": "A.6.1; A.6.1.1",
+    "citation": "Paraphrase: Every container in each lot inspected visually or mechanically, abnormal containers discarded; appearance described in terms of form and colour.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-OPV",
+   "item": "Are extractable volume/drop count (>=5 containers) and pH (on a pooled sample, limit set to guarantee virus stability) tested on each final lot?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    13
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 2",
+    "clause": "A.6.2; A.6.3",
+    "citation": "Paraphrase: Volume and drop count determined in at least five individual containers; pH tested on a pool of final containers with a limit set to guarantee virus stability.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-OPV",
+   "item": "Is potency determined for each serotype separately (type-specific antisera neutralizing the other types) against a reference, meeting minimum titres (tOPV >=10^6.0, 10^5.0, 10^5.5 CCID50 for types 1,2,3) with 95% CI within 0.3 log10?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    13
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 2",
+    "clause": "A.6.6",
+    "citation": "Paraphrase: Each type titrated separately using type-specific antiserum; reference preparation used; recommended mean titres per dose for tOPV: type 1 >=10^6.0, type 2 >=10^5.0, type 3 >=10^5.5 CCID50; 95% CI not more than 0.3 log10 from estimate; any internal upper limit approved.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-OPV",
+   "item": "Are residual antibiotics (where used) and stabilizer content determined on final lots and kept within approved limits?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    13
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 2",
+    "clause": "A.6.8; A.6.9",
+    "citation": "Paraphrase: Residual antibiotic content determined and within approved limits (may be omitted after consistency established); stabilizer content determined and within approved limits.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-OPV",
+   "item": "Are OPV production and control records and retained samples kept in accordance with WHO GMP for biological products (sections 8 and 9.5)?",
+   "activity": 1,
+   "risk": "Minor",
+   "system": 5,
+   "elements": [
+    15
+   ],
+   "areas": [
+    1,
+    2
+   ],
+   "paths": [
+    4,
+    13
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 2",
+    "clause": "A.7; A.8",
+    "citation": "Paraphrase: GMP section 8 record requirements apply; GMP section 9.5 retained sample requirements apply.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-OPV",
+   "item": "Do OPV labels state each poliovirus strain, minimum virus amount per type per dose, cell substrate, nature/amount of stabilizer, 'not to be injected', doses per vial and dose volume?",
+   "activity": 1,
+   "risk": "Minor",
+   "system": 4,
+   "elements": [
+    15
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    13
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 2",
+    "clause": "A.9",
+    "citation": "Paraphrase: Label must state designation of each poliovirus strain, minimum amount of each virus type per human dose, cell substrate, nature and amount of stabilizer, that the vaccine is not to be injected, number of doses per vial and dose volume.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-OPV",
+   "item": "Is OPV distributed and transported in accordance with GMP and WHO model guidance for time- and temperature-sensitive pharmaceutical products?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 3,
+   "elements": [
+    2
+   ],
+   "areas": [
+    3
+   ],
+   "paths": [
+    13
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 2",
+    "clause": "A.10",
+    "citation": "Paraphrase: GMP section 8 applies; WHO model guidance on storage and transport of time- and temperature-sensitive products referenced.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-OPV",
+   "item": "Is the stability programme approved and does it define stability parameters, data-sharing procedures and rejection criteria, with shelf-life extensions only after approval?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 5,
+   "elements": [
+    1,
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    4,
+    13
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 2",
+    "clause": "A.11.1",
+    "citation": "Paraphrase: Stability programme must be NRA-approved and include agreed parameters, data-sharing procedures and rejection criteria; any shelf-life extension must be NRA-approved; real-time studies on stockpiled monovalent bulks at <=-40 C or finished compositions at -20 C.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-OPV",
+   "item": "Are stability data supporting 2-8 C storage after thawing generated for each formulation and the permitted number of freeze-thaw cycles defined?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    13
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 2",
+    "clause": "A.11.2",
+    "citation": "Paraphrase: Stability data supporting 2-8 C storage after thawing generated for each formulation and NRA-approved; multiple freeze-thaw cycles shown not to adversely affect quality, permitted number NRA-approved.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-OPV",
+   "item": "Is the expiry date based on approved shelf-life, calculated from the filling date or date of first valid post-filling potency titration, with only one storage temperature and one expiry date on the label?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 4,
+   "elements": [
+    15,
+    17
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    13
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 2",
+    "clause": "A.11.3",
+    "citation": "Paraphrase: Expiry date based on shelf-life supported by stability studies, NRA-approved; relates to filling date or date of first valid post-filling virus titration; label must specify only one storage temperature and one expiry date.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-YF",
+   "item": "Is any chicken dying in the SPF source flock investigated for cause of death, and is the flock screened at minimum for the listed microbial agents of interest?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 3,
+   "elements": [
+    14
+   ],
+   "areas": [
+    4,
+    2
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 978, Annex 5",
+    "clause": "A.4.1",
+    "citation": "Paraphrase: Any chicken in an SPF flock that dies should be investigated for the cause of death; the listed microbes of interest (23 agents, avian adenoviruses to Haemophilus paragallinarum) should be screened for as a minimum; flocks should not receive chemotherapeutic agents.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-YF",
+   "item": "Are seed lots tested for adventitious agents after neutralization with antisera raised against antigen grown in non-chicken cells, on human, monkey and chicken cell cultures (incl. haemadsorption), and in animals/eggs as appropriate?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 978, Annex 5",
+    "clause": "A.4.2.2.4",
+    "citation": "Paraphrase: Antisera for neutralization made from antigen grown in non-chicken cell cultures and free of extraneous agents; neutralized pools inoculated onto human, monkey and chicken cell cultures, observed and tested for haemadsorbing viruses; each working seed tested in cells and eggs; seed lots also tested in animals (guinea pigs, mice, suckling mice, embryonated eggs) as appropriate.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-YF",
+   "item": "Where NAT replaces culture methods for mycoplasma (or M. avium) testing of seeds or harvests, has the NAT been validated and agreed with the NRA?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    4,
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    4,
+    13
+   ],
+   "ref": {
+    "doc": "WHO TRS 978, Annex 5",
+    "clause": "A.4.2.2.3; A.5.3.3",
+    "citation": "Paraphrase: NAT may replace one or both mycoplasma methods after validation and NRA agreement; NAT may replace culture and/or guinea-pig test after validation and NRA approval.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-YF",
+   "item": "Are any non-beta-lactam antibiotics used in production approved, with residual quantities shown acceptable?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 3,
+   "elements": [
+    14
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    4,
+    13
+   ],
+   "ref": {
+    "doc": "WHO TRS 978, Annex 5",
+    "clause": "A.5; A.7.10",
+    "citation": "Paraphrase: Penicillin and other beta-lactams must not be used at any stage; other antibiotics may be used only if NRA-approved and residual quantities acceptable.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-YF",
+   "item": "Where flock monitoring is not the manufacturer's responsibility, are SPF and quality control certificates from the egg supplier available for each batch?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 3,
+   "elements": [
+    8,
+    14
+   ],
+   "areas": [
+    4
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 978, Annex 5",
+    "clause": "A.5.1",
+    "citation": "Paraphrase: If flock monitoring is not the manufacturer's responsibility, SPF and quality control certificates should be available from the supplier.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-YF",
+   "item": "Are intermediates (embryo extracts, harvests) held under manufacturer-validated conditions for approved maximum storage periods?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 6,
+   "elements": [
+    4,
+    16
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 978, Annex 5",
+    "clause": "A.5.2",
+    "citation": "Paraphrase: Intermediates should be kept under manufacturer-validated conditions, with storage periods approved by the NRA.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-YF",
+   "item": "Are single-harvest samples taken immediately on harvest before further processing, and held at <=-60 C with no more than one freeze-thaw if not tested immediately?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2,
+    1
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 978, Annex 5",
+    "clause": "A.5.3.1",
+    "citation": "Paraphrase: Samples for single-harvest testing taken immediately on harvest before further processing; if not tested immediately kept at -60 C or below with no more than one freeze/thaw cycle.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-YF",
+   "item": "Is the final bulk prepared from tested single harvests, with tests not done at harvest level performed on the final bulk (incl. titration in IU/ml) and untested samples held at <=-60 C?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 6,
+   "elements": [
+    16,
+    17
+   ],
+   "areas": [
+    1,
+    2
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 978, Annex 5",
+    "clause": "A.5.4; A.5.4.3",
+    "citation": "Paraphrase: Final bulk prepared from one or more single harvests; A.5.4 tests performed unless already done on each single harvest; untested samples stored at or below -60 C with no more than one freeze/thaw; live virus content titrated in IU/ml against a reference.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-YF",
+   "item": "Is appearance of freeze-dried and reconstituted vaccine described, with inspection performed on reconstituted vaccine where tinted glass prevents inspection of contents?",
+   "activity": 1,
+   "risk": "Minor",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    13
+   ],
+   "ref": {
+    "doc": "WHO TRS 978, Annex 5",
+    "clause": "A.7.1.1",
+    "citation": "Paraphrase: Freeze-dried and reconstituted vaccine described by form and colour; if glass prevents inspection (e.g. tinted glass) visual inspection done on reconstituted vaccine against approved specifications.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-YF",
+   "item": "In the potency assay, are containers reconstituted with the specified diluent and volume and held at 20-30 C for 20 minutes before dilution, and titrated on the same day against an IU-calibrated reference in cells of adequate sensitivity?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    13
+   ],
+   "ref": {
+    "doc": "WHO TRS 978, Annex 5",
+    "clause": "A.7.3",
+    "citation": "Paraphrase: Three final containers tested individually on the same day against an IU-calibrated NRA-approved reference; cell cultures of adequate sensitivity; after reconstitution vaccine held at 20-30 C for 20 minutes before further dilution.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-YF",
+   "item": "Is any internal upper potency limit (e.g. mean + 3 SD) approved, and are release specifications changed only with clinical justification and approval?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 5,
+   "elements": [
+    1,
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    13
+   ],
+   "ref": {
+    "doc": "WHO TRS 978, Annex 5",
+    "clause": "A.7.3",
+    "citation": "Paraphrase: Manufacturers may set an internal upper limit (e.g. mean IU/dose plus 3 SD) which must be approved; existing release specifications must not change unless clinical data justify it and the NRA approves; new manufacturers set specifications by clinical trial in IU.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-YF",
+   "item": "Unless omission is authorized after consistency is established, is each final lot tested for abnormal toxicity (general safety) in mice and guinea pigs?",
+   "activity": 1,
+   "risk": "Others",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    13
+   ],
+   "ref": {
+    "doc": "WHO TRS 978, Annex 5",
+    "clause": "A.7.6",
+    "citation": "Paraphrase: Each final lot tested for absence of abnormal toxicity in mice and guinea pigs; may be omitted for routine release once production consistency is established to the NRA's satisfaction.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-YF",
+   "item": "Are YF production and control records and retained samples kept in accordance with WHO GMP for biological products (sections 8 and 9.5)?",
+   "activity": 1,
+   "risk": "Minor",
+   "system": 5,
+   "elements": [
+    15
+   ],
+   "areas": [
+    1,
+    2
+   ],
+   "paths": [
+    4,
+    13
+   ],
+   "ref": {
+    "doc": "WHO TRS 978, Annex 5",
+    "clause": "A.8; A.9",
+    "citation": "Paraphrase: Section 8 (records) and section 9.5 (retained samples) of the WHO GMP for biological products apply.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-YF",
+   "item": "Does the carton/leaflet also state residual antibiotics, avoidance of contact with disinfectants, same dose for all ages, the diluent (manufacturer-supplied only) and age contraindications (<6 months)?",
+   "activity": 1,
+   "risk": "Minor",
+   "system": 4,
+   "elements": [
+    15
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    13
+   ],
+   "ref": {
+    "doc": "WHO TRS 978, Annex 5",
+    "clause": "A.10",
+    "citation": "Paraphrase: Carton or leaflet should state nature and quantity of residual antibiotic, that contact with disinfectants should be avoided, dose same for all ages, volume and nature of diluent and that only the manufacturer-supplied diluent be used, contraindicated under 6 months of age.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-YF",
+   "item": "Is the vaccine distributed in accordance with GMP and WHO model guidance on storage and transport of time- and temperature-sensitive products?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 3,
+   "elements": [
+    2
+   ],
+   "areas": [
+    3
+   ],
+   "paths": [
+    13
+   ],
+   "ref": {
+    "doc": "WHO TRS 978, Annex 5",
+    "clause": "A.11",
+    "citation": "Paraphrase: Section 8 of WHO GMP for biological products applies; WHO model guidance for storage and transport of time- and temperature-sensitive products provides further guidance.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-YF",
+   "item": "Is stability tested at each production stage (single harvests/pools, final bulk, final lot) and on reconstituted vaccine, with stability-indicating parameters defined and shelf-lives assigned to in-process materials?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    4,
+    13
+   ],
+   "ref": {
+    "doc": "WHO TRS 978, Annex 5",
+    "clause": "A.12.1",
+    "citation": "Paraphrase: Stability testing at each production stage: single harvests or pools, final bulk and final lot, and reconstituted vaccine; stability-indicating parameters defined for each stage; assigning shelf-life to in-process materials advisable.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-YF",
+   "item": "Is vaccine kept at the approved temperature at all times before distribution, shown to meet release specifications from release to expiry, and is the in-use time for opened multidose containers (<=6 h, dark, 2-8 C) supported by stability data?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    2,
+    17
+   ],
+   "areas": [
+    4,
+    2
+   ],
+   "paths": [
+    13
+   ],
+   "ref": {
+    "doc": "WHO TRS 978, Annex 5",
+    "clause": "A.12.2; A.12.4",
+    "citation": "Paraphrase: Before distribution vaccines kept at all times at NRA-approved temperature; vaccine shown to meet release specifications for the period between release and expiry; multi-dose in-use expiry defined by stability studies, not exceeding six hours, kept in the dark at 2-8 C.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-YF",
+   "item": "Is the NHP seed-lot test inoculum given intracranially (0.25 ml into one frontal lobe) at 3.7-4.7 log10 IU, with test seed and reference virus titres as close as possible?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 1039, Annex 2",
+    "clause": "Appendix 2",
+    "citation": "Paraphrase: Inoculation intracranial into one frontal lobe under anaesthetic, 0.25 mL, titre not less than 5000 (3.7 log10) and not more than 50 000 (4.7 log10) IU by cell culture titration; titres of test seed and reference as close as possible.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-YF",
+   "item": "Is viscerotropism assessed on serum taken on days 2, 4 and 6, with no 0.03 ml sample exceeding 2.7 log10 IU and no more than one exceeding 2.0 log10 IU?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 1039, Annex 2",
+    "clause": "Appendix 2, 1",
+    "citation": "Paraphrase: Serum collected on days 2, 4 and 6; no sample of 0.03 mL serum should exceed 500 (2.7 log10) IU and in no more than one case should exceed 100 (2.0 log10) IU.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-YF",
+   "item": "Are at least 90% of test monkeys shown immune within 30 days by plaque-reduction neutralization with non-immune serum controls?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 1039, Annex 2",
+    "clause": "Appendix 2, 2",
+    "citation": "Paraphrase: At least 90% of test monkeys must be immune within 30 days as measured by neutralization; no more than 10% may have serum at 1:10 failing to reduce mean plaque count by 50% vs non-immune controls.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-YF",
+   "item": "Is histopathology performed on the specified spinal cord and five brain blocks, scored per hemisection for discriminator and target areas, with group means compared to the reference group at 5% significance?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 1039, Annex 2",
+    "clause": "Appendix 2, 3.2",
+    "citation": "Paraphrase: Cervical and lumbar enlargements and five brain blocks (I-V) sectioned and stained; severity scored 1-4; discriminator and target area scores; test group means must not be significantly higher than reference at 5% level.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-YF",
+   "item": "Does the manufacturer keep sufficient stocks of its approved homologous reference virus for future seed-lot replacements?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 3,
+   "elements": [
+    14,
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 1039, Annex 2",
+    "clause": "Appendix 2",
+    "citation": "Paraphrase: Existing manufacturers should use a homologous reference such as their existing working seed; sufficient stocks should be kept for future replacements; reference approved by the NRA.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-LAIV",
+   "item": "Are infectivity and potency assays validated and approved, with reference live attenuated viruses and specific antisera antigenically representative of WHO-recommended strains available?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    4,
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    4,
+    13
+   ],
+   "ref": {
+    "doc": "WHO TRS 977, Annex 4",
+    "clause": "A.1.3",
+    "citation": "Paraphrase: Manufacturers should supply reference live attenuated viruses and specific antisera and cooperate with the NRA; infectivity and potency assays should be validated during development and approved; reference strains should be antigenically representative of WHO-recommended strains.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-LAIV",
+   "item": "Are egg suppliers' quality control certificates available, are egg users notified immediately of positive flock surveillance results, and are flock/egg records kept (usually five years)?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 3,
+   "elements": [
+    8,
+    14,
+    15
+   ],
+   "areas": [
+    4
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 977, Annex 4",
+    "clause": "A.3.2",
+    "citation": "Paraphrase: Only vaccine-quality eggs from flocks meeting health surveillance requirements may enter production; SPF-SAN suppliers provide a quality control certificate; non-SPF eggs require much greater scrutiny of adventitious agent testing; egg users should be notified immediately of positive results; records kept usually five years.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-LAIV",
+   "item": "Do vaccine strains contain the HA and NA of the WHO-recommended (or NRA-approved closely related) strains, with passage history and characterization data on file?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 3,
+   "elements": [
+    14,
+    15
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 977, Annex 4",
+    "clause": "A.4.1",
+    "citation": "Paraphrase: Vaccines should include the HA and NA of WHO-recommended strains or closely related strains approved by the NRA; passage history and characterization data provided to the NRA.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-LAIV",
+   "item": "Are SPF(-SAN) eggs used for seed virus growth, from flocks not vaccinated with live Newcastle disease vaccine and not given chemotherapeutic agents?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 3,
+   "elements": [
+    14
+   ],
+   "areas": [
+    4,
+    1
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 977, Annex 4",
+    "clause": "A.4.2.1",
+    "citation": "Paraphrase: Eggs should come from flocks not vaccinated with live Newcastle disease vaccine and not receiving chemotherapeutic agents; SPF-SAN eggs are required for seed growth.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-LAIV",
+   "item": "Where cell culture is used, is the MCB approved and characterized, maximum passage/population doublings for WCB and production cultures defined, and WCB identity confirmed by markers/DNA fingerprinting?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    14,
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 977, Annex 4",
+    "clause": "A.4.3.1; A.4.3.2",
+    "citation": "Paraphrase: NRA approves the MCB and sets maximum passages or population doublings for WCB and production cultures; MCB characterized per WHO requirements; WCB identified by markers and DNA fingerprinting approved by the NRA.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-LAIV",
+   "item": "Are sera tested for bacteria, fungi, mycoplasma and adventitious agents, trypsin tested for contaminants, human serum excluded, bovine materials TSE-compliant and phenol red limited to 0.002%?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 3,
+   "elements": [
+    14
+   ],
+   "areas": [
+    4,
+    2
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 977, Annex 4",
+    "clause": "A.4.4",
+    "citation": "Paraphrase: Sera tested for bacteria, fungi, mycoplasma and adventitious agents; human serum must not be used; beta-lactams must not be used; phenol red may be added at 0.002%; trypsin tested for contaminants; bovine-origin materials NRA-approved and TSE compliant.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-LAIV",
+   "item": "Are seed strains documented for origin and processing, isolated in approved eggs or cells, classically derived reassortants cloned at least three times, and absence of antigenic change confirmed by HI tests?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 3,
+   "elements": [
+    14,
+    15
+   ],
+   "areas": [
+    1,
+    2
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 977, Annex 4",
+    "clause": "A.4.5.1",
+    "citation": "Paraphrase: Strains should have records of origin and processing, isolated in approved eggs or cells; classically derived seed viruses cloned at least three times; HI tests confirm absence of antigenic change; receiving manufacturer should have cGMP in place.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-LAIV",
+   "item": "For candidate strains derived from highly pathogenic viruses, has testing included plaque formation with/without trypsin, chick embryo lethality, chicken pathogenicity and ferret attenuation?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 977, Annex 4",
+    "clause": "A.4.5.3",
+    "citation": "Paraphrase: Testing of high-pathogenicity candidates should include plaque formation with and without trypsin, chick embryo lethality, chicken pathogenicity and ferret attenuation.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-LAIV",
+   "item": "Are only allantoic and amniotic fluids harvested, with beta-lactam antibiotics excluded from use and from contact with production equipment?",
+   "activity": 2,
+   "risk": "Major",
+   "system": 6,
+   "elements": [
+    16
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 977, Annex 4",
+    "clause": "A.5.1",
+    "citation": "Paraphrase: Only allantoic and amniotic fluids may be harvested; beta-lactams must not be used or contact equipment.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-LAIV",
+   "item": "Are single harvests (allantoic fluid pools of about 30-50 eggs) tested for sterility/bioburden and titre, stored at 2-8 C, and egg- and cell-derived pools never mixed?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 6,
+   "elements": [
+    16,
+    17
+   ],
+   "areas": [
+    1,
+    2
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 977, Annex 4",
+    "clause": "A.5.2.1",
+    "citation": "Paraphrase: Allantoic fluid pooled from about 30-50 eggs and tested for sterility and titre; pools stored at 2-8 C; a bioburden limit may be approved; cell-derived and egg-derived pools must not be mixed.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-LAIV",
+   "item": "Are control egg fluids/cells tested for haemagglutinating agents (guinea-pig RBC <=7 days old, readings at 0-4 C and 20-25 C), control cell supernatants (>=10 ml) tested on three indicator cell types for >=2 weeks, and control continuous cells identified?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 977, Annex 4",
+    "clause": "A.5.2.2.1; A.5.2.2.2; A.5.2.2.3",
+    "citation": "Paraphrase: 0.25 ml control allantoic fluid tested; at least 25% of control cells; guinea-pig RBC stored no more than 7 days at 2-8 C, read at 0-4 C and 20-25 C; at least 10 ml pooled supernatant tested on three indicator cell types, dilution not more than 1 in 4, >=3 cm2/ml, 35-37 C for >=2 weeks; no more than 20% discarded; samples stored <=-60 C; control continuous cells identified by approved methods.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-LAIV",
+   "item": "Are hyperimmune antisera used to neutralize pools shown not to cross-react with production substrates (from a flock different to the production flock), with pool samples stored at <=-60 C?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 977, Annex 4",
+    "clause": "A.5.3",
+    "citation": "Paraphrase: Samples stored at or below -60 C; hyperimmune antibodies must not cross-react with production substrates; for eggs the antibody source flock should differ from the production flock.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-LAIV",
+   "item": "Are neutralized monovalent pools tested for adventitious agents in eggs (>=10 ml, >=0.25 ml/egg by allantoic and yolk-sac routes) and in cell cultures (>=5 ml, incl. avian leukosis virus if chicken cells used)?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 977, Annex 4",
+    "clause": "A.5.3.4.1; A.5.3.4.2",
+    "citation": "Paraphrase: At least 10 ml of pool tested, at least 0.25 ml per egg by allantoic and yolk sac routes, no eggs showing adventitious agents; at least 5 ml on human, simian, chicken or production-species cells; test for ALV if chicken cells used.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-LAIV",
+   "item": "Are pools derived from continuous cells tested for residual cellular DNA, with the process shown to consistently reduce DNA amount and size?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    4,
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 977, Annex 4",
+    "clause": "A.5.3.5",
+    "citation": "Paraphrase: Continuous-cell-derived pools must be tested for residual cellular DNA; process must consistently reduce DNA level and size unless NRA agrees otherwise based on validation.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-LAIV",
+   "item": "Is the concentration of each chemical added during production determined in the monovalent pool against approved limits, including preservatives?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 977, Annex 4",
+    "clause": "A.5.3.6",
+    "citation": "Paraphrase: The concentration of each chemical added in production should be determined in the monovalent virus pool using NRA-approved methods and should not exceed specified limits; preservative method and concentration approved.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-LAIV",
+   "item": "Are only approved preservatives, stabilizers and diluents added to the final bulk, shown not to impair safety/efficacy, added only after samples for affected tests are taken, and the bulk prepared avoiding contamination?",
+   "activity": 2,
+   "risk": "Major",
+   "system": 6,
+   "elements": [
+    16
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    13
+   ],
+   "ref": {
+    "doc": "WHO TRS 977, Annex 4",
+    "clause": "A.5.4",
+    "citation": "Paraphrase: Only NRA-approved preservatives, stabilizers or other substances should be added, shown not to impair safety or effectiveness; additives should not be introduced before samples are taken for tests they would affect; preparation should avoid contamination.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-LAIV",
+   "item": "Is each final bulk tested for sterility (with measures where additives interfere) and for infectivity in total and per component virus (unless done on each final lot)?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    13
+   ],
+   "ref": {
+    "doc": "WHO TRS 977, Annex 4",
+    "clause": "A.5.4.1; A.5.4.2",
+    "citation": "Paraphrase: Infectivity titrated in eggs or cells, determined in total and for each component virus (may be omitted if done on each final lot); each final bulk tested for sterility by approved method, with appropriate measures if added substances interfere.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-LAIV",
+   "item": "Are protein and residual DNA parameters of the final bulk specified and approved to ensure consistent composition?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    13
+   ],
+   "ref": {
+    "doc": "WHO TRS 977, Annex 4",
+    "clause": "A.5.4.3",
+    "citation": "Paraphrase: Protein and residual DNA content parameters should be approved by the NRA and set to ensure consistent composition and clinical performance.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-LAIV",
+   "item": "Where multidose containers are used, is an approved method to protect product integrity in place, and are container materials shown not to affect virus content?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 3,
+   "elements": [
+    14,
+    16
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    13
+   ],
+   "ref": {
+    "doc": "WHO TRS 977, Annex 4",
+    "clause": "A.6",
+    "citation": "Paraphrase: If multidose containers are used a method to protect product integrity should be NRA-approved; container materials should not adversely affect virus content under recommended storage.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-LAIV",
+   "item": "Is identity (HA and NA of each strain) tested on at least one container of each final lot, and is each final lot (reconstituted if lyophilized) tested for sterility?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    13
+   ],
+   "ref": {
+    "doc": "WHO TRS 977, Annex 4",
+    "clause": "A.7.1; A.7.2",
+    "citation": "Paraphrase: Identity test on at least one container from each final lot by an approved method suited to HA and NA antigens; vaccine (reconstituted if lyophilized) tested for sterility.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-LAIV",
+   "item": "Is final lot infectivity determined with >=5 eggs/cultures per 10-fold dilution, in total and per component virus, against specifications derived from clinical trials?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    13
+   ],
+   "ref": {
+    "doc": "WHO TRS 977, Annex 4",
+    "clause": "A.7.3",
+    "citation": "Paraphrase: At least five eggs or cultures per dilution with 10-fold dilutions; infectious doses determined in total and for each component virus; virus content requirements based on human clinical trials.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-LAIV",
+   "item": "Are LAIV production and control records and retained samples kept in accordance with WHO GMP for biological products (sections 8 and 9)?",
+   "activity": 1,
+   "risk": "Minor",
+   "system": 5,
+   "elements": [
+    15
+   ],
+   "areas": [
+    1,
+    2
+   ],
+   "paths": [
+    4,
+    13
+   ],
+   "ref": {
+    "doc": "WHO TRS 977, Annex 4",
+    "clause": "A.8; A.9",
+    "citation": "Paraphrase: GMP section 8 (records) and section 9 (retained samples) requirements should apply.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-LAIV",
+   "item": "Do label/carton/leaflet state egg- or cell-culture origin (and cell line), strains, infectivity per dose, dose volume and recoverable volume, season, antimicrobials, preservative, storage temperature, expiry and any special schedule?",
+   "activity": 1,
+   "risk": "Minor",
+   "system": 4,
+   "elements": [
+    15
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    13
+   ],
+   "ref": {
+    "doc": "WHO TRS 977, Annex 4",
+    "clause": "A.10",
+    "citation": "Paraphrase: Label, carton or leaflet should state virus propagated in eggs or cell cultures, cell line type, strains, infectivity titre per dose, volume per dose and nominal recoverable volume, season, name and quantity of antimicrobials, preservative, storage and transport temperature, expiry date, special dosing schedule.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-LAIV",
+   "item": "Is LAIV distributed and transported in accordance with GMP requirements for biological products?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 3,
+   "elements": [
+    2
+   ],
+   "areas": [
+    3
+   ],
+   "paths": [
+    13
+   ],
+   "ref": {
+    "doc": "WHO TRS 977, Annex 4",
+    "clause": "A.11",
+    "citation": "Paraphrase: The GMP section 8 requirements should apply to distribution and transport.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-LAIV",
+   "item": "Is stability demonstrated on at least three final lots at the recommended storage temperature, storage conditions fully validated, and expiry set from stability data and not exceeding one year from issue?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    13
+   ],
+   "ref": {
+    "doc": "WHO TRS 977, Annex 4",
+    "clause": "A.12.1; A.12.2; A.12.3",
+    "citation": "Paraphrase: Stability demonstrated on final containers from at least three final lots at recommended storage temperatures; storage conditions fully validated and approved; expiry date based on stability data and should not exceed one year from date of issue by the manufacturer.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Dengue",
+   "item": "Are cell substrates approved and banked (cell seed, MCB, WCB) with maximum passages/population doublings to production defined, and are cell seed, MCB, WCB and end-of-production cells characterized per WHO recommendations?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    14,
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 979, Annex 2",
+    "clause": "A.3.1.1; A.3.1.3; A.3.1.4",
+    "citation": "Paraphrase: Cell substrates should meet WHO animal cell culture recommendations and be NRA-approved; cell banking required; manufacturer sets maximum passages or population doublings between cell seed, WCB and production, subject to approval; cell seed, MCB, WCB and end-of-production cells characterized per WHO recommendations.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Dengue",
+   "item": "Is the culture medium controlled: serum and trypsin tested free of bacteria, fungi, mycoplasmas and infectious viruses, animal components TSE-compliant and approved, no human serum, and any non-beta-lactam antibiotic giving acceptable residues?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 3,
+   "elements": [
+    14
+   ],
+   "areas": [
+    4,
+    2
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 979, Annex 2",
+    "clause": "A.3.1.5",
+    "citation": "Paraphrase: Serum must be tested free of bacteria, fungi, mycoplasmas and infectious viruses; animal components NRA-approved and TSE compliant; human serum must not be used; human albumin meets WHO requirements; beta-lactams not used, other antibiotics only if residual quantity acceptable; only approved additives (e.g. phenol red 0.002%); trypsin tested free of contaminants.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Dengue",
+   "item": "Are the attenuated strains documented (history, passage level, genome sequence, clinical-trial passage level and results), with only approved strains used?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 3,
+   "elements": [
+    14,
+    15
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 979, Annex 2",
+    "clause": "A.3.2.1",
+    "citation": "Paraphrase: Attenuated strains must be thoroughly characterized including history, passage level, genome sequence, clinical trial passage level and clinical results; only NRA-approved strains may be used.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Dengue",
+   "item": "For molecularly derived (recombinant) seeds, are the cDNA clone sequence determined, transfection cell substrate approved, pre-seed stocks sequenced, re-derived seeds treated as new seeds with comparability shown, and an environmental (GMO) risk assessment available?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 3,
+   "elements": [
+    14,
+    15
+   ],
+   "areas": [
+    1,
+    2
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 979, Annex 2",
+    "clause": "A.3.2.2",
+    "citation": "Paraphrase: Molecular-derived strains considered GMOs requiring environmental risk assessment; cDNA clone sequence determined; transfection cell substrate suitable for human vaccine production and NRA-approved; pre-seed lot stocks sequenced; seeds re-derived from RNA treated as new seeds with comparability shown.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Dengue",
+   "item": "Are seed lots prepared in the same cell type and conditions as production (differing only in scale), and has a large working seed lot been set aside?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 6,
+   "elements": [
+    16
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 979, Annex 2",
+    "clause": "A.3.2.3",
+    "citation": "Paraphrase: Seed lots should be prepared in the same cell type and conditions as production, differing only in scale; a large working seed lot should be set aside as basic material.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Dengue",
+   "item": "Is the serotype of every master and working seed confirmed by immunological or molecular methods and each seed titrated for infectivity by a validated sensitive cell culture assay?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 979, Annex 2",
+    "clause": "A.3.2.5.1; A.3.2.5.6",
+    "citation": "Paraphrase: Serotype of every master and working seed must be confirmed by immunological or molecular methods; each master and working seed assayed for infectivity in a sensitive cell culture assay; all assays validated.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Dengue",
+   "item": "Has each candidate seed been tested at least once for neurovirulence in non-human primates (master seed for recombinants with a neurovirulent parent such as YF), with animals pre-screened for dengue and YF neutralizing antibodies?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 979, Annex 2",
+    "clause": "A.3.2.5.5",
+    "citation": "Paraphrase: All candidates tested at least once for neurovirulence in NHPs; recombinants with neurovirulent parent need master seed NHP testing (or working seed); macaques used; neutralizing antibody testing for dengue and yellow fever must precede it.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Dengue",
+   "item": "Where control cell cultures are required, are at least 5% (or 500 ml / 1E8 cells) set aside uninfected, observed >=14 days at 35-37 C (or until final harvest), with parallel harvests not used if positive and the test invalid if >20% discarded?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    16,
+    17
+   ],
+   "areas": [
+    1,
+    2
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 979, Annex 2",
+    "clause": "A.4.1",
+    "citation": "Paraphrase: At least 5% of cells, or 500 ml, or 100 million cells used for uninfected control cultures; observed at least 14 days at 35-37 C or until final harvest whichever is later; supernatants tested, untested samples stored <=-60 C; if positive the parallel harvest not used; no more than 20% discarded.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Dengue",
+   "item": "Are control cells tested for haemadsorbing viruses (>=25%, guinea-pig RBC <=7 days), control fluids (10 ml) tested in production-type, human and simian cells for >=14 days, and control cells identified by approved methods?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 979, Annex 2",
+    "clause": "A.4.1.1; A.4.1.2; A.4.1.3",
+    "citation": "Paraphrase: At least 25% of control cells tested with guinea pig RBC used within 7 days stored 2-8 C, read 0-4 C and 20-25 C; 10 ml pool tested in same cell substrate (different batch) plus 10 ml in human and simian cells, dilution not more than 1:4, >=3 cm2/ml, 35-37 C >=14 days; cells identified by approved methods (isoenzyme, cytogenetic, genetic markers).",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Dengue",
+   "item": "Are beta-lactam antibiotics excluded from production and any other antibiotics used only at minimal approved concentrations?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 3,
+   "elements": [
+    14,
+    16
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 979, Annex 2",
+    "clause": "A.4.2.1",
+    "citation": "Paraphrase: Beta-lactams must not be used; other antibiotics only at minimal NRA-approved concentrations.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Dengue",
+   "item": "Are inoculation (defined MOI), incubation temperature range and period, and harvest window defined and followed, with harvests clarified/filtered, samples held at <=-60 C and continuous-cell harvests further purified and/or DNase treated?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 6,
+   "elements": [
+    16
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 979, Annex 2",
+    "clause": "A.4.2.2; A.4.2.3",
+    "citation": "Paraphrase: Inoculate at optimal defined MOI with defined temperature range and incubation period; harvest within a defined period; harvest samples stored <=-60 C; pools clarified or filtered and stored at stability-ensuring temperature with bulk stability data; continuous cell harvests need further purification and/or DNase treatment.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Dengue",
+   "item": "Are host cell protein profiles characterized and monovalent pool consistency compared with the working seed, with consistency testing reinstated after significant process changes?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 979, Annex 2",
+    "clause": "A.4.2.4.5; A.4.2.4.7",
+    "citation": "Paraphrase: Host cell protein profile examined as characterization; consistency compared with working seed or comparator; test may be dropped once consistency is shown across significant number of batches as agreed, and reinstated after significant process changes.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Dengue",
+   "item": "Have excipients added to the tetravalent final bulk been shown not to impair safety or efficacy at the concentration used, with blending performed avoiding contamination?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 6,
+   "elements": [
+    16
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    13
+   ],
+   "ref": {
+    "doc": "WHO TRS 979, Annex 2",
+    "clause": "A.4.3.1",
+    "citation": "Paraphrase: Avoid contamination during preparation; excipients must be shown to the NRA's satisfaction not to impair safety or efficacy at the concentration used.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Dengue",
+   "item": "Have container/closure materials been shown not to adversely affect infectivity during storage, with stability data under storage and shipping conditions?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 3,
+   "elements": [
+    14
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    13
+   ],
+   "ref": {
+    "doc": "WHO TRS 979, Annex 2",
+    "clause": "A.5",
+    "citation": "Paraphrase: Container and closure materials should not adversely affect infectivity (potency) under recommended storage; manufacturer should provide adequate data showing stability under storage and shipping.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Dengue",
+   "item": "Is each container of each final lot visually inspected (abnormal containers discarded) and appearance of the vaccine, diluent and reconstituted vaccine described?",
+   "activity": 2,
+   "risk": "Major",
+   "system": 6,
+   "elements": [
+    16
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    13
+   ],
+   "ref": {
+    "doc": "WHO TRS 979, Annex 2",
+    "clause": "A.6.1.1; A.6.1.1.1",
+    "citation": "Paraphrase: Each container in each final lot should be inspected visually, abnormal containers discarded; form and colour described; for freeze-dried vaccine, vaccine, diluent and reconstituted vaccine each visually inspected.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Dengue",
+   "item": "Are pH (after reconstitution where freeze-dried), identity of each serotype (DENV-1 to -4) and bacterial/fungal sterility tested on each final lot?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    13
+   ],
+   "ref": {
+    "doc": "WHO TRS 979, Annex 2",
+    "clause": "A.6.1.2; A.6.1.3; A.6.1.4",
+    "citation": "Paraphrase: pH tested on a pool of final containers with limit set to guarantee virus stability, after reconstitution for freeze-dried; each monovalent component identified as DENV-1,-2,-3 or -4; sterility per WHO requirements.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Dengue",
+   "item": "In the final-lot thermal stability test, are exposed and non-exposed containers titrated in parallel with a validity control reagent for each serotype, against a justified maximum titre loss?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    13
+   ],
+   "ref": {
+    "doc": "WHO TRS 979, Annex 2",
+    "clause": "A.6.1.6",
+    "citation": "Paraphrase: At least three containers incubated at elevated temperature (e.g. 37 C, seven days); GMT loss per serotype not more than specified (e.g. 1 log) justified by production data; exposed and non-exposed titrated in parallel; validity control reagent for each of four components in each assay.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Dengue",
+   "item": "Unless omission is authorized after consistency is established, is each filling lot tested for unexpected toxicity (general safety)?",
+   "activity": 1,
+   "risk": "Others",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    13
+   ],
+   "ref": {
+    "doc": "WHO TRS 979, Annex 2",
+    "clause": "A.6.1.7",
+    "citation": "Paraphrase: Each filling lot should be tested for unexpected toxicity; may be omitted for routine release once consistency and GMP are established to the NRA's satisfaction.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Dengue",
+   "item": "Are residual moisture (freeze-dried, limit based on stability) and residual antibiotics (if used) determined on each final lot against approved limits?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    13
+   ],
+   "ref": {
+    "doc": "WHO TRS 979, Annex 2",
+    "clause": "A.6.1.8; A.6.1.9",
+    "citation": "Paraphrase: Residual moisture conducive to stability with upper limit NRA-approved based on stability; residual antibiotic content determined and within approved limits if antibiotics added.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Dengue",
+   "item": "Are production/control records kept per GMP for biological products and sufficient samples of each lot retained for future studies?",
+   "activity": 1,
+   "risk": "Minor",
+   "system": 5,
+   "elements": [
+    15
+   ],
+   "areas": [
+    1,
+    2
+   ],
+   "paths": [
+    4,
+    13
+   ],
+   "ref": {
+    "doc": "WHO TRS 979, Annex 2",
+    "clause": "A.7; A.8",
+    "citation": "Paraphrase: GMP for biological products should apply to records; a sufficient number of samples should be retained for future studies.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Dengue",
+   "item": "Does the carton/leaflet state strains (and molecular derivation), minimum infective units per serotype per dose, cell system, antibiotics, avoidance of disinfectants, light protection, the manufacturer's diluent and in-use storage after reconstitution?",
+   "activity": 1,
+   "risk": "Minor",
+   "system": 4,
+   "elements": [
+    15
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    13
+   ],
+   "ref": {
+    "doc": "WHO TRS 979, Annex 2",
+    "clause": "A.9",
+    "citation": "Paraphrase: Carton/leaflet: strain designations, minimum infective units per dose, cell systems, whether strains derived by molecular methods; nature and quantity of antibiotics; avoid contact with disinfectants; protect lyophilized and reconstituted vaccine from light; volume and nature of manufacturer-supplied diluent; after reconstitution use without delay or store 2-8 C protected from light for maximum period set by stability.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Dengue",
+   "item": "Is stability tested at each stage (harvests, purified bulk, final bulk, final lot) with stability-indicating parameters defined, shelf-lives for in-process materials, and final container stability shown on at least three lots?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    4,
+    13
+   ],
+   "ref": {
+    "doc": "WHO TRS 979, Annex 2",
+    "clause": "A.11.1",
+    "citation": "Paraphrase: Stability testing on single harvests, purified bulk, final bulk and final lot; stability-indicating parameters defined for each stage; advisable to assign shelf-life to in-process materials; final container stability on at least three lots.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Dengue",
+   "item": "Is vaccine held before distribution at a temperature shown compatible with minimal titre loss, and where stored colder than the stability-study temperature without re-assay, is expiry calculated from removal from cold storage?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 3,
+   "elements": [
+    2,
+    17
+   ],
+   "areas": [
+    4
+   ],
+   "paths": [
+    13
+   ],
+   "ref": {
+    "doc": "WHO TRS 979, Annex 2",
+    "clause": "A.11.2; A.11.3",
+    "citation": "Paraphrase: Before distribution vaccine held at temperature compatible with minimal titre loss; maximum storage NRA-approved, maintaining label minimum titre; if stored colder than stability-study temperature and released without re-assay, expiry calculated from removal from cold storage.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Dengue",
+   "item": "Is the in-use period for opened multi-dose containers (dark, 2-8 C) set by approved stability studies and not more than six hours?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    13
+   ],
+   "ref": {
+    "doc": "WHO TRS 979, Annex 2",
+    "clause": "A.11.4",
+    "citation": "Paraphrase: Single-dose: use immediately; multi-dose kept in the dark at 2-8 C, post-opening expiry set by NRA-approved stability studies but not more than six hours.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Rotavirus",
+   "item": "Is live rotavirus production contained to protect product and workers, with national/regional GMO requirements met for recombinant strains and validated in vitro QC methods used where possible?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 5,
+   "elements": [
+    12,
+    16
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO ECBS 2024, Recommendations for rotavirus vaccines (replacing TRS 941, Annex 3)",
+    "clause": "A.2",
+    "citation": "Paraphrase: Contain production to prevent contamination of product and workers; follow national or regional GMO rules if strains made by recombinant DNA; use validated in vitro QC methods where possible.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Rotavirus",
+   "item": "Are cell banks (e.g. Vero) approved, shown free of adventitious agents, identified by approved tests and used within approved maximum passages/population doublings?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    14,
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO ECBS 2024, Recommendations for rotavirus vaccines (replacing TRS 941, Annex 3)",
+    "clause": "A.3.1.1; A.3.1.2",
+    "citation": "Paraphrase: Cell seed and banks follow WHO cell culture recommendations and NRA-approved; manufacturer sets maximum passages or population doublings subject to approval; cell banks shown free of adventitious agents; identified by NRA-approved tests.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Rotavirus",
+   "item": "Is serum tested for bacteria, fungi, mycoplasma and infectious viruses, animal-derived trypsin tested likewise, animal components TSE-compliant and approved, and human serum excluded?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 3,
+   "elements": [
+    14
+   ],
+   "areas": [
+    4,
+    2
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO ECBS 2024, Recommendations for rotavirus vaccines (replacing TRS 941, Annex 3)",
+    "clause": "A.3.2",
+    "citation": "Paraphrase: Serum tested for bacterial, fungal and mycoplasmal contamination and infectious viruses; animal component sources NRA-approved and follow WHO TSE guidance; human serum not used; bovine or porcine trypsin tested for cultivable bacteria, fungi, mycoplasmas and infectious viruses; only approved substances added.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Rotavirus",
+   "item": "Are strain history, attenuation method, cloning status, genome sequence and clinical passage level documented, cDNA clone sequence determined, and only approved strains used?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 3,
+   "elements": [
+    14,
+    15
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO ECBS 2024, Recommendations for rotavirus vaccines (replacing TRS 941, Annex 3)",
+    "clause": "A.3.3.1",
+    "citation": "Paraphrase: Strain history, attenuation method, cloning status, genome sequence and clinical attenuation passage level documented; complete nucleotide sequence of any cDNA clone determined before nonclinical or clinical studies; only NRA-approved strains used.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Rotavirus",
+   "item": "Are master and working seeds tested for identity, genotypic stability within agreed limits, bacteria, fungi, mycoplasmas, mycobacteria and adventitious agents relevant to their passage history?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO ECBS 2024, Recommendations for rotavirus vaccines (replacing TRS 941, Annex 3)",
+    "clause": "A.3.3.3.1-A.3.3.3.4",
+    "citation": "Paraphrase: Identity by immunological or molecular methods; genotypic stability assessed with variation limits agreed with NRA; sterility for bacteria, fungi, mycoplasmas and mycobacteria; adventitious agents tested in cell culture relevant to seed history with antisera free of neutralizing antibodies against tested viruses.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Rotavirus",
+   "item": "Has a product-specific reference preparation for infectivity assays been established, monitored by trend analysis and replaced under an agreed procedure?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    4,
+    13
+   ],
+   "ref": {
+    "doc": "WHO ECBS 2024, Recommendations for rotavirus vaccines (replacing TRS 941, Annex 3)",
+    "clause": "A.3.3.3.5",
+    "citation": "Paraphrase: Manufacturers should establish a product-specific reference preparation, monitored by trend analysis and replaced under an NRA-agreed procedure.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Rotavirus",
+   "item": "Are control cell tests performed as specified (haemadsorption with fresh guinea-pig RBC in Ca/Mg-free medium; 10 ml supernatant in two indicator cell types at production temperature +/-1 C for >=14 days), with harvests discarded on any CPE and samples held <=-60 C?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO ECBS 2024, Recommendations for rotavirus vaccines (replacing TRS 941, Annex 3)",
+    "clause": "A.4.1; A.4.1.1-A.4.1.3",
+    "citation": "Paraphrase: Bioreactor control sample size documented; haemadsorption: RBC used within 7 days at 2-8 C, Ca/Mg absent, half read at 2-8 C and half at 20-25 C; 10 ml pooled supernatant in same cell type (different batch) and 10 ml in second indicator line, dilution not more than 1:4, incubated at production temperature +/-1 C for at least 14 days; no more than 20% discarded; any CPE means harvests from that cell batch discarded; untested samples stored <=-60 C.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Rotavirus",
+   "item": "Are control cells identified by approved methods (isoenzyme, immunological, cytogenetic or genetic markers)?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO ECBS 2024, Recommendations for rotavirus vaccines (replacing TRS 941, Annex 3)",
+    "clause": "A.4.1.4",
+    "citation": "Paraphrase: Identify control cells using NRA-approved methods such as isoenzyme, immunological, cytogenetic or genetic marker tests.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Rotavirus",
+   "item": "On the day of inoculation, is each production culture examined for degeneration, samples taken for sterility and mycoplasma testing before inoculation, and serum-containing medium replaced with serum-free maintenance medium?",
+   "activity": 2,
+   "risk": "Critical",
+   "system": 6,
+   "elements": [
+    16
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO ECBS 2024, Recommendations for rotavirus vaccines (replacing TRS 941, Annex 3)",
+    "clause": "A.4.2.1",
+    "citation": "Paraphrase: On the day of inoculation examine each culture visually for degeneration; do not use any culture showing adventitious agents; before inoculation remove samples for sterility and mycoplasma testing; if animal serum used remove it, wash and replace with serum-free maintenance medium.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Rotavirus",
+   "item": "Is at least 20 ml of pooled production culture supernatant tested for bacteria, fungi, mycoplasmas and mycobacteria?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO ECBS 2024, Recommendations for rotavirus vaccines (replacing TRS 941, Annex 3)",
+    "clause": "A.4.2.2",
+    "citation": "Paraphrase: Test at least 20 mL of pooled supernatant from the production culture for bacteria, fungi, mycoplasmas and mycobacteria; molecular assays may replace mycoplasma methods after validation and agreement.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Rotavirus",
+   "item": "Are single harvests collected within a defined period, sampled immediately before processing, stabilized and stored, with test samples held at <=-60 C (one freeze-thaw maximum) or at a justified temperature?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 6,
+   "elements": [
+    16
+   ],
+   "areas": [
+    1,
+    2
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO ECBS 2024, Recommendations for rotavirus vaccines (replacing TRS 941, Annex 3)",
+    "clause": "A.4.3.2; A.4.3.3.1; A.4.3.4.1",
+    "citation": "Paraphrase: Each single harvest harvested within a defined period after inoculation, sampled, stabilized and stored until pooling; samples taken immediately at harvest before processing; untested samples stored at or below -60 C with no more than one freeze-thaw; other temperatures justified and approved.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Rotavirus",
+   "item": "Is each harvest or monovalent pool identified by serotype using validated immunological/molecular methods and assayed for infectivity to monitor production consistency?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO ECBS 2024, Recommendations for rotavirus vaccines (replacing TRS 941, Annex 3)",
+    "clause": "A.4.3.3.2; A.4.3.3.5",
+    "citation": "Paraphrase: Identify each harvest or pool by serotype using immunological and/or molecular methods, validated and NRA-approved; assay each pool for infectivity in a sensitive cell culture system to monitor consistency.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Rotavirus",
+   "item": "Is each harvest or monovalent pool tested for bacteria, fungi, mycoplasmas and mycobacteria?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO ECBS 2024, Recommendations for rotavirus vaccines (replacing TRS 941, Annex 3)",
+    "clause": "A.4.3.3.3",
+    "citation": "Paraphrase: Test each harvest or pool for bacteria, fungi, mycoplasmas and mycobacteria using WHO sterility methods or NRA-approved methods.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Rotavirus",
+   "item": "Are monovalent pools tested for adventitious agents (>=10 ml per pool; >=50 ml or 500 doses withheld) after neutralization with antisera free of antibodies to tested viruses (or passage in trypsin-free medium), including haemadsorption?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO ECBS 2024, Recommendations for rotavirus vaccines (replacing TRS 941, Annex 3)",
+    "clause": "A.4.3.3.4",
+    "citation": "Paraphrase: Each pool sample at least 10 mL; total at least 50 mL or 500 doses withheld; tested in cell cultures for viruses relevant to passage history; antisera free of antibodies against tested viruses; if neutralization not possible pass in trypsin-free medium; observe CPE and test for haemadsorbing viruses.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Rotavirus",
+   "item": "During process validation, has consistency of virus characteristics versus the master seed been shown and reduction of impurities (HCP, rcDNA, endotoxin, serum, trypsin, antibiotics) demonstrated to approved levels before omitting routine tests?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    4,
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO ECBS 2024, Recommendations for rotavirus vaccines (replacing TRS 941, Annex 3)",
+    "clause": "A.4.3.3.6",
+    "citation": "Paraphrase: Compare harvest pool with master seed or comparator (growth, thermal stability, particle ratio, neutralization, genomic stability); impurities may be monitored, reduction level NRA-approved; tests may be omitted from routine release once removal is consistent with NRA agreement.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Rotavirus",
+   "item": "Have any substances added to the final bulk (diluent, stabilizer) been shown not to impair safety or efficacy, with final bulk prepared only from pools passing all tests?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 6,
+   "elements": [
+    16
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    13
+   ],
+   "ref": {
+    "doc": "WHO ECBS 2024, Recommendations for rotavirus vaccines (replacing TRS 941, Annex 3)",
+    "clause": "A.4.4",
+    "citation": "Paraphrase: Final bulk prepared from monovalent pools that pass A.4.1-A.4.3; preparation must avoid contamination; any added substance must be shown not to impair safety or efficacy at the concentration used.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Rotavirus",
+   "item": "Is each final bulk tested for sterility and, if stored before filling, held under conditions shown to preserve biological activity?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    17,
+    16
+   ],
+   "areas": [
+    2,
+    1
+   ],
+   "paths": [
+    13
+   ],
+   "ref": {
+    "doc": "WHO ECBS 2024, Recommendations for rotavirus vaccines (replacing TRS 941, Annex 3)",
+    "clause": "A.4.4.1.2; A.4.4.2",
+    "citation": "Paraphrase: Test each final bulk suspension for sterility; if the final bulk must be stored before filling, use conditions shown by the manufacturer to preserve biological activity.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Rotavirus",
+   "item": "Are final-lot tests performed on labelled final containers of each lot (vaccine and diluent) using validated methods, with specifications based on clinically proven lots?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    13
+   ],
+   "ref": {
+    "doc": "WHO ECBS 2024, Recommendations for rotavirus vaccines (replacing TRS 941, Annex 3)",
+    "clause": "A.6",
+    "citation": "Paraphrase: Samples from each final lot; tests performed on labelled containers using validated NRA-approved methods; specifications based on lots shown safe and effective in clinical studies; both freeze-dried vaccine and diluent tested.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Rotavirus",
+   "item": "Is appearance described and are freeze-dried vaccine, diluent and reconstituted vaccine each visually inspected?",
+   "activity": 1,
+   "risk": "Minor",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    13
+   ],
+   "ref": {
+    "doc": "WHO ECBS 2024, Recommendations for rotavirus vaccines (replacing TRS 941, Annex 3)",
+    "clause": "A.6.2",
+    "citation": "Paraphrase: Form and colour described; freeze-dried vaccine, diluent and reconstituted vaccine visually inspected; alternative diluent may be used if product diluent hinders particle detection.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Rotavirus",
+   "item": "Are identity of each serotype, sterility, pH (after reconstitution where applicable) and residual moisture (freeze-dried, stability-based limit) tested on each final lot?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    13
+   ],
+   "ref": {
+    "doc": "WHO ECBS 2024, Recommendations for rotavirus vaccines (replacing TRS 941, Annex 3)",
+    "clause": "A.6.3; A.6.4; A.6.5; A.6.6",
+    "citation": "Paraphrase: Virus identified as rotavirus and each serotype identified; liquid or reconstituted vaccine tested for sterility; pH within range guaranteeing virus stability; residual moisture on representative sample with stability-based limit.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Rotavirus",
+   "item": "In the potency test, are qualified reference reagents used for each serotype, freeze-dried vaccine reconstituted with its own diluent (or alternative diluent supported by comparison data), and limits based on clinical doses?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    13
+   ],
+   "ref": {
+    "doc": "WHO ECBS 2024, Recommendations for rotavirus vaccines (replacing TRS 941, Annex 3)",
+    "clause": "A.6.7",
+    "citation": "Paraphrase: At least three containers assayed individually; suitable qualified reference reagents for each serotype; freeze-dried vaccine reconstituted with its diluent, alternative diluent comparison data submitted; virus concentration limits based on safe and effective clinical doses.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Rotavirus",
+   "item": "Are residual antibiotics, stabilizer concentration and extractable volume (nominal volume consistently extractable) controlled on final lots within approved limits?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    13
+   ],
+   "ref": {
+    "doc": "WHO ECBS 2024, Recommendations for rotavirus vaccines (replacing TRS 941, Annex 3)",
+    "clause": "A.6.9; A.6.10; A.6.12",
+    "citation": "Paraphrase: Residual antibiotic content within approved limits if added; stabilizer concentration within approved limits; it should be shown that the labelled nominal volume can be consistently extracted.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Rotavirus",
+   "item": "Are rotavirus vaccine production/control records and retained samples kept in accordance with WHO GMP for biological products?",
+   "activity": 1,
+   "risk": "Minor",
+   "system": 5,
+   "elements": [
+    15
+   ],
+   "areas": [
+    1,
+    2
+   ],
+   "paths": [
+    4,
+    13
+   ],
+   "ref": {
+    "doc": "WHO ECBS 2024, Recommendations for rotavirus vaccines (replacing TRS 941, Annex 3)",
+    "clause": "A.7; A.8",
+    "citation": "Paraphrase: WHO GMP for biological products should be followed for records and retained samples.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Rotavirus",
+   "item": "Do the carton/leaflet state strains (and molecular derivation), minimum titre per serotype, cell substrate, oral use only, antibiotics, doses and dose volume, use with other vaccines, use in immunocompromised persons, diluent/antacid instructions, storage and expiry?",
+   "activity": 1,
+   "risk": "Minor",
+   "system": 4,
+   "elements": [
+    15
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    13
+   ],
+   "ref": {
+    "doc": "WHO ECBS 2024, Recommendations for rotavirus vaccines (replacing TRS 941, Annex 3)",
+    "clause": "A.9",
+    "citation": "Paraphrase: Carton label or leaflet should include strain designation and whether derived by molecular methods, minimum amount of each serotype per dose, cell substrate, oral administration statement, antibiotics, number of doses, dose volume, concomitant administration, use in HIV-positive or immunocompromised, diluent, reconstitution and storage, expiry, antacid use.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Rotavirus",
+   "item": "Is unused or waste rotavirus vaccine disposed of in accordance with WHO GMP for biological products and the WHO Laboratory biosafety manual?",
+   "activity": 1,
+   "risk": "Minor",
+   "system": 5,
+   "elements": [
+    3,
+    16
+   ],
+   "areas": [
+    1,
+    4
+   ],
+   "paths": [
+    4,
+    13
+   ],
+   "ref": {
+    "doc": "WHO ECBS 2024, Recommendations for rotavirus vaccines (replacing TRS 941, Annex 3)",
+    "clause": "A.9",
+    "citation": "Paraphrase: Unused vaccine should be disposed of per WHO GMP for biological products and the WHO Laboratory biosafety manual.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Rotavirus",
+   "item": "Is distribution performed per WHO GMP and model guidance for time- and temperature-sensitive products, including avoidance of diluent freezing where required?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 3,
+   "elements": [
+    2
+   ],
+   "areas": [
+    3
+   ],
+   "paths": [
+    13
+   ],
+   "ref": {
+    "doc": "WHO ECBS 2024, Recommendations for rotavirus vaccines (replacing TRS 941, Annex 3)",
+    "clause": "A.10",
+    "citation": "Paraphrase: WHO GMP for biological and pharmaceutical products followed; WHO model guidance for time- and temperature-sensitive products; for some products diluent freezing should be avoided.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Rotavirus",
+   "item": "Is the stability programme approved with stability-indicating parameters, data procedures and rejection criteria, with intermediate hold times based on real-time (and freeze-thaw) studies and shelf-life extension only on real-time data?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    1,
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    4,
+    13
+   ],
+   "ref": {
+    "doc": "WHO ECBS 2024, Recommendations for rotavirus vaccines (replacing TRS 941, Annex 3)",
+    "clause": "A.11.1",
+    "citation": "Paraphrase: Shelf-life and intermediate hold times based on real-time real-condition studies and freeze-thaw studies, NRA-approved; final stability programme NRA-approved including stability-indicating parameters, data collection procedures and rejection criteria; extension based on real-time data.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Rotavirus",
+   "item": "Are final containers stored before release at a temperature shown compatible with minimal titre loss, and is the expiry dating start point (filling date or first valid potency test) specified and approved?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 3,
+   "elements": [
+    2,
+    17
+   ],
+   "areas": [
+    4
+   ],
+   "paths": [
+    13
+   ],
+   "ref": {
+    "doc": "WHO ECBS 2024, Recommendations for rotavirus vaccines (replacing TRS 941, Annex 3)",
+    "clause": "A.11.2; A.11.3",
+    "citation": "Paraphrase: Final containers stored at a temperature compatible with minimal titre loss before release; maximum storage duration approved; expiry based on approved shelf-life; dating start point specified (e.g. filling date or first valid potency test).",
+    "verbatim": false
+   },
+   "old_ids": []
+  }
+ ],
+ "crosswalk": [],
+ "unreached": [
+  {
+   "doc": "WHO TRS 980, Annex 7",
+   "reason": "Recommendations for Japanese encephalitis vaccines (live, attenuated) for human use (2012). The cdn.who.int PDF (je-recommendations_trs_980_annex_7.pdf, 3.9 MB) is a scanned image with no text layer (WebFetch: 'no machine-readable text'). Tried: the full TRS 980 volume via iris.who.int bitstream (fetch error), the apps.who.int/iris TRS_980_eng.pdf (fetch error), the WHO JE standards page (no other copy or WHO/BS draft listed), and web searches for text copies (none). Direct download/OCR not possible: proxy refuses cdn.who.int, iris.who.int and archive.org. Note: the 10 existing Vaccine-JE items cite TRS 963 Annex 1 (inactivated JE vaccine), so live JE vaccine is not yet covered."
+  },
+  {
+   "doc": "WHO TRS 840, Annex 3",
+   "reason": "Requirements for measles, mumps and rubella vaccines and combined vaccine (live) (1994; Requirements for Biological Substances No. 47), still the current WHO document. Both cdn.who.int copies (who_trs_840_a3.pdf and trs-no-840-annex-3...pdf) are scanned images without text. iris.who.int copies (WHO_TRS_840_(part2).pdf and the TRS 840 volume bitstream) gave fetch errors. No items drafted; no Vaccine-MMR category created."
+  },
+  {
+   "doc": "WHO TRS 848, Note on TRS 840 Annex 3",
+   "reason": "WHO note on the MMR requirements (1994), about the approval by several national authorities of a serum-containing mumps virus production medium. The PDF is scanned with no text, so the amended clause could not be identified."
+  },
+  {
+   "doc": "WHO TRS 848, Annex 1",
+   "reason": "Requirements for varicella vaccine (live) (1994; Requirements for Biological Substances No. 36, revised 1993). It is Annex 1 of TRS 848, not Annex 2. The cdn.who.int PDF (who_trs_848_a1.pdf) is scanned with no text. No items drafted; no Vaccine-Varicella category created."
+  },
+  {
+   "doc": "WHO ECBS 2024, Recommendations for rotavirus vaccines (replacing TRS 941, Annex 3)",
+   "reason": "Text read from the post-ECBS PDF. The TRS volume number could not be confirmed. The document was adopted at the 80th ECBS meeting (7-11 Oct 2024) and published in the 80th report (ISBN 9789240111011, issued 3 July 2025). That report's PDF on iris.who.int could not be fetched, and the WHO pages do not state its TRS number. The post-ECBS running heads say 'Annex 2', while the subtitle says it replaces Annex 3 of TRS 941."
+  }
+ ],
+ "review": [
+  {
+   "doc": "WHO TRS 980, Annex 2",
+   "title": "Recommendations to assure the quality, safety and efficacy of poliomyelitis vaccines (oral, live, attenuated)",
+   "year": 2013,
+   "status": "current",
+   "existing_items": 10,
+   "added": 38,
+   "sections_reviewed": "Part A A.1-A.11 (all)",
+   "source_urls": [
+    "https://cdn.who.int/media/docs/default-source/biologicals/vaccine-standardization/poliomyelitis/opv_recommendations_trs_980_annex_2.pdf"
+   ],
+   "note": "Read via WebFetch summaries (3 section-by-section passes); citations paraphrased. Polio containment items exist separately (TRS 1016 A4 / TRS 1028 A3)."
+  },
+  {
+   "doc": "WHO TRS 978, Annex 5",
+   "title": "Recommendations to assure the quality, safety and efficacy of live attenuated yellow fever vaccines",
+   "year": 2010,
+   "status": "current (Appendix 2 replaced by TRS 1039 Annex 2)",
+   "existing_items": 16,
+   "added": 17,
+   "sections_reviewed": "Part A A.1-A.12 (all)",
+   "source_urls": [
+    "https://cdn.who.int/media/docs/default-source/biologicals/vaccine-standardization/yellow-fever/trs_978_annex_5.pdf"
+   ],
+   "note": "WebFetch summaries; paraphrased. Diluent requirements not found in Part A text returned."
+  },
+  {
+   "doc": "WHO TRS 1039, Annex 2",
+   "title": "Amendment to TRS 978 Annex 5: Appendix 2 (tests of new virus master and working seeds in non-human primates)",
+   "year": 2022,
+   "status": "current",
+   "existing_items": 4,
+   "added": 5,
+   "sections_reviewed": "Entire amended Appendix 2 (sections 1-3.2)",
+   "source_urls": [
+    "https://cdn.who.int/media/docs/default-source/biologicals/vaccine-standardization/yellow-fever/annex-2---yellow-fever-vaccines_who_trs_1039_web.pdf"
+   ],
+   "note": "Amendment replaces Appendix 2 only; no changes to main body."
+  },
+  {
+   "doc": "WHO TRS 977, Annex 4",
+   "title": "Recommendations to assure the quality, safety and efficacy of influenza vaccines (human, live attenuated) for intranasal administration",
+   "year": 2012,
+   "status": "current",
+   "existing_items": 10,
+   "added": 25,
+   "sections_reviewed": "Part A A.1-A.12 (all)",
+   "source_urls": [
+    "https://cdn.who.int/media/docs/default-source/biologicals/vaccine-standardization/influenza/trs_977_annex_4.pdf"
+   ],
+   "note": "WebFetch summaries in two passes (offset 0 and 90000); paraphrased."
+  },
+  {
+   "doc": "WHO TRS 979, Annex 2",
+   "title": "Guidelines on the quality, safety and efficacy of dengue tetravalent vaccines (live, attenuated)",
+   "year": 2011,
+   "status": "current",
+   "existing_items": 10,
+   "added": 24,
+   "sections_reviewed": "Part A A.1-A.11 (all)",
+   "source_urls": [
+    "https://cdn.who.int/media/docs/default-source/biologicals/vaccine-standardization/dengue/trs-979-annex-2-dengue.pdf"
+   ],
+   "note": "WebFetch summaries (2 passes); paraphrased. Part D (environmental risk assessment) referenced only via A.3.2.2."
+  },
+  {
+   "doc": "WHO ECBS 2024, Recommendations for rotavirus vaccines (replacing TRS 941, Annex 3)",
+   "title": "Recommendations to assure the quality, safety and efficacy of rotavirus vaccines (replacement of Annex 3 of TRS 941)",
+   "year": 2024,
+   "status": "current (adopted ECBS 80th meeting, 7-11 Oct 2024; published in the ECBS 80th report, ISBN 9789240111011; post-ECBS PDF running heads say 'Annex 2'; TRS volume number could not be confirmed - WHO pages do not state it and the IRIS PDF could not be fetched)",
+   "existing_items": 12,
+   "added": 28,
+   "sections_reviewed": "Part A A.1-A.11 (all)",
+   "source_urls": [
+    "https://cdn.who.int/media/docs/default-source/biologicals/vaccine-standardization/rotavirus/who-rotavirus-vaccines-recommendations--post-ecbs_-5-nov-2024.pdf",
+    "https://www.who.int/publications/i/item/9789240111011"
+   ],
+   "note": "Doc label kept identical to pass-1 label; update to 'WHO TRS <n>, Annex 2' once the TRS number is confirmed (likely Annex 2 of the 80th ECBS report)."
+  },
+  {
+   "doc": "WHO TRS 980, Annex 7",
+   "title": "Recommendations to assure the quality, safety and efficacy of Japanese encephalitis vaccines (live, attenuated) for human use",
+   "year": 2012,
+   "status": "current (replaces TRS 910 Annex 3)",
+   "existing_items": 0,
+   "added": 0,
+   "sections_reviewed": "none (scanned PDF)",
+   "source_urls": [
+    "https://cdn.who.int/media/docs/default-source/biologicals/vaccine-standardization/japanese-encephalitis-(je)/je-recommendations_trs_980_annex_7.pdf"
+   ],
+   "note": "Unreadable; see unreached. Existing Vaccine-JE items are for inactivated JE (TRS 963 A1)."
+  },
+  {
+   "doc": "WHO TRS 840, Annex 3",
+   "title": "Requirements for measles, mumps and rubella vaccines and combined vaccine (live)",
+   "year": 1994,
+   "status": "current (no WHO revision published; TRS 848 note on serum-containing mumps medium)",
+   "existing_items": 0,
+   "added": 0,
+   "sections_reviewed": "none (scanned PDF)",
+   "source_urls": [
+    "https://cdn.who.int/media/docs/default-source/biologicals/vaccine-standardization/measles/who_trs_840_a3.pdf",
+    "https://www.who.int/teams/health-product-policy-and-standards/standards-and-specifications/norms-and-standards/vaccines-quality/measles-mumps-and-rubella-(mmr)"
+   ],
+   "note": "Unreadable; see unreached."
+  },
+  {
+   "doc": "WHO TRS 848, Annex 1",
+   "title": "Requirements for varicella vaccine (live)",
+   "year": 1994,
+   "status": "current",
+   "existing_items": 0,
+   "added": 0,
+   "sections_reviewed": "none (scanned PDF)",
+   "source_urls": [
+    "https://cdn.who.int/media/docs/default-source/biologicals/vaccine-standardization/varicella/who_trs_848_a1.pdf"
+   ],
+   "note": "Brief said 'TRS 848 Annex 2'; the WHO page lists it as Annex 1. Unreadable; see unreached."
+  }
+ ]
+}

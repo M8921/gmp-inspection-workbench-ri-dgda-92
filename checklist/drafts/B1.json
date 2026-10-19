@@ -1,0 +1,1258 @@
+{
+ "tag": "B1",
+ "items": [
+  {
+   "category": "QC",
+   "item": "Is candidate material for an in-house (secondary/working) chemical reference substance of suitable (high) purity, and is it accompanied by a CoA with methods, values, replicates and spectra/chromatograms, stability data, storage conditions, hygroscopicity, impurity data and an SDS?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    14,
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 943, Annex 3",
+    "clause": "A.2; B.2.1; B.2.2",
+    "citation": "Paraphrase: Reference substances for assays should possess a high degree of purity (99.5% or higher desirable; >95% for impurity standards, 90% if for TLC). The following should be supplied with the material: certificate of analysis with test methods, values, replicates and spectra/chromatograms; results of accelerated stability studies; optimal storage conditions; hygroscopicity; identity/response factors of impurities; updated safety data sheet.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "QC",
+   "item": "Is candidate secondary/working reference material tested for compliance with the relevant monograph/specification before its calibration study is started?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 943, Annex 3",
+    "clause": "B.2.3",
+    "citation": "Paraphrase: The coordinating laboratory checks compliance of the candidate material with the monograph, where applicable, before the interlaboratory (calibration) study.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "QC",
+   "item": "Is the identity of a new or replacement reference substance batch verified by showing that its characteristic properties are identical to those of the established specimen, with particular care where polymorphism exists?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 943, Annex 3",
+    "clause": "A.4.1",
+    "citation": "Paraphrase: Particular care should be taken when polymorphism exists. For a substance intended to replace an established reference, its identity must be verified by showing that the characteristic properties of the two specimens are identical.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "QC",
+   "item": "Are the purity methods used to characterize in-house reference substances validated with system suitability requirements, with detection conditions chosen and response-factor corrections applied so impurity content is not misestimated?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 943, Annex 3",
+    "clause": "A.4.2; A.4.2.1; A.3.3",
+    "citation": "Paraphrase: Methods should be considered in relation to intended use; purity methods should be established and validated with system suitability requirements; UV wavelength chosen so responses of substance and impurities are similar; when response factors differ significantly appropriate corrections must be made; relative reactivity/absorbance of impurities must be checked when a nonspecific assay is used.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "QC",
+   "item": "Is the content assigned to an in-house reference substance derived by accounting for all impurities (related substances, water, residual solvents, inorganic residue), so the mass balance totals 100%?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 943, Annex 3",
+    "clause": "A.3.3; A.5",
+    "citation": "Paraphrase: The total of water, organic solvents, mineral impurities and organic components should amount to 100%; the assigned value must be further corrected for the fraction of impurity; content may be expressed on the dried basis where the material is dried before use.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "QC",
+   "item": "Is the calibration of a secondary/working reference substance performed to a written protocol using the pharmacopoeial (or validated) method, with predefined acceptance criteria and number of replicates, and are outliers statistically assessed and investigated?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    15,
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 943, Annex 3",
+    "clause": "B.4.3; B.4.4",
+    "citation": "Paraphrase: The pharmacopoeial method is used and the coordinating laboratory predefines acceptance criteria and number of replicates; outliers are checked statistically and investigated; the reference value is assigned using the mean of the laboratory means.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "QC",
+   "item": "Where several laboratories (including contract laboratories) take part in calibrating a secondary reference substance, have they demonstrated a suitable quality management system and were they supplied with the primary standard, protocol, report form and safety information?",
+   "activity": 1,
+   "risk": "Minor",
+   "system": 2,
+   "elements": [
+    7,
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 943, Annex 3",
+    "clause": "B.4.1; B.4.2",
+    "citation": "Paraphrase: Participating laboratories must demonstrate a suitable quality management system. Material is packaged in unit quantities and sent together with the primary standard, a protocol, a report form, safety information and details of the primary standard.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "QC",
+   "item": "Is a secondary/working reference substance formally approved (adopted) for use on the basis of a documented calibration report that states its assigned value, its traceability to the primary standard and its approved uses?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    15,
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 943, Annex 3",
+    "clause": "B.1; B.4.5; B.5",
+    "citation": "Paraphrase: The traceability between the secondary and the primary chemical reference substance must be documented; the assigned value must be traceable to the relevant primary standard; the responsible body approves the trial report and the uses for which the standard is approved.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "QC",
+   "item": "Is subdivision/packaging of reference substances into containers carried out under GMP with each step defined and controlled to prevent contamination, mislabelling and mix-ups, in containers and closures that protect from moisture, light and oxygen?",
+   "activity": 2,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    16,
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 943, Annex 3",
+    "clause": "A.6.1; B.3",
+    "citation": "Paraphrase: Packaging should follow GMP; each stage should be defined and controlled to prevent contamination, mislabelling and mix-ups. Containers should protect their contents from moisture, light and oxygen and be tested for moisture permeability; closures compatible with the substance and impermeable to moisture. B.3 applies A.6.1 to secondary standards.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "QC",
+   "item": "Is the quantity of reference substance per container limited to that needed for one test (single-use units preferred, especially for hygroscopic materials), with materials needing inert atmosphere or controlled humidity handled in a glovebox or airtight cabinet?",
+   "activity": 2,
+   "risk": "Others",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 943, Annex 3",
+    "clause": "A.6.1; B.6",
+    "citation": "Paraphrase: Quantity per container should be limited to that needed for the test; multi-dose containers permitted but not recommended; single-use vials suit hygroscopic materials; materials needing inert gas or controlled humidity require a glovebox or airtight cabinet. Single-use units are preferred (B.6).",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "QC",
+   "item": "Have health hazards of reference substances been assessed before subdivision/packaging, with staff protection measures in place?",
+   "activity": 2,
+   "risk": "Minor",
+   "system": 1,
+   "elements": [
+    9,
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 943, Annex 3",
+    "clause": "A.6.1",
+    "citation": "Paraphrase: Health hazards should be assessed before packaging and staff involved should be protected.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "QC",
+   "item": "Are reference substance storage conditions based on supplier/manufacturer data, with precautions against moisture uptake in cold storage and a requirement that refrigerated/frozen containers reach room temperature before opening?",
+   "activity": 2,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    14,
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 943, Annex 3",
+    "clause": "A.6.2",
+    "citation": "Paraphrase: Storage conditions should be requested from the source manufacturer; storage below 0 C can impair stability of water-containing substances; refrigerator humidity can be high so containers must be tightly closed; about 5 C with moisture precautions is satisfactory for most; vials should not be opened until they have attained room temperature.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "QC",
+   "item": "Is bulk reference material tested to confirm it remains suitable before any further dispensing into vials or ampoules?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 943, Annex 3",
+    "clause": "A.6.3",
+    "citation": "Paraphrase: Bulk material should be tested before further dispensing into vials or ampoules.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "QC",
+   "item": "Is there a documented retest programme for in-house reference substances defining, per substance, frequency and stability-indicating methods (incl. water and degradation products) based on stability, container, storage, hygroscopicity and use, with more frequent testing of multi-use containers?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    15,
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 943, Annex 3",
+    "clause": "B.6; A.6.3",
+    "citation": "Paraphrase: A system must ensure continued fitness for use; a retest programme is normally applied using rapid, sensitive methods suitable for small quantities; frequency and extent depend on stability, container/closure, storage, hygroscopicity, physical form and intended use, and must be documented for each substance; multi-use containers need more frequent retesting; testing should include water content and decomposition products. Identification-only standards need only confirmation of identity (e.g. IR matching the original).",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "QC",
+   "item": "Is a maximum permitted variation from the assigned value (tolerable degradation) predefined for each reference substance, and is the batch re-established or replaced when it is exceeded, or when discolouration/appearance change or changed impurity profile is seen?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 943, Annex 3",
+    "clause": "A.6.3; B.6",
+    "citation": "Paraphrase: The tolerable degree of degradation should be defined in advance when the substance is established; a maximum permitted variation from the assigned value must be predefined and if exceeded the batch should be re-established or replaced; changes in impurity profile generally mean replacement; changes compromising integrity mean immediate withdrawal; discolouration warrants replacement regardless of test results.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "QC",
+   "item": "When the primary reference substance batch used to calibrate a secondary/working standard is replaced, is the secondary standard recalibrated against the new primary batch?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 943, Annex 3",
+    "clause": "B.6",
+    "citation": "Paraphrase: If the primary chemical reference substance batch used for calibration of the secondary substance is replaced, the secondary substance must be recalibrated against the new primary batch.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "QC",
+   "item": "Do labels and accompanying documents of in-house reference substances state, as applicable, the intended use, directions for handling and storage, the assigned value needed to calculate results, and required health hazard warnings?",
+   "activity": 1,
+   "risk": "Minor",
+   "system": 4,
+   "elements": [
+    15,
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 943, Annex 3",
+    "clause": "A.6.4; B.7",
+    "citation": "Paraphrase: Labels must show name, issuing body, approximate quantity and batch/control number; labels and/or accompanying documents should include storage conditions, intended use, directions for use, the assigned analytical value needed to calculate test results, disclaimer and health hazard information. B.7 applies this to secondary standards.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "QC",
+   "item": "Since reference substances carry no conventional expiry date, is continued fitness for use assured through the retest programme, with only quantities for short-term use held and long-term storage of opened containers avoided?",
+   "activity": 1,
+   "risk": "Minor",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    "ALL"
+   ],
+   "ref": {
+    "doc": "WHO TRS 943, Annex 3",
+    "clause": "A.6.6; B.8",
+    "citation": "Paraphrase: Chemical reference substances do not carry an expiry date in the conventional sense; fitness for use is monitored under the retesting programme; only an amount sufficient for immediate use should be purchased; long-term storage of opened containers should be avoided.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "QC",
+   "item": "For vaccine potency/identity assays run on many batches, has the manufacturer established a laboratory (in-house) reference preparation calibrated in IU directly against the WHO International Standard (or a national/regional standard), rather than using the IS as a routine working standard?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    "VAX"
+   ],
+   "ref": {
+    "doc": "WHO TRS 932, Annex 2",
+    "clause": "B.1",
+    "citation": "Paraphrase: Secondary standards should be calibrated in IU by direct comparison with the international standard (or a regional/national standard if necessary); manufacturers running many batch assays should usually set up a laboratory reference standard; International Standards are usually not intended as routine working standards.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "QC",
+   "item": "Is the in-house vaccine reference preparation similar in composition to the product samples it is used to test (like-versus-like), with its purpose and specification defined when the material is procured?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    14,
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    "VAX"
+   ],
+   "ref": {
+    "doc": "WHO TRS 932, Annex 2",
+    "clause": "B.2; A.3.2",
+    "citation": "Paraphrase: The purpose should be explained to the candidate supplier; the secondary standard's composition should resemble the materials it will be used to test, and resemblance to the International Standard is desirable; bulk storage conditions should be obtained from the producer and samples for testing removed before storage.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "QC",
+   "item": "Is the in-house biological reference preparation filled from one homogeneous bulk in a single session in a low-bioburden environment, with the bulk kept mixed at constant temperature and containers identified to prevent batch mix-up?",
+   "activity": 2,
+   "risk": "Major",
+   "system": 6,
+   "elements": [
+    16,
+    17
+   ],
+   "areas": [
+    1,
+    2
+   ],
+   "paths": [
+    "VAX"
+   ],
+   "ref": {
+    "doc": "WHO TRS 932, Annex 2",
+    "clause": "B.2; A.4.1; A.4.5.1",
+    "citation": "Paraphrase: Container contents must be homogeneous. All containers should come from one homogeneous bulk and be processed together in one session in a low-bioburden environment; containers should be marked or kept under a system separating batches; liquid bulk should be stirred and held at constant temperature during filling; filling environment criteria should be in the QC specification.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "QC",
+   "item": "Are specifications for fill precision (e.g. CV of fill weights from a sample of containers), residual moisture and residual oxygen of the in-house reference preparation defined to suit its intended use, and are results recorded?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    15,
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    "VAX"
+   ],
+   "ref": {
+    "doc": "WHO TRS 932, Annex 2",
+    "clause": "B.3; A.4.5.2; A.5.5.1; A.5.5.2",
+    "citation": "Paraphrase: Fill, residual oxygen and moisture specifications should suit the intended purpose (B.3). About 1-2% of containers should be weighed before/after filling and the fill CV recorded; residual moisture measured on final containers per a predefined sampling plan (below 1% w/w shown adequate); residual oxygen measured on a sample of containers.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "QC",
+   "item": "Where in-house reference preparations are freeze-dried, is the cycle validated with product temperature recorded, are containers sealed by validated methods under vacuum or dry nitrogen soon after drying, and are defective containers discarded?",
+   "activity": 1,
+   "risk": "Others",
+   "system": 1,
+   "elements": [
+    4,
+    13
+   ],
+   "areas": [
+    1,
+    2
+   ],
+   "paths": [
+    "VAX"
+   ],
+   "ref": {
+    "doc": "WHO TRS 932, Annex 2",
+    "clause": "B.3; A.5.2.2; A.5.2.4; A.2.3",
+    "citation": "Paraphrase: Product temperature should be recorded continuously; the drying cycle should be validated; freeze-driers cleaned and sterilized between batches by validated methods; containers sealed by validated methods as soon as possible after drying under vacuum or dry nitrogen; defective ampoules discarded; critical equipment (fillers, freeze-driers, sealing, storage) identified and validated. Stoppered vials acceptable for laboratory standards (B.3).",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "QC",
+   "item": "Has stability of the in-house reference preparation been established for its projected period of use, and is it monitored with periodic rechecks of its potency against the relevant International Standard?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    "VAX"
+   ],
+   "ref": {
+    "doc": "WHO TRS 932, Annex 2",
+    "clause": "B.3",
+    "citation": "Paraphrase: Stability must be established for the projected shelf life of the batch; monitoring is advisable, with periodic rechecks against the relevant international standard.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "QC",
+   "item": "Are accelerated degradation (elevated temperature) samples used to predict stability of the reference preparation, and are new stability studies performed if its storage conditions are changed?",
+   "activity": 1,
+   "risk": "Others",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    "VAX"
+   ],
+   "ref": {
+    "doc": "WHO TRS 932, Annex 2",
+    "clause": "A.5.6",
+    "citation": "Paraphrase: Degradation rates are estimated from samples held at elevated temperatures compared with lower-temperature samples (Arrhenius); when storage conditions are changed new stability studies should be carried out; some samples should be kept at a lower baseline temperature; stability after reconstitution should be provided to users.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "QC",
+   "item": "Is the calibration of the in-house vaccine reference preparation designed for traceability to the WHO IS and regulatory requirements, with enough replicate assays to avoid bias, each assay meeting predefined statistical validity criteria, and invalid results and exclusion reasons recorded?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    15,
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    "VAX"
+   ],
+   "ref": {
+    "doc": "WHO TRS 932, Annex 2",
+    "clause": "B.4; A.6.2; A.7.4",
+    "citation": "Paraphrase: Calibration should consider traceability to the IS, regulatory requirements, uncertainty, the need for a large data set, stability monitoring and verification; calibration must be as accurate as possible to avoid systematic bias, possibly using more replicates; each assay should provide internal evidence of statistical validity and precision; valid/invalid results and reasons for exclusion reported.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "QC",
+   "item": "Is a calibration report for each in-house reference preparation retained, together with instructions for use and safety information for users?",
+   "activity": 1,
+   "risk": "Minor",
+   "system": 2,
+   "elements": [
+    15
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    "VAX"
+   ],
+   "ref": {
+    "doc": "WHO TRS 932, Annex 2",
+    "clause": "B.4",
+    "citation": "Paraphrase: Study reports should meet the requirements of the organizing body, be retained by it, and be accompanied by instructions for use and safety information for users.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "QC",
+   "item": "Are complete records kept for each in-house reference preparation (bulk CoA/source, formulation, filling and drying, stability studies, calibration raw data and report, storage and issue), and retained after the preparation is replaced?",
+   "activity": 1,
+   "risk": "Minor",
+   "system": 2,
+   "elements": [
+    15
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    "VAX"
+   ],
+   "ref": {
+    "doc": "WHO TRS 932, Annex 2",
+    "clause": "A.2.2; A.7.4",
+    "citation": "Paraphrase: Complete records should be kept covering preparation proposals, responsible persons, bulk certificates of analysis, donor information, filling and drying procedures, stability studies, collaborative study raw data, reports, storage and dispatch; records should be kept even after a standard is replaced; raw data kept available for at least 20 years (for IS).",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "QC",
+   "item": "Does the formulation of an in-house reference preparation avoid excipients that could affect its use or stability (e.g. preservatives volatile on freeze-drying such as phenol/cresol/azide, reducing sugars), with any protein carrier of blood-product purity, in suitable validated containers?",
+   "activity": 1,
+   "risk": "Others",
+   "system": 2,
+   "elements": [
+    14,
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    "VAX"
+   ],
+   "ref": {
+    "doc": "WHO TRS 932, Annex 2",
+    "clause": "A.4.2; A.4.4",
+    "citation": "Paraphrase: Preservatives should not affect intended use, volatilize during drying or reduce stability; phenol, cresol and sodium azide should not be used where freeze-drying is planned; lactose and reducing sugars avoided as bulking agents; protein carriers should meet blood-product purity; containers type I borosilicate with validated suitability.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "QC",
+   "item": "When a replacement WHO International Standard is introduced, does the manufacturer independently verify continuity of the IU with its own assay and product, and assess the impact on its in-house standard, acceptance criteria and historical trend data?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    1,
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    "VAX"
+   ],
+   "ref": {
+    "doc": "WHO IBRS Recommendations (2026), replacing TRS 932, Annex 2",
+    "clause": "General considerations, 3 (Principles); 4.1",
+    "citation": "Paraphrase: Each user should independently verify the continuity of the IU when a replacement IS is introduced, using its own assay and product, so that changes caused by the IS can be distinguished from changes in the product; replacement values are assigned to preserve continuity of the unit as closely as possible.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Biological",
+   "item": "Has the manufacturer evaluated whether materials of animal (especially bovine/ruminant) origin can be avoided, and where they are used, is a documented system in place to minimize TSE risk?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 5,
+   "elements": [
+    1,
+    14
+   ],
+   "areas": [
+    1,
+    2,
+    4
+   ],
+   "paths": [
+    "BIO"
+   ],
+   "ref": {
+    "doc": "WHO TRS 908, Annex 1",
+    "clause": "Annex 1 (single text)",
+    "citation": "Paraphrase: Materials of animal origin should be avoided whenever possible; if used, manufacturers should be aware of the risk and have a system in place to minimize it, since origin may not be traceable through trade and re-export; manufacturers should follow the 2001 WHO/FAO/OIE Joint Technical Consultation recommendations.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Biological",
+   "item": "Is a documented TSE risk assessment available for each product, covering source and infectivity category of each ruminant-derived material/excipient/reagent, cross-contamination in collection, process clearance capacity, seed/cell bank history, route and dose?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 5,
+   "elements": [
+    1,
+    14
+   ],
+   "areas": [
+    1,
+    2
+   ],
+   "paths": [
+    "BIO"
+   ],
+   "ref": {
+    "doc": "WHO TSE Tissue Infectivity Guidelines (2006)",
+    "clause": "Recommendations: Measures to minimize risks ... ruminant materials (introduction); Tissue infectivity",
+    "citation": "Paraphrase: A risk assessment should be performed for each final product, weighing starting-material source, manufacturing process and clinical use: geographic origin, animal history, tissues used and their intrinsic and cross-contamination risk, ability of process to inactivate/remove infectivity, seed and cell-bank production, route of administration and dose. Also 2003 Guidelines 3.1, 3.2.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Biological",
+   "item": "Is the infectivity category (IA high, IB lower, IC no detectable infectivity) of each animal tissue/fluid used identified against the current WHO Tables, and are risk assessments revisited when the Tables are updated (e.g. 2010 reclassification of milk, saliva, urine to lower-infectivity)?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 5,
+   "elements": [
+    1,
+    14
+   ],
+   "areas": [
+    2,
+    4
+   ],
+   "paths": [
+    "BIO"
+   ],
+   "ref": {
+    "doc": "WHO TSE Tissue Infectivity Tables (2010)",
+    "clause": "Tables IA, IB, IC (2010 update)",
+    "citation": "Paraphrase: Tissues are grouped into high-infectivity (IA), lower-infectivity (IB) and no detectable infectivity (IC); the 2010 update moved several tissues and fluids (incl. saliva, milk, urine, feces) from IC to IB. Category placement can change with new data so assessments should be revisited (2006 Guidelines, Tissue infectivity).",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Biological",
+   "item": "Are bovine/ruminant materials sourced from countries with negligible (or controlled) BSE risk per current OIE/WOAH classification, with any material from higher or undetermined risk countries limited to justified cases from documented, well-monitored BSE-free herds?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 3,
+   "elements": [
+    8,
+    14
+   ],
+   "areas": [
+    4
+   ],
+   "paths": [
+    "BIO"
+   ],
+   "ref": {
+    "doc": "WHO TSE Guidelines (2003)",
+    "clause": "3.2.1",
+    "citation": "Paraphrase: The most satisfactory sources are countries where BSE risk is absent or low (OIE/GBR); materials from high-risk countries are usually not acceptable; they may be allowed only from well-monitored herds with no BSE cases, active surveillance, no feeding of mammalian protein other than milk, fully documented breeding history and new genetic material only from herds of equal status. 2006 update: prefer negligible/controlled risk countries; undetermined risk generally not acceptable.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Biological",
+   "item": "Does the supplier documentation (e.g. certificates of origin/TSE compliance) for each lot of ruminant-derived material state country of origin, species, tissue, and animal age/herd information where relevant, allowing traceability to source?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 3,
+   "elements": [
+    8,
+    14,
+    15
+   ],
+   "areas": [
+    4
+   ],
+   "paths": [
+    "BIO"
+   ],
+   "ref": {
+    "doc": "WHO TSE Guidelines (2003)",
+    "clause": "3.2.1; 3.2.2",
+    "citation": "Paraphrase: Careful selection of ruminant source material is a key criterion; animal age may be considered as tissues from younger animals carry less infectivity; facilities providing starting materials should document the process used and provide a record for each batch of starting material collected.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Biological",
+   "item": "Are suppliers of animal-derived starting materials (abattoirs, serum/gelatin producers) qualified as having a quality system that documents the process and keeps a record for each collected batch, with procedures to prevent batch adulteration?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 3,
+   "elements": [
+    8,
+    14
+   ],
+   "areas": [
+    4
+   ],
+   "paths": [
+    "BIO"
+   ],
+   "ref": {
+    "doc": "WHO TSE Guidelines (2003)",
+    "clause": "3.2.2",
+    "citation": "Paraphrase: Facilities that provide starting materials for medicinal products should have an appropriate quality system to document the process used and provide a record for each batch of starting material collected; they should have or work toward official accreditation; procedures should be in place to reduce the risk of batch adulteration.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Biological",
+   "item": "Has the manufacturer verified (e.g. by supplier audit) that ruminant tissue/fluid collection minimizes cross-contamination with high-risk tissue (slaughter method, collection before carcass splitting, single-use tools, SRM removal), assuming higher risk if not excluded?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 3,
+   "elements": [
+    8,
+    14
+   ],
+   "areas": [
+    4
+   ],
+   "paths": [
+    "BIO"
+   ],
+   "ref": {
+    "doc": "WHO TSE Tissue Infectivity Guidelines (2006)",
+    "clause": "Recommendations: Tissue removal and processing",
+    "citation": "Paraphrase: Stunning methods that can disseminate brain tissue should be avoided; measures should prevent brain/spinal cord contamination; selected tissues collected before splitting the carcass; body fluids collected with minimal tissue damage and cellular components removed; single-use instruments whenever possible; if cross-contamination cannot reasonably be excluded a higher risk must be assumed; SRM removed where required. Also 2003 Guidelines 3.2.2.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Biological",
+   "item": "For fetal or donor bovine serum, is serum collection documented as free from contamination with maternal/fetal tissues (e.g. closed-system cardiac puncture), with sourcing assured by country, herd and animal?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 3,
+   "elements": [
+    8,
+    14
+   ],
+   "areas": [
+    4
+   ],
+   "paths": [
+    "VAX"
+   ],
+   "ref": {
+    "doc": "WHO TSE Tissue Infectivity Guidelines (2006)",
+    "clause": "Recommendations: Other medicinal products; Tissue removal and processing",
+    "citation": "Paraphrase: Fetal blood should be collected without contamination from other maternal or fetal tissues (placenta, amniotic, allantoic fluid), preferably by cardiac puncture using closed collection systems; bovine serum incl. FBS should be treated conservatively as possibly infective, so sourcing by country, herd and animal and precautions against cross-contamination during collection are important. Also 2003 Guidelines 3.2.2; 3.2.3.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Biological",
+   "item": "Is an additional safeguard considered for bovine serum, such as retaining separated serum lots from sources of impeccable provenance for longer than the mean bovine BSE incubation period before use?",
+   "activity": 1,
+   "risk": "Others",
+   "system": 3,
+   "elements": [
+    14
+   ],
+   "areas": [
+    4
+   ],
+   "paths": [
+    "VAX"
+   ],
+   "ref": {
+    "doc": "WHO TSE Tissue Infectivity Guidelines (2006)",
+    "clause": "Recommendations: Other medicinal products",
+    "citation": "Paraphrase: An additional safeguard is to collect blood from sources of impeccable provenance and store separated components for a period of time exceeding the mean incubation period of cattle (BSE).",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Biological",
+   "item": "Has the manufacturer considered including validated steps that inactivate or remove TSE infectivity, and is any process claim of TSE clearance supported by validation data?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 6,
+   "elements": [
+    4,
+    16
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    "BIO"
+   ],
+   "ref": {
+    "doc": "WHO TSE Guidelines (2003)",
+    "clause": "3.2.2",
+    "citation": "Paraphrase: Manufacturers should consider including procedures that inactivate or remove infectivity from starting materials; any claim that a process significantly contributes to product safety should be validated.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Biological",
+   "item": "Have animal-derived components of culture media used for bacterial, yeast or cell culture (e.g. serum, trypsin, peptones, meat extracts) been evaluated for TSE risk, and are cell lines selected to avoid those known to replicate TSE agents?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 3,
+   "elements": [
+    1,
+    14
+   ],
+   "areas": [
+    1,
+    2
+   ],
+   "paths": [
+    "VAX_DS"
+   ],
+   "ref": {
+    "doc": "WHO TSE Tissue Infectivity Guidelines (2006)",
+    "clause": "Recommendations: Production systems, Vaccines",
+    "citation": "Paraphrase: A TSE risk assessment should be carried out for production systems including animal sources, cell sources and culture medium components of animal origin; cells should be selected carefully, avoiding those known to replicate TSE agents. 2003 Guidelines 3.2.3: animal-derived components in media for bacterial, yeast, mammalian or other cells should be evaluated.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Biological",
+   "item": "Does the TSE assessment of master/working seeds and cell banks address possible carryover of infectivity from ruminant materials used in their history, with working seeds of incomplete history replaced where feasible and the origin of new seeds documented as completely as possible?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 5,
+   "elements": [
+    1,
+    14,
+    15
+   ],
+   "areas": [
+    1,
+    2
+   ],
+   "paths": [
+    "VAX_DS"
+   ],
+   "ref": {
+    "doc": "WHO TSE Guidelines (2003)",
+    "clause": "3.2.3 (Vaccines)",
+    "citation": "Paraphrase: TSE assessments for banked cells and viral seeds should account for possible carryover into the final product; where seed information is incomplete, working seeds should be replaced as a precaution while maintaining supply; master seeds may not need replacement but the goal of seeds of verified provenance should not be abandoned; origin of new products should be documented as completely as possible; new seed development should follow TSE guidance in force when laboratory work begins.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Biological",
+   "item": "Where vaccine strains are propagated in animals, are source animals selected for low TSE risk and, where possible, is each production animal tested post-mortem?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 3,
+   "elements": [
+    14
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    "VAX_DS"
+   ],
+   "ref": {
+    "doc": "WHO TSE Tissue Infectivity Guidelines (2006)",
+    "clause": "Recommendations: Production systems, Vaccines",
+    "citation": "Paraphrase: Where vaccine strains are grown in animals, careful source selection and postmortem testing of each production animal can greatly reduce the TSE risk.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Biological",
+   "item": "Is the same TSE risk-assessment approach applied to recombinant products (production media, carryover, cell susceptibility)?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 5,
+   "elements": [
+    1,
+    14
+   ],
+   "areas": [
+    1,
+    2
+   ],
+   "paths": [
+    "8",
+    "16",
+    "17"
+   ],
+   "ref": {
+    "doc": "WHO TSE Guidelines (2003)",
+    "clause": "3.2.3 (Recombinant DNA products)",
+    "citation": "Paraphrase: Risk assessments for recombinant DNA products should follow the same approaches used for vaccines, covering production media, carryover and cell infection.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Biological",
+   "item": "Is bovine gelatin used (e.g. as vaccine stabilizer) bone gelatin from low-risk sources excluding skull and vertebrae and produced by alkaline (not acid-only) processing with further approved clearance steps, or hide gelatin, as documented by the supplier?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 3,
+   "elements": [
+    8,
+    14
+   ],
+   "areas": [
+    4
+   ],
+   "paths": [
+    "VAX"
+   ],
+   "ref": {
+    "doc": "WHO TSE Guidelines (2003)",
+    "clause": "3.2.3 (Other medicinal products)",
+    "citation": "Paraphrase: Bones for gelatin should be collected only from BSE-free or low-prevalence countries; skull and vertebral columns preferably excluded; alkaline hydrolysis preferred over acid treatment alone, supplemented with other approved processes; hide gelatin carries lower risk. 2006 update: for bones from countries other than negligible risk, alkaline process with pressure washing, acid demineralization, filtration and ideally UHT sterilization; exclude skulls and vertebrae.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Biological",
+   "item": "For other ruminant derivatives (tallow derivatives e.g. polysorbates, amino acids, lactose, meat extracts in media), is supplier evidence held of SRM exclusion, high-temperature/pressure GMP processing, healthy-animal milk or low-risk origin as applicable?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 3,
+   "elements": [
+    8,
+    14
+   ],
+   "areas": [
+    4
+   ],
+   "paths": [
+    "BIO"
+   ],
+   "ref": {
+    "doc": "WHO TSE Tissue Infectivity Guidelines (2006)",
+    "clause": "Recommendations: Other medicinal products",
+    "citation": "Paraphrase: Beef tallow from SRM should be avoided; tallow derivatives and amino acids are highly unlikely to remain contaminated if produced at high temperature/pressure under GMP; milk/lactose generally non-infectious when from healthy cows fit for human consumption; meat extracts acceptable if strict cross-contamination control, else from remote-risk countries, with nervous/lymphatic tissue removed. Also 2003 Guidelines 3.2.3.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Biological",
+   "item": "Are TSE principles applied equally to materials from sheep, goats and other TSE-susceptible species, and is replacement of ruminant-derived materials with non-animal alternatives pursued as a long-term goal?",
+   "activity": 1,
+   "risk": "Others",
+   "system": 5,
+   "elements": [
+    1,
+    14
+   ],
+   "areas": [
+    1,
+    2
+   ],
+   "paths": [
+    "BIO"
+   ],
+   "ref": {
+    "doc": "WHO TSE Guidelines (2003)",
+    "clause": "4 (Conclusions)",
+    "citation": "Paraphrase: Recommendations cover all products using bovine-derived active substances, excipients or reagents and the same principles should apply to sheep, goat and other TSE-affected species; development of substitutes for bovine, ovine or caprine materials is encouraged as a long-term approach.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Biological",
+   "item": "Is any change in source (country, supplier, tissue, process) of a ruminant-derived material handled under change control with an updated TSE risk assessment before use, and is the assessment re-reviewed when the country's BSE status changes?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 5,
+   "elements": [
+    1,
+    14
+   ],
+   "areas": [
+    2,
+    4
+   ],
+   "paths": [
+    "BIO"
+   ],
+   "ref": {
+    "doc": "WHO TSE Guidelines (2003)",
+    "clause": "3.2; 3.2.1; 4",
+    "citation": "Paraphrase: A risk assessment should be performed covering the source and potential infectivity of starting materials, excipients and reagents; careful selection of source material is a key criterion; countries' BSE risk is categorized (OIE/GBR) and can change; risks should be considered case by case.",
+    "verbatim": false
+   },
+   "old_ids": []
+  }
+ ],
+ "crosswalk": [],
+ "unreached": [
+  {
+   "doc": "WHO IBRS Recommendations (2026), replacing TRS 932, Annex 2",
+   "reason": "Part B (Use of WHO IBRS; B.2 secondary standards), A.8-A.10 and Appendix 3 not reachable: WebFetch text of the cdn.who.int PDF truncates at ~128k chars (ends in A.7.3); curl to cdn.who.int blocked by proxy (403). Items for in-house standards were drafted from the 2006 TRS 932 Annex 2 Part B instead."
+  },
+  {
+   "doc": "WHO TSE Tissue Infectivity Tables (2010)",
+   "reason": "Table PDF content not read in detail; only the WHO publication page summary used."
+  }
+ ],
+ "review": [
+  {
+   "doc": "WHO TRS 943, Annex 3",
+   "title": "General guidelines for the establishment, maintenance and distribution of chemical reference substances (Revision)",
+   "year": 2007,
+   "status": "current",
+   "existing_items": 8,
+   "added": 18,
+   "sections_reviewed": "Introduction, Glossary, Part A A.1-A.6 (A.6.1-A.6.6), Part B B.1-B.9",
+   "source_urls": [
+    "https://www.who.int/docs/default-source/medicines/norms-and-standards/guidelines/quality-control/trs943-annex3-establishmentmaintenance-distribution-chemica-reference-substances.pdf?sfvrsn=71064286_0",
+    "https://www.who.int/teams/health-product-and-policy-standards/standards-and-specifications/norms-and-standards-for-pharmaceuticals/guidelines/quality-control",
+    "https://www.gmp-compliance.org/gmp-news/who-update-of-guideline-of-reference-standards",
+    "https://www.who.int/publications/i/item/9789240121621"
+   ],
+   "note": "Existing related items: Basic 252-255, 268; QC 156-160 (official vs in-house standards, register, retest, labelling) - not duplicated. Issuing-body-only obligations (need assessment, ICRS distribution, customs) skipped. Revision status: draft working document QAS/25.972 (public consultation Apr-May 2025, comments to 7 May 2025, updated draft expected Q1 2026). As of Oct 2026 no adoption found: WHO QC guidelines page still lists TRS 943 Annex 3 as the guideline; TRS 1067 (ECSPP 59th report, Oct 2025 meeting, published 9 Jun 2026) annex list on that page shows no reference-substance annex (only Annex 3 radiopharmaceuticals seen); the full TRS 1067 annex list could not be read, so re-check when the 60th ECSPP report appears."
+  },
+  {
+   "doc": "WHO TRS 932, Annex 2",
+   "title": "Recommendations for the preparation, characterization and establishment of international and other biological reference standards (revised 2004)",
+   "year": 2006,
+   "status": "superseded by 'Recommendations for the preparation, characterization, establishment and use of WHO international biological reference standards' (ECBS April 2026; published 29 May 2026 as replacement of TRS 932 Annex 2)",
+   "existing_items": 1,
+   "added": 11,
+   "sections_reviewed": "2006 text: A.1-A.9 (via WebFetch, close paraphrase), Part B B.1-B.4. 2026 replacement: TOC, General considerations 1-6, A.1-A.7.3 only (WebFetch text truncated at ~128k chars; Part B 'Use of WHO IBRS' incl. B.2 secondary standards and Appendix 3 not reachable)",
+   "source_urls": [
+    "https://cdn.who.int/media/docs/default-source/biologicals/blood-products/document-migration/trs932annex2_inter_biolefstandardsrev2004.pdf?sfvrsn=83f68a38_3&download=true",
+    "https://www.who.int/publications/m/item/recommendations-for-the-preparation--characterization--establishment-and-use-of-who-international-biological-reference-standards-(2026)",
+    "https://cdn.who.int/media/docs/default-source/biologicals/who-ibrs-recommendations---final---19-may.pdf?sfvrsn=3d40688c_3&download=true",
+    "https://cdn.who.int/media/docs/default-source/biologicals/1-main-outcomes-of-the-meeting-of-the-who-expert-committee-on-biological-standardization-held-from-20-to-24-april-2026.pdf?sfvrsn=dee3a2b9_1"
+   ],
+   "note": "Existing related items: Biological 197-198 (TRS 999 16.4), Vaccine General 006-050 (TRS 1043 A2, antibody secondary standards) - items here target vaccine potency/identity in-house reference preparations and avoid those. Items cite the 2006 text Part B plus Part A clauses where Part B applies them; recommend re-citing to the 2026 replacement's Part B when its text is obtained (adopted at the April 2026 ECBS meeting, so it should appear as an annex of that meeting's report; TRS 1068 is the 81st report covering the October 2025 meeting). One further item (not counted here) cites the 2026 text under label 'WHO IBRS Recommendations (2026), replacing TRS 932, Annex 2' (IU continuity check)."
+  },
+  {
+   "doc": "WHO TSE Guidelines (2003)",
+   "title": "WHO Guidelines on Transmissible Spongiform Encephalopathies in relation to Biological and Pharmaceutical Products",
+   "year": 2003,
+   "status": "superseded by WHO Guidelines on Tissue Infectivity Distribution in TSEs (2006), which updates the same recommendations; tables updated 2010",
+   "existing_items": 5,
+   "added": 9,
+   "sections_reviewed": "1-4 incl. 3.1, 3.2, 3.2.1, 3.2.2, 3.2.3 (vaccines, recombinant, other products), 4 Conclusions, Annex tables",
+   "source_urls": [
+    "https://www.who.int/publications/m/item/who-guidelines-on-transmissible-spongiform-encephalopathies",
+    "https://archiv.szu.cz/uploads/Epidemiologie/CJD/whotse2003.pdf"
+   ],
+   "note": "Existing related items: Basic 036, Biological 025, 095, 214, Cell Substrates 006, plus product-specific 'TSE-compliant' media items (Tetanus, Diphtheria, aP, Rabies, OPV, etc.). These are generic; new items add sourcing, certificates, supplier QS, collection, FBS, gelatin, seeds, change control. Section 3.3 (human-derived materials/blood) not used - outside vaccine manufacturer scope. Copy read is a mirror (archiv.szu.cz) of the WHO 2003 PDF."
+  },
+  {
+   "doc": "WHO TSE Tissue Infectivity Guidelines (2006)",
+   "title": "WHO Guidelines on Tissue Infectivity Distribution in Transmissible Spongiform Encephalopathies",
+   "year": 2006,
+   "status": "current (WHO states the 2010 Tables do not replace these guidelines)",
+   "existing_items": 0,
+   "added": 7,
+   "sections_reviewed": "Recommendations (Tissue infectivity; Measures for ruminant materials: Source of starting materials, Tissue removal and processing, Production systems - Vaccines, Recombinant DNA, Other medicinal products); Conclusions; Annex 1 tables. Headings are unnumbered in the source, so clauses are cited by heading. Last ~7.7k chars (Annex 2 scientific summaries) not read.",
+   "source_urls": [
+    "https://www.who.int/publications/m/item/who-guidelines-on-tissue-infectivity-distribution-in-transmissible-spongiform-encephalopathies",
+    "https://archiv.szu.cz/uploads/Epidemiologie/CJD/TSEPUBLISHEDREPORT.pdf"
+   ],
+   "note": "Used as the current text for points updated since 2003 (OIE negligible/controlled risk, cell line selection, post-mortem testing, FBS cardiac puncture, gelatin process, tallow)."
+  },
+  {
+   "doc": "WHO TSE Tissue Infectivity Tables (2010)",
+   "title": "WHO Tables on Tissue Infectivity Distribution in Transmissible Spongiform Encephalopathies (WHO/EMP/QSM/2010.1)",
+   "year": 2010,
+   "status": "current (latest edition found)",
+   "existing_items": 0,
+   "added": 1,
+   "sections_reviewed": "Publication page description (Tables IA/IB/IC; 2010 reclassification). Table PDF itself not fetched in detail.",
+   "source_urls": [
+    "https://www.who.int/publications/m/item/WHO-EMP-QSM-2010.1",
+    "https://cdn.who.int/media/docs/default-source/biologicals/blood-products/document-migration/tablestissueinfectivity.pdf?sfvrsn=2a1cadab_3&download=true"
+   ],
+   "note": "Reference tables, not requirements; one item requires use of the current categories in risk assessment."
+  },
+  {
+   "doc": "WHO TRS 908, Annex 1",
+   "title": "Recommendations on risk of transmitting animal spongiform encephalopathy agents via medicinal products (TRS 908 = 37th report of the ECSPP, 2003, Annex 1)",
+   "year": 2003,
+   "status": "current",
+   "existing_items": 0,
+   "added": 1,
+   "sections_reviewed": "Whole annex (short, unnumbered text: definition, avoid animal materials, risk-minimizing system, follow 2001 WHO/FAO/OIE consultation)",
+   "source_urls": [
+    "https://www.who.int/publications/m/item/trs908-annex1",
+    "https://gmp-compliance.org/files/guidemgr/WHO_TRS_908_Annex1.pdf",
+    "https://www.who.int/publications/i/item/WHO_TRS_908"
+   ],
+   "note": "Verified: TRS 908 Annex 1 exists and is a separate one-page TSE text from the ECSPP (not ECBS); it is not the 2003 TSE Guidelines."
+  }
+ ]
+}

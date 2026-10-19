@@ -1,0 +1,2567 @@
+{
+ "tag": "A6",
+ "items": [
+  {
+   "category": "Vaccine-Tetanus",
+   "item": "Is a written description of the tetanus vaccine preparation and testing procedures, with evidence that each production step has been validated, approved by the NRA, and are process or QC method changes approved by the NRA before implementation?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 5,
+   "elements": [
+    1,
+    4,
+    15
+   ],
+   "areas": [
+    1,
+    2
+   ],
+   "paths": [
+    15,
+    10
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 5",
+    "clause": "A.2",
+    "citation": "A written description of procedures used in the preparation and testing of the tetanus vaccine, together with appropriate evidence that each production step has been validated, should be submitted to the NRA for approval. Proposals for modifying the manufacturing process or quality control methods should also be submitted to the NRA for approval before such modifications are implemented.",
+    "verbatim": true
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Tetanus",
+   "item": "Are production and QC personnel adequately trained, immunized against tetanus with appropriate boosters, and under health surveillance?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 6,
+   "elements": [
+    9,
+    10,
+    11
+   ],
+   "areas": [
+    1,
+    2
+   ],
+   "paths": [
+    15
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 5",
+    "clause": "A.3.1",
+    "citation": "Personnel employed in production and quality control should be adequately trained, should have completed a course of immunization against tetanus, and should receive appropriate booster immunization(s). Appropriate health surveillance should also be carried out.",
+    "verbatim": true
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Tetanus",
+   "item": "Is toxin production based on a validated seed-lot system using an NRA-approved, highly toxigenic C. tetani strain with documented history, stored freeze-dried or frozen, with working seeds characterized at defined intervals and a specified maximum passage number?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 3,
+   "elements": [
+    14,
+    16
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    15
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 5",
+    "clause": "A.3.2.1-A.3.2.2",
+    "citation": "A highly toxigenic strain of C. tetani of known origin, history and verification, should be used. The strain of C. tetani used should be approved by the NRA. ... The strain should be maintained as a freeze-dried culture or as a frozen-liquid seed stock. ... The production of tetanus toxin should be based on a well defined and validated seed lot system. ... Working seeds in use should be characterized at defined intervals ... The maximum number of passages of each seed lot used for production should be specified ...",
+    "verbatim": true
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Tetanus",
+   "item": "Is the culture medium free from adventitious agents and from human blood products, are animal-origin components identified and TSE-compliant, and is any change of medium approved by the NRA?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 3,
+   "elements": [
+    14
+   ],
+   "areas": [
+    1,
+    4
+   ],
+   "paths": [
+    15
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 5",
+    "clause": "A.3.2.3",
+    "citation": "The culture medium should be free from adventitious agents and components that are known to cause toxic or allergic reactions in humans. Human blood products must not be used. Materials or components of animal origin should be identified ... If any materials of animal origin are used ... they should comply with the WHO Guidelines on transmissible spongiform encephalopathies ... Any change in medium should be submitted for approval to the NRA.",
+    "verbatim": true
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Tetanus",
+   "item": "Is consistency of production monitored against defined limits, is each culture tested for bacterial purity before harvest, and are anomalous cultures investigated and contaminated cultures/harvests discarded?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 6,
+   "elements": [
+    16,
+    17
+   ],
+   "areas": [
+    1,
+    2
+   ],
+   "paths": [
+    15
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 5",
+    "clause": "A.3.3, A.3.3.1",
+    "citation": "The consistency of production should be demonstrated. ... Any culture showing anomalous growth characteristics should be investigated and should be shown to be satisfactory before being accepted as a single harvest. Contaminated cultures must be discarded. ... Samples of individual cultures used for preparing single harvests should be tested for bacterial purity ... Single harvests should be discarded if contamination has occurred at any stage during production.",
+    "verbatim": true
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Tetanus",
+   "item": "Is toxin-containing medium collected aseptically or with minimized bioburden and separated from the bacterial mass by filtration as soon as possible, using non-fibre-shedding filters, aerosol precautions for centrifugation, and no phenol as preservative?",
+   "activity": 2,
+   "risk": "Major",
+   "system": 6,
+   "elements": [
+    16,
+    3
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    15
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 5",
+    "clause": "A.3.3.1-A.3.3.2",
+    "citation": "Toxin-containing culture medium should be collected aseptically or in a way that minimizes the bioburden. ... filtration should be used to separate the medium aseptically from the bacterial mass as soon as possible. A preservative may be added, but phenol should not be used for this purpose. To facilitate filtration, cultures may be centrifuged, provided that suitable precautions have been taken to avoid the formation of potentially hazardous aerosols. ... A filter that does not shed fibres should be used.",
+    "verbatim": true
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Tetanus",
+   "item": "Is the crude toxin content (Lf/ml) of each culture supernatant determined before detoxification with an approved method against a calibrated reference, and trended against defined acceptance limits?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    15
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 5",
+    "clause": "A.3.3.3",
+    "citation": "Prior to detoxification, the toxin content of the culture supernatant should be determined using a suitable in vitro method approved by the NRA. ... The measurement of toxin content (defined in Lf per ml) is a good indicator of the consistency of production, and acceptance limits should be defined for monitoring purposes.",
+    "verbatim": true
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Tetanus",
+   "item": "Are detoxification and purification validated and controlled (temperature, time, detoxifying agent and toxin concentration) with in-process monitoring, and are harvests handled as potentially toxic until detoxification is confirmed?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 6,
+   "elements": [
+    4,
+    16
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    15
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 5",
+    "clause": "A.3.3.4",
+    "citation": "The method of purification and the agent used for detoxification should be suitably validated ... in-process monitoring of the detoxifying process should be performed. ... The detoxification conditions should be well defined and controlled with respect to temperature, time, concentration of detoxifying reagent, toxin concentration and any other critical parameter ... Harvests should be treated as potentially toxic, and subject to the appropriate safety restrictions until the detoxification has been shown to be complete ...",
+    "verbatim": true
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Tetanus",
+   "item": "Is each bulk purified toxoid sterile (sterility test on at least 10 ml) and tested for antigenic purity, complying with at least 1000 Lf/mg protein (nondialysable) nitrogen?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    15
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 5",
+    "clause": "A.3.4.1-A.3.4.3",
+    "citation": "The bulk purified toxoid ... should be sterile. ... Each bulk purified toxoid should be tested for bacterial and mycotic sterility ... The sterility test is performed using at least 10 ml of each bulk purified toxoid. ... Each bulk purified toxoid should be tested for antigenic strength and purity by determining the antigen concentration in Lf and the concentration of protein (nondialysable) nitrogen. ... The bulk purified toxoid passes the test if it contains at least 1000 Lf/mg of protein (nondialysable) nitrogen.",
+    "verbatim": true
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Tetanus",
+   "item": "Is each bulk purified toxoid tested for specific toxicity (guinea-pigs, >=500 Lf, 21 days) and for reversion to toxicity after six weeks at 34-37 C?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    15
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 5",
+    "clause": "A.3.4.4-A.3.4.5",
+    "citation": "Each bulk purified toxoid ... should be tested for the absence of tetanus toxin in guinea-pigs ... At least five guinea-pigs should be injected subcutaneously with 1 ml of a dilution of purified tetanus toxoid containing at least 500 Lf of toxoid; they must be observed daily ... over a period of 21 days. ... Each bulk purified toxoid must be tested to ensure that reversion to toxicity cannot take place during storage. ... diluted toxoid that has been stored at an elevated temperature for six weeks should be tested.",
+    "verbatim": true
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Tetanus",
+   "item": "Are hold/storage times for single harvests, bulk purified toxoid and final bulk supported by stability data and approved, and are multiple final-bulk containers pooled into a single container before filling?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 3,
+   "elements": [
+    14,
+    16
+   ],
+   "areas": [
+    1,
+    4
+   ],
+   "paths": [
+    15
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 5",
+    "clause": "A.3.3, A.3.4.6, A.3.5.3",
+    "citation": "Storage times should be supported by data obtained from appropriate stability studies, and should be approved by the NRA. ... Storage times for bulk purified toxoid should be supported by data from appropriate stability studies ... When multiple storage containers are used, the contents must be pooled into a single container for filling into the final containers. Storage times for the final bulk should be supported by stability studies, and approved by the NRA.",
+    "verbatim": true
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Tetanus",
+   "item": "Is the final bulk tested for preservative content (85-115% of intended) and adjuvant, with aluminium not exceeding 1.25 mg per single human dose?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    15
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 5",
+    "clause": "A.3.5.2.1-A.3.5.2.2",
+    "citation": "Determine the amount of antimicrobial preservative by using a suitable chemical method. The amount should be at least 85% and not more than 115% of the intended amount. ... The nature, purity and concentration of the adjuvant used in the formulation should be determined by methods approved by the NRA. When aluminium compounds are used as adjuvants, the concentration of aluminium should not exceed 1.25 mg/SHD.",
+    "verbatim": true
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Tetanus",
+   "item": "Is each final bulk tested for degree of adsorption, sterility (>=10 ml), specific toxicity, potency, residual free detoxifying agent (formaldehyde <=0.2 g/l) and pH against approved limits?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    15
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 5",
+    "clause": "A.3.5.2.3-A.3.5.2.8",
+    "citation": "The degree of adsorption should be measured ... Each final bulk should be tested for bacterial and mycotic sterility ... using at least 10 ml of each final bulk. ... Each final bulk should be tested for specific toxicity ... The amount of residual free detoxifying agent in each final bulk should be determined. ... If formaldehyde has been used as detoxifying agent, the residual content should not exceed 0.2 g/l. ... The pH of the final bulk should be measured ...",
+    "verbatim": true
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Tetanus",
+   "item": "Is the filling process validated by comparing key parameters, including degree of adsorption, between final bulk and final lot, and do multidose containers contain a suitable preservative?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 6,
+   "elements": [
+    4,
+    16
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    10
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 5",
+    "clause": "A.4",
+    "citation": "Vaccines in multidose containers should contain a suitable antimicrobial preservative (see section A.3.5.2.1). The filling process should be suitably validated by comparing key parameters measured in the final bulk and in the final lot. Such studies should include measurement of the degree of adsorption.",
+    "verbatim": true
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Tetanus",
+   "item": "Are validated final-lot tests performed on labelled containers from each final lot (identity, sterility, potency if not on final bulk, innocuity, adjuvant, adsorption, preservative, pH, extractable volume)?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    10
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 5",
+    "clause": "A.5-A.5.9",
+    "citation": "Unless otherwise justified and authorized, the following tests should be performed on labelled containers from each final lot by means of validated methods approved by the NRA. A.5.1 Identity ... A.5.2 Sterility ... A.5.3 Potency ... A.5.4 Innocuity ... A.5.5 Adjuvant content ... A.5.6 Degree of adsorption ... A.5.7 Preservative content ... A.5.8 pH ... A.5.9 Extractable volume",
+    "verbatim": true
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Tetanus",
+   "item": "Is each container of each final lot inspected visually or mechanically, with containers showing improper sealing, lack of integrity, clumping or particles discarded?",
+   "activity": 2,
+   "risk": "Critical",
+   "system": 6,
+   "elements": [
+    16
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    10
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 5",
+    "clause": "A.5.10",
+    "citation": "Each container in each final lot should be inspected visually or mechanically, and those showing abnormalities – such as improper sealing, lack of integrity, clumping or the presence of particles – should be discarded.",
+    "verbatim": true
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Tetanus",
+   "item": "Are written records kept of all tests irrespective of results, in a form that allows annual trends to be determined?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 5,
+   "elements": [
+    15,
+    1
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    15,
+    10
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 5",
+    "clause": "A.6",
+    "citation": "Written records should be kept of all tests, irrespective of their results. The records should be of a type from which annual trends can be determined.",
+    "verbatim": true
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Tetanus",
+   "item": "Do container and carton labels show the minimum NRA-approved information (proper name, licence no., manufacturer, lot no., preservative/adjuvant, Lf or IU/SHD, storage temperature, expiry, SHD, route) and warnings not to freeze and to shake before use?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 4,
+   "elements": [
+    15,
+    16
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    10
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 5",
+    "clause": "A.8",
+    "citation": "The labels should be easily readable and should show as a minimum: the words “tetanus vaccine (adsorbed)” or the proper name ... the licence number ... the name of the manufacturer ... the number of the final lot ... the identity of any preservative or adjuvant ... the amount of antigen in Lf/ml or the minimum potency in IU/SHD ... the recommended storage temperature and the expiry date ... the recommended SHD and the route of administration. ... a warning that the adsorbed vaccine should not be frozen; ... a warning that the adsorbed vaccine should be shaken before use",
+    "verbatim": true
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Tetanus",
+   "item": "Do real-time stability studies on at least three consecutive final lots (from different toxoid bulks) include specific toxicity testing up to expiry, and is stability re-demonstrated after process changes?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    10
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 5",
+    "clause": "A.10.1",
+    "citation": "Typically, containers from at least three consecutive final lots (each derived from different toxoid bulk intermediates) should be tested and included in real-time stability studies that are supported by evidence of potency and lack of specific toxicity at the expiry date. ... the specific toxicity test ... should be scheduled up to the expiry date as part of the stability studies. ... When any changes that may affect the stability of the product are made to the production process, the stability of the vaccine produced by the new method should be demonstrated.",
+    "verbatim": true
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Tetanus",
+   "item": "Is the adsorbed vaccine stored at 2-8 C and never frozen, and is the expiry date based on approved stability data with a defined shelf-life start date?",
+   "activity": 2,
+   "risk": "Critical",
+   "system": 3,
+   "elements": [
+    2,
+    14
+   ],
+   "areas": [
+    4,
+    3
+   ],
+   "paths": [
+    10
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 5",
+    "clause": "A.10.2-A.10.3",
+    "citation": "For tetanus vaccine (adsorbed), storage at a temperature of 2–8 °C is generally considered to be satisfactory ... Adsorbed vaccines must not be frozen. ... The statement concerning the expiry date ... should be based on experimental evidence, and approved by the NRA on the basis of the data obtained during the stability studies ... The date of manufacture (i.e. blending or filling) or the start date of the last satisfactory potency determination ... is taken as the start date for the shelf-life.",
+    "verbatim": true
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Diphtheria",
+   "item": "Are production and QC personnel trained, immunized against diphtheria with boosters, and under health surveillance?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 6,
+   "elements": [
+    9,
+    10,
+    11
+   ],
+   "areas": [
+    1,
+    2
+   ],
+   "paths": [
+    15
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 4",
+    "clause": "A.3.1",
+    "citation": "Paraphrase: Standard GMP precautions for biologicals apply; staff should be trained, have completed diphtheria immunization and receive booster(s), with appropriate health surveillance.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Diphtheria",
+   "item": "Is a validated seed-lot system used with an NRA-approved, highly toxigenic C. diphtheriae strain of documented history (freeze-dried or frozen), working seeds characterized at approved intervals, and a specified maximum passage number?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 3,
+   "elements": [
+    14,
+    16
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    15
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 4",
+    "clause": "A.3.2.1-A.3.2.2",
+    "citation": "Paraphrase: A highly toxigenic strain of C. diphtheriae with a history record and verification tests should be used, approved by the NRA and kept as freeze-dried culture or frozen stock. Production should use a well-defined seed-lot system conserving toxigenicity; working seeds characterized at NRA-approved intervals; maximum number of passages specified.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Diphtheria",
+   "item": "Is the toxin production medium free of adventitious agents and human blood products, with animal-origin materials TSE-compliant and medium changes approved?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 3,
+   "elements": [
+    14
+   ],
+   "areas": [
+    1,
+    4
+   ],
+   "paths": [
+    15
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 4",
+    "clause": "A.3.2.3",
+    "citation": "Paraphrase: Culture media should be free of adventitious agents and known allergens; human blood or blood products must not be used; animal-origin materials need NRA approval and must comply with WHO TSE guidelines; changes in medium require NRA approval.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Diphtheria",
+   "item": "Are cultures checked for bacterial purity, anomalous cultures investigated, contaminated harvests discarded, and medium separated aseptically from bacterial mass promptly without phenol and with non-shedding filters?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 6,
+   "elements": [
+    16,
+    17
+   ],
+   "areas": [
+    1,
+    2
+   ],
+   "paths": [
+    15
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 4",
+    "clause": "A.3.3-A.3.3.2",
+    "citation": "Paraphrase: Consistency of production should be demonstrated against approved limits; anomalous cultures investigated and contaminated cultures discarded. Culture samples are checked by stained smear and culture; harvests discarded if contamination occurs. Medium separated from the bacterial mass aseptically as soon as possible; phenol should not be used as preservative; centrifugation with aerosol precautions; filters should not shed fibres.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Diphtheria",
+   "item": "Is detoxification/purification validated and controlled, and are harvests treated as potentially toxic until complete detoxification is confirmed by a specific toxicity test?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 6,
+   "elements": [
+    4,
+    16
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    15
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 4",
+    "clause": "A.3.3.4",
+    "citation": "Paraphrase: Harvests should be treated as potentially toxic until detoxification is shown to be complete by the specific toxicity test (A.3.4.4) or other suitable method; detoxification conditions (e.g. formaldehyde) controlled and the process validated and NRA-approved.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Diphtheria",
+   "item": "Is each bulk purified diphtheria toxoid tested for sterility (>=10 ml) and antigenic purity, complying with at least 1500 Lf/mg protein nitrogen?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    15
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 4",
+    "clause": "A.3.4.2-A.3.4.3",
+    "citation": "Paraphrase: Each bulk purified toxoid tested for bacterial and mycotic sterility using at least 10 ml, and for antigenic purity by Lf and nondialysable protein nitrogen; it should contain at least 1500 Lf/mg protein nitrogen.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Diphtheria",
+   "item": "Is each bulk purified toxoid tested for specific toxicity (>=5 guinea-pigs, >=500 Lf, 42 days, or approved alternative) and for reversion to toxicity after six weeks at 34-37 C?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    15
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 4",
+    "clause": "A.3.4.4-A.3.4.5",
+    "citation": "Paraphrase: Specific toxicity: at least five guinea-pigs (250-350 g) each given at least 500 Lf s.c. and observed for 42 days (intradermal or Vero cell alternatives if approved). Reversion to toxicity: diluted toxoid held at 34-37 C for six weeks (2-8 C control) tested in guinea-pigs for 42 days; no toxicity allowed.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Diphtheria",
+   "item": "Is each final bulk tested for preservative (85-115%), aluminium (<=1.25 mg/SHD), adsorption, sterility, specific toxicity, potency (>=30 IU/SHD for primary series), residual formaldehyde (<=0.2 g/l) and pH?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    15
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 4",
+    "clause": "A.3.5.1-A.3.5.2",
+    "citation": "Paraphrase: Final bulk control tests: preservative 85-115% of intended amount; aluminium not more than 1.25 mg/SHD; degree of adsorption comparable to clinical lots; sterility on at least 10 ml; specific toxicity in guinea-pigs; potency lower 95% confidence limit at least 30 IU/SHD for primary immunization; residual formaldehyde not more than 0.2 g/l; pH within range of clinically safe lots.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Diphtheria",
+   "item": "Is the filling process validated including degree of adsorption, and do multidose vials contain a preservative?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 6,
+   "elements": [
+    4,
+    16
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    10
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 4",
+    "clause": "A.4",
+    "citation": "Paraphrase: GMP filling requirements apply; multidose vials require a preservative; the filling process must be validated, including adsorption.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Diphtheria",
+   "item": "Are final-lot tests (identity, sterility, potency if not on bulk, innocuity, adjuvant, adsorption, preservative, pH, extractable volume) and 100% container inspection performed on each final lot?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    17,
+    16
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    10
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 4",
+    "clause": "A.5",
+    "citation": "Paraphrase: Tests on labelled containers from each final lot: identity, sterility, potency (if not on final bulk), innocuity, adjuvant content, degree of adsorption, preservative content, pH, extractable volume; each container inspected visually or mechanically and those with improper sealing, clumping or particles discarded.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Diphtheria",
+   "item": "Are records kept of all tests irrespective of results in a form allowing annual trend analysis?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 5,
+   "elements": [
+    15,
+    1
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    15,
+    10
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 4",
+    "clause": "A.6",
+    "citation": "Paraphrase: GMP record requirements apply; keep records of all tests regardless of results, in a form that allows annual trend analysis.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Diphtheria",
+   "item": "Do labels show the NRA-approved minimum information and the warnings 'do not freeze' and 'shake before use'?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 4,
+   "elements": [
+    15,
+    16
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    10
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 4",
+    "clause": "A.8",
+    "citation": "Paraphrase: Labels need NRA approval and must show product name, licence no., manufacturer, lot no., preservative/adjuvant, Lf and/or IU/SHD, storage temperature and expiry, SHD and route; container, carton or leaflet must state transport temperature, 'do not freeze' and 'shake before use'.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Diphtheria",
+   "item": "Do real-time stability studies on >=3 consecutive final lots from different toxoid bulks include specific toxicity testing to expiry, and is the vaccine stored at 2-8 C and never frozen?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    17,
+    2
+   ],
+   "areas": [
+    2,
+    4
+   ],
+   "paths": [
+    10
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 4",
+    "clause": "A.10",
+    "citation": "Paraphrase: At least three consecutive final lots, each from a different toxoid bulk, tested through expiry at the recommended storage temperature; specific toxicity scheduled to expiry; process changes require stability re-demonstration. Store at 2-8 C; adsorbed vaccines must not be frozen; expiry based on stability data.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-DT Combined",
+   "item": "Are final-bulk formulation conditions for the combined vaccine (preservative, adjuvant, pH, ionic strength) validated for compatibility of all components rather than assumed from monocomponent vaccines?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 6,
+   "elements": [
+    4,
+    16
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    10
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 6",
+    "clause": "A.3.1",
+    "citation": "Paraphrase: Formulation conditions established as optimal for monocomponent vaccines may not be optimal for some combined vaccines; choice and concentration of preservative or adjuvant, pH and ionic strength must be validated.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-DT Combined",
+   "item": "For multidose combined vaccines, is a suitable non-phenolic preservative used whose compatibility (e.g. thiomersal with IPV) has been assessed?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 6,
+   "elements": [
+    16
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    10
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 6",
+    "clause": "A.3.1.2",
+    "citation": "Paraphrase: A suitable antimicrobial preservative should be added for multidose containers; phenolic preservatives are not recommended; thiomersal affects IPV and alternatives (e.g. 2-phenoxyethanol) assessed case by case.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-DT Combined",
+   "item": "Is aluminium content <=1.25 mg/SHD, is the degree of adsorption of each antigen determined, and does the vaccine stay suspended for representative sampling?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    10
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 6",
+    "clause": "A.3.1.3",
+    "citation": "Paraphrase: The concentration of aluminium should not exceed 1.25 mg per SHD; the degree of adsorption of each antigen must be determined; the vaccine must remain suspended long enough for representative sampling.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-DT Combined",
+   "item": "Has consistency been demonstrated using at least three consecutive batches of each component and then at the formulated final bulk level?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 5,
+   "elements": [
+    4,
+    1
+   ],
+   "areas": [
+    1,
+    2
+   ],
+   "paths": [
+    10
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 6",
+    "clause": "A.3.1.4",
+    "citation": "Paraphrase: Use at least three consecutive batches of each component, then demonstrate consistency at the formulated final bulk level.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-DT Combined",
+   "item": "Is each final bulk tested for sterility, potency of each component (D >=30 IU/SHD; T >=40 IU/SHD, or 60 IU/SHD for wP combinations in mice; wP >=4.0 IU) and specific toxicity, and endotoxin <100 IU/SHD for non-wP vaccines?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    10
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 6",
+    "clause": "A.3.2",
+    "citation": "Paraphrase: Final bulk tests: sterility, potency of each component and specific toxicity per the individual recommendations; diphtheria minimum 30 IU/SHD; tetanus minimum 40 IU/SHD (60 IU/SHD for wP-containing vaccines assayed in mice); wP at least 4.0 IU per SHD with lower fiducial limit >=2.0 IU; for vaccines without wP, endotoxin less than 100 IU/SHD.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-DT Combined",
+   "item": "Is each final lot tested for identity of each component, sterility, pyrogen/endotoxin, adjuvant, preservative, potency of each component and innocuity, with compatibility studies supporting separate release of lyo-liquid presentations?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    10
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 6",
+    "clause": "A.5",
+    "citation": "Paraphrase: Each final lot tested for identity of each component, sterility, pyrogenicity or endotoxin, adjuvant content, preservative content, potency of each component and innocuity; for lyo-liquid products separate release of each preparation is sufficient if validated compatibility studies after reconstitution were done.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-DT Combined",
+   "item": "Do labels of DT-based combined vaccines state 'combined'/'adsorbed', preservative and adjuvant nature and amount, storage/transport conditions, and 'do not freeze'/'shake before use' warnings?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 4,
+   "elements": [
+    15
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    10
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 6",
+    "clause": "A.8",
+    "citation": "Paraphrase: Labels add 'combined' or 'combination' and 'adsorbed' if applicable, manufacturer, storage temperature, expiry, SHD and route; also preservative and adjuvant nature and amount, other added substances, storage and transport conditions, 'should not be frozen' and 'should be shaken before use' warnings.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-DT Combined",
+   "item": "Do stability studies on the combined vaccine investigate desorption of antigens from adjuvant against agreed limits, use real-time data, and is storage at 2-8 C without freezing?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    17,
+    2
+   ],
+   "areas": [
+    2,
+    4
+   ],
+   "paths": [
+    10
+   ],
+   "ref": {
+    "doc": "WHO TRS 980, Annex 6",
+    "clause": "A.10",
+    "citation": "Paraphrase: Stability-indicating parameters follow the component vaccines; desorption of antigens from adjuvant must be investigated with limits agreed with the NRA; accelerated data cannot replace real-time studies; process changes require new data; storage at 2-8 C; must not be frozen; expiry justified by stability studies.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Whole-cell Pertussis",
+   "item": "Are B. pertussis production strains of documented history, producing predominantly phase I cells with fimbriae 2 and 3, maintained in a seed lot system (freeze-dried or liquid nitrogen)?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 3,
+   "elements": [
+    14,
+    16
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    7
+   ],
+   "ref": {
+    "doc": "WHO TRS 941, Annex 6",
+    "clause": "A.3.1.1-A.3.1.2",
+    "citation": "Paraphrase: Strains need a full history record; final vaccine should contain predominantly phase I cells that display fimbriae 2 and 3; freeze-drying or liquid nitrogen storage satisfactory; production should use a seed lot system.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Whole-cell Pertussis",
+   "item": "Are culture media validated and used consistently, free of human blood products, with animal-derived materials approved and changes validated and notified?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 3,
+   "elements": [
+    14,
+    4
+   ],
+   "areas": [
+    1,
+    4
+   ],
+   "paths": [
+    7
+   ],
+   "ref": {
+    "doc": "WHO TRS 941, Annex 6",
+    "clause": "A.3.1.3",
+    "citation": "Paraphrase: Culture media must be validated and consistently used; changes require validation and notice to the NRA; human blood or blood products not to be used; animal-derived materials need NRA approval.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Whole-cell Pertussis",
+   "item": "Are growth rate and phase I markers monitored with defined acceptance criteria, single harvests purity-tested before killing (contaminated harvests excluded), and opacity measured within 2 weeks against the reference?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 6,
+   "elements": [
+    16,
+    17
+   ],
+   "areas": [
+    1,
+    2
+   ],
+   "paths": [
+    7
+   ],
+   "ref": {
+    "doc": "WHO TRS 941, Annex 6",
+    "clause": "A.3.2.1-A.3.2.3",
+    "citation": "Paraphrase: Growth rate and phase I markers monitored with acceptance and rejection criteria; single harvests tested for purity before killing and contaminated harvests not used in the final bulk; opacity measured within 2 weeks of harvest against the International Reference Preparation and expressed in IU.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Whole-cell Pertussis",
+   "item": "Are killing and detoxification methods validated and approved, with killing confirmed by culture and absence of dermonecrotic toxin?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 6,
+   "elements": [
+    4,
+    16,
+    17
+   ],
+   "areas": [
+    1,
+    2
+   ],
+   "paths": [
+    7
+   ],
+   "ref": {
+    "doc": "WHO TRS 941, Annex 6",
+    "clause": "A.3.2.4",
+    "citation": "Paraphrase: Killing and detoxification methods need NRA approval and validation; killing confirmed by culture; dermonecrotic toxin must not be detectable.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Whole-cell Pertussis",
+   "item": "Is the final bulk formulated to <=20 IU opacity per dose, tested for fimbriae 2 and 3, preserved without phenol, and with aluminium <=1.25 mg and calcium <=1.3 mg per dose?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 6,
+   "elements": [
+    16,
+    17
+   ],
+   "areas": [
+    1,
+    2
+   ],
+   "paths": [
+    7
+   ],
+   "ref": {
+    "doc": "WHO TRS 941, Annex 6",
+    "clause": "A.3.3.1-A.3.3.4",
+    "citation": "Paraphrase: Bacterial dose per human dose equivalent to an opacity of no more than 20 IU; each bulk tested for fimbriae 2 and 3; phenol should not be used as a preservative; aluminium not more than 1.25 mg and calcium not more than 1.3 mg per dose.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Whole-cell Pertussis",
+   "item": "Is each final bulk tested for sterility, specific toxicity (mouse weight gain test) and potency (intracerebral mouse protection test, >=4.0 IU/SHD, lower fiducial limit >=2.0 IU)?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    7
+   ],
+   "ref": {
+    "doc": "WHO TRS 941, Annex 6",
+    "clause": "A.3.3.5-A.3.3.7",
+    "citation": "Paraphrase: Each final bulk tested for bacterial and fungal sterility; mouse weight gain test (72 h weight >= pre-injection, 7-day gain >=60% of control); potency by intracerebral mouse protection test at least 4.0 IU per SHD with lower fiducial limit (P=0.95) at least 2.0 IU.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Whole-cell Pertussis",
+   "item": "Is each final lot tested for identity, sterility, potency (if not on bulk), innocuity, adjuvant, preservative, pH, with each container visually inspected?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    17,
+    16
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    10
+   ],
+   "ref": {
+    "doc": "WHO TRS 941, Annex 6",
+    "clause": "A.5",
+    "citation": "Paraphrase: Final lot: identity on at least one container; sterility; potency if not on final bulk; general safety (may be omitted once consistency established); adjuvant (Al <=1.25 mg, Ca <=1.3 mg/dose); preservative; pH; each container visually inspected and those with sealing problems, clumping or particles discarded.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Whole-cell Pertussis",
+   "item": "Do stability studies use real-time data on at least three batches from different bulks with potency as core parameter, and is the vaccine stored at 2-8 C and not frozen?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    17,
+    2
+   ],
+   "areas": [
+    2,
+    4
+   ],
+   "paths": [
+    10
+   ],
+   "ref": {
+    "doc": "WHO TRS 941, Annex 6",
+    "clause": "A.10",
+    "citation": "Paraphrase: Real-time studies under intended storage, potency as core parameter; final containers from at least three batches from different bulks tested at expiry; accelerated data supportive only; 2-8 C satisfactory; must not be frozen; expiry NRA-approved.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Acellular Pertussis",
+   "item": "Are NRA-approved B. pertussis strains (genetic modifications fully characterized) used in a seed lot system, with working seeds matching the master seed and modified DNA reconfirmed for each new working seed?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 3,
+   "elements": [
+    14,
+    16
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    15
+   ],
+   "ref": {
+    "doc": "WHO TRS 979, Annex 4",
+    "clause": "A.3.1.1-A.3.1.2",
+    "citation": "Paraphrase: Each strain needs a full history record and NRA approval; modified DNA sequences fully characterized; production uses a seed lot system; working seed lots must match the master seed and modified DNA reconfirmed for each new working seed; glycerol stocks need validation and NRA approval.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Acellular Pertussis",
+   "item": "Are culture media free of adventitious agents and human blood products, with ruminant/animal materials approved and TSE-compliant and media changes approved?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 3,
+   "elements": [
+    14
+   ],
+   "areas": [
+    1,
+    4
+   ],
+   "paths": [
+    15
+   ],
+   "ref": {
+    "doc": "WHO TRS 979, Annex 4",
+    "clause": "A.3.1.3",
+    "citation": "Paraphrase: Media must be free of adventitious agents; human blood or blood products should not be used; bovine, sheep or goat components need NRA approval and TSE compliance; any medium change needs NRA approval.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Acellular Pertussis",
+   "item": "Are production cultures monitored for consistency (growth, pH, antigen yield) and checked for purity, with contaminated cultures and derived products discarded?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 6,
+   "elements": [
+    16,
+    17
+   ],
+   "areas": [
+    1,
+    2
+   ],
+   "paths": [
+    15
+   ],
+   "ref": {
+    "doc": "WHO TRS 979, Annex 4",
+    "clause": "A.3.2.1-A.3.2.2",
+    "citation": "Paraphrase: Growth rate, pH change and antigen production rate consistent against agreed specifications; purity checked by stained smear or culture; a contaminated culture and any product derived from it must be discarded.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Acellular Pertussis",
+   "item": "Is antigen purification designed to minimize LOS and other toxins, with cell removal/inactivation confirmed, antigens sterile-filtered and tested for purity, endotoxin, content and sterility, and PT specific activity determined?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 6,
+   "elements": [
+    16,
+    17
+   ],
+   "areas": [
+    1,
+    2
+   ],
+   "paths": [
+    15
+   ],
+   "ref": {
+    "doc": "WHO TRS 979, Annex 4",
+    "clause": "A.3.2.3",
+    "citation": "Paraphrase: Processing should minimize LOS, dermonecrotic toxin, adenylate cyclase toxin and tracheal cytotoxin; cells removed and inactivated and absence confirmed; purified antigens sterilized by membrane filtration; purity, endotoxin, antigen content and sterility tested; PT specific activity (IU/ng) determined.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Acellular Pertussis",
+   "item": "Is chemical detoxification of PT validated to show low residual active PT and no reversion on storage, with aggregates controlled?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 6,
+   "elements": [
+    4,
+    16
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    15
+   ],
+   "ref": {
+    "doc": "WHO TRS 979, Annex 4",
+    "clause": "A.3.2.4",
+    "citation": "Paraphrase: Non-genetically detoxified PT must be detoxified (formaldehyde, glutaraldehyde, both, or hydrogen peroxide); validation must show low residual active PT and no reversion to activity on storage; aggregates homogenized.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Acellular Pertussis",
+   "item": "Is each purified antigen bulk tested for antigen content, residual bioactive PT (HIST/CHO), endotoxin and sterility?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    15
+   ],
+   "ref": {
+    "doc": "WHO TRS 979, Annex 4",
+    "clause": "A.3.3",
+    "citation": "Paraphrase: Antigen content by validated assays; residual bioactive PT by HIST or CHO cell assay not exceeding levels of lots shown safe; endotoxin and sterility tested.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Acellular Pertussis",
+   "item": "Is each final bulk tested for residual detoxifying agents (formaldehyde <=0.2 g/l, glutaraldehyde <=0.1 g/l), adjuvant (Al <=1.25 mg/SHD), sterility, residual PT activity and immunological activity?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    15
+   ],
+   "ref": {
+    "doc": "WHO TRS 979, Annex 4",
+    "clause": "A.3.4.2",
+    "citation": "Paraphrase: Formaldehyde must not exceed 0.2 g/l, glutaraldehyde 0.1 g/l; phenol must not be used as preservative; aluminium not more than 1.25 mg per SHD, calcium 1.3 mg; sterility; residual PT activity by HIST or equivalent; reversion-to-toxicity testing; immunological activity (MIT or MICA >=4.0 IU, lower limit >=2.0 IU).",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Acellular Pertussis",
+   "item": "Is each final lot tested for identity, sterility, adjuvant, preservative, pH, endotoxin (where required), innocuity, immunological activity, with each container inspected?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    17,
+    16
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    10
+   ],
+   "ref": {
+    "doc": "WHO TRS 979, Annex 4",
+    "clause": "A.5",
+    "citation": "Paraphrase: Tests on labelled containers from each final lot: identity, sterility, adjuvant content, preservative content, pH, endotoxin where required, innocuity (may be omitted once consistency established), immunological activity and visual or mechanical inspection of each container.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Acellular Pertussis",
+   "item": "Do stability programmes cover intermediates and >=3 final lots from different bulks in real time, demonstrating no reversion to toxicity through shelf-life, with storage at 2-8 C and no freezing?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    17,
+    2
+   ],
+   "areas": [
+    2,
+    4
+   ],
+   "paths": [
+    15,
+    10
+   ],
+   "ref": {
+    "doc": "WHO TRS 979, Annex 4",
+    "clause": "A.10",
+    "citation": "Paraphrase: Product must be manufactured so that reversion to toxicity does not occur during the period of validity; real-time studies on final containers from at least three lots from different bulks tested at expiry; stability testing of single harvests, bulks, final bulk and final lot; 2-8 C; must not be frozen.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Pneumococcal Conjugate",
+   "item": "Are S. pneumoniae (BSL-2) cultures handled under appropriate containment with emergency spill SOPs, and are production staff vaccinated?",
+   "activity": 2,
+   "risk": "Major",
+   "system": 1,
+   "elements": [
+    12,
+    11,
+    9
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    15
+   ],
+   "ref": {
+    "doc": "WHO TRS 977, Annex 3",
+    "clause": "A.2",
+    "citation": "Paraphrase: S. pneumoniae is a BSL-2 pathogen; handling needs appropriate containment, emergency SOPs for spills, and staff vaccination with a licensed pneumococcal vaccine. All QC assay procedures for conjugate vaccines and intermediates must be validated.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Pneumococcal Conjugate",
+   "item": "Are NRA-agreed strains with documented master seed history used in a working seed system, cultures monitored for consistency and checked for purity before killing, with contaminated product discarded?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 6,
+   "elements": [
+    14,
+    16,
+    17
+   ],
+   "areas": [
+    1,
+    2
+   ],
+   "paths": [
+    15
+   ],
+   "ref": {
+    "doc": "WHO TRS 977, Annex 3",
+    "clause": "A.3.1.1-A.3.1.5",
+    "citation": "Paraphrase: Strains agreed with the NRA, master seed lot documented history; working seed lot system; animal-origin materials need approval; consistency monitored (growth rate, pH, yield); cultures checked for contamination before killing and contaminated product discarded.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Pneumococcal Conjugate",
+   "item": "Is each purified polysaccharide lot tested for identity (distinguishing other site serotypes), composition, protein (<=3%), nucleic acid (<=2%), pyrogens/endotoxin and molecular size, and stored at <=-20 C?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    17,
+    14
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    15
+   ],
+   "ref": {
+    "doc": "WHO TRS 977, Annex 3",
+    "clause": "A.3.1.6",
+    "citation": "Paraphrase: Each lot tested for identity (must distinguish from other polysaccharides made on site), composition, moisture, protein not more than 3%, nucleic acid not more than 2%, pyrogens (rabbit or LAL) and molecular size; purified polysaccharide usually stored at or below -20 C.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Pneumococcal Conjugate",
+   "item": "Is the carrier protein (TT/DT/CRM197/protein D) controlled for identity and purity (CRM197 >90%) and produced in a seed lot system in suitable media?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 3,
+   "elements": [
+    14,
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    15
+   ],
+   "ref": {
+    "doc": "WHO TRS 977, Annex 3",
+    "clause": "A.3.2",
+    "citation": "Paraphrase: Carrier organisms grown in media free of toxic/allergenic substances under seed lot system; tetanus/diphtheria toxoid of high purity; CRM197 protein purity greater than 90%; protein D identity and purity tests.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Pneumococcal Conjugate",
+   "item": "Is the conjugation process validated, and each monovalent bulk conjugate tested for identity, residual reagents, polysaccharide:protein ratio, capping/activated groups, free polysaccharide, protein, molecular size, sterility, and endotoxin?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    4,
+    17
+   ],
+   "areas": [
+    1,
+    2
+   ],
+   "paths": [
+    15
+   ],
+   "ref": {
+    "doc": "WHO TRS 977, Annex 3",
+    "clause": "A.3.3",
+    "citation": "Paraphrase: Conjugation process validated for reproducibility; residual activated groups below limits; each monovalent bulk tested for identity, residual reagents (cyanide, EDAC), polysaccharide-protein ratio, capping markers, free polysaccharide, protein content, molecular size, bacterial and mycotic sterility, carrier specific toxicity where applicable, endotoxin.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Pneumococcal Conjugate",
+   "item": "Is each final lot tested for identity of all serotypes, sterility, per-serotype polysaccharide content, moisture (lyophilized avg <=2.5%), endotoxin, Al <=1.25 mg/SHD, preservative, pH and 100% visual inspection?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    17,
+    16
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    10
+   ],
+   "ref": {
+    "doc": "WHO TRS 977, Annex 3",
+    "clause": "A.3.6",
+    "citation": "Paraphrase: Final product tests: identity of all serotypes and carriers, sterility, polysaccharide content per serotype, residual moisture for freeze-dried (average generally not greater than 2.5%, no vial 3% or more), endotoxin, aluminium not exceeding 1.25 mg/SHD, preservative, general safety, pH, each container visually inspected and defective ones discarded.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Pneumococcal Conjugate",
+   "item": "Do labels state serotypes, carrier protein and conjugate amount per dose, storage/transport temperature, and diluent details for freeze-dried presentations?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 4,
+   "elements": [
+    15
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    10
+   ],
+   "ref": {
+    "doc": "WHO TRS 977, Annex 3",
+    "clause": "A.6",
+    "citation": "Paraphrase: Labels: serotypes and carrier protein per dose; amount of each conjugate per dose; storage and transport temperature; freeze-dried vaccines used immediately after reconstitution unless data support storage; diluent volume and type.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Pneumococcal Conjugate",
+   "item": "Is stability shown on >=3 final lots from independent bulk conjugates in real time, with storage at 2-8 C and expiry based on final product stability?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    17,
+    2
+   ],
+   "areas": [
+    2,
+    4
+   ],
+   "paths": [
+    10
+   ],
+   "ref": {
+    "doc": "WHO TRS 977, Annex 3",
+    "clause": "A.8",
+    "citation": "Paraphrase: Final containers from at least three lots of final product made from different independent bulk conjugates tested; accelerated studies cannot replace real-time; storage 2-8 C; expiry based on final product stability.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-MenA Conjugate",
+   "item": "Are N. meningitidis (BSL-2) cultures handled by trained, vaccinated staff with emergency spill procedures, and are all QC assays for conjugate and intermediates validated?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 6,
+   "elements": [
+    9,
+    10,
+    12,
+    4
+   ],
+   "areas": [
+    1,
+    2
+   ],
+   "paths": [
+    15
+   ],
+   "ref": {
+    "doc": "WHO TRS 962, Annex 2",
+    "clause": "A.2",
+    "citation": "Paraphrase: N. meningitidis is a Biosafety Class 2 pathogen; staff need training and vaccination, and emergency spill procedures are required; all assay procedures used for QC of conjugate vaccines and intermediates must be validated; method changes need NRA approval.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-MenA Conjugate",
+   "item": "Are NRA-approved group A strains used in a seed lot system (new working seeds characterized and compared), media free of human blood, cultures purity-tested before killing with contaminated cultures discarded, and killing validated?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 6,
+   "elements": [
+    14,
+    16
+   ],
+   "areas": [
+    1,
+    2
+   ],
+   "paths": [
+    15
+   ],
+   "ref": {
+    "doc": "WHO TRS 962, Annex 2",
+    "clause": "A.3.1.1-A.3.1.4",
+    "citation": "Paraphrase: Strains of documented history approved by NRA; seed lot system with characterization and comparability for new working seeds; human blood or blood products should not be used in culture media; growth monitored; culture purity tested before killing and contaminated culture discarded; killing process validated.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-MenA Conjugate",
+   "item": "Is each purified MenA polysaccharide lot tested for identity, phosphorus (>=8.0%), protein (<=1%), nucleic acid (<=1%), endotoxin (<100 IU/ug), O-acetyl content and molecular size, and stored at <=-20 C?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    15
+   ],
+   "ref": {
+    "doc": "WHO TRS 962, Annex 2",
+    "clause": "A.3.1.5",
+    "citation": "Paraphrase: Identity by serology and/or 1H NMR distinguishing other polysaccharides on site; phosphorus at least 8.0% dry weight; protein not more than 1%; nucleic acid not more than 1%; endotoxin less than 100 IU per ug; O-acetyl typically at least 2 mmol/g; molecular size consistent; storage at or below -20 C.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-MenA Conjugate",
+   "item": "Is the degree of activation and size of activated saccharide controlled per batch, and is the carrier protein of required purity (CRM197 >90%) with derivatization extent determined?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 6,
+   "elements": [
+    16,
+    17
+   ],
+   "areas": [
+    1,
+    2
+   ],
+   "paths": [
+    15
+   ],
+   "ref": {
+    "doc": "WHO TRS 962, Annex 2",
+    "clause": "A.3.1.6, A.3.2",
+    "citation": "Paraphrase: Degree of activation assayed for each batch and molecular size within limits; carrier protein from seed lot system in suitable media; CRM197 purity greater than 90% by HPLC; methods distinguish CRM197 from diphtheria toxin; extent of derivatization determined.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-MenA Conjugate",
+   "item": "Is each purified bulk conjugate tested for residual reagents, capping/residual reactive groups, saccharide content, free saccharide, protein, ratio, molecular size, sterility and specific toxicity of toxoid carriers?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    15
+   ],
+   "ref": {
+    "doc": "WHO TRS 962, Annex 2",
+    "clause": "A.3.3",
+    "citation": "Paraphrase: Residual reactive groups below approved limit; removal of reagents (cyanide, EDAC) confirmed; conjugation and capping markers; saccharide content; free saccharide within limits; protein; saccharide-to-protein ratio; molecular size; bacterial and fungal sterility; specific toxicity where TT/DT carriers used.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-MenA Conjugate",
+   "item": "Is the freeze-drying process for MenA conjugate validated?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 6,
+   "elements": [
+    4,
+    16
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    10
+   ],
+   "ref": {
+    "doc": "WHO TRS 962, Annex 2",
+    "clause": "A.3.5",
+    "citation": "Paraphrase: GMP for biological products applies to filling; freeze-drying validation must be submitted to the NRA.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-MenA Conjugate",
+   "item": "Is each final lot tested for identity, sterility, saccharide and free saccharide, molecular size, moisture (avg <=2.5%), pyrogen, adjuvant, preservative, pH and 100% inspection?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    17,
+    16
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    10
+   ],
+   "ref": {
+    "doc": "WHO TRS 962, Annex 2",
+    "clause": "A.3.6",
+    "citation": "Paraphrase: Final lot: identity, sterility, saccharide content, free saccharide, molecular size, residual moisture (1 vial per 1000, 5-10 vials; average generally <=2.5%, no vial >=3%), pyrogen (rabbit or LAL), aluminium <=1.25 mg, preservative, general safety, pH, visual inspection of each container.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-MenA Conjugate",
+   "item": "Is stability shown for intermediates and >=3 final lots from independent bulk conjugates, with an annual real-time study on at least one final lot and storage at 2-8 C?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    17,
+    2
+   ],
+   "areas": [
+    2,
+    4
+   ],
+   "paths": [
+    15,
+    10
+   ],
+   "ref": {
+    "doc": "WHO TRS 962, Annex 2",
+    "clause": "A.8",
+    "citation": "Paraphrase: Intermediates (purified polysaccharide and bulk conjugate) must have demonstrated stability; at least three final lots from different independent bulk conjugates; real-time study on at least one final container lot per year; accelerated studies cannot replace real-time; 2-8 C.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Typhoid Conjugate",
+   "item": "Are Vi-producing strains handled under appropriate containment, animal-origin raw materials TSE-compliant, and all QC assays for conjugate and intermediates validated?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 6,
+   "elements": [
+    12,
+    14,
+    4
+   ],
+   "areas": [
+    1,
+    2
+   ],
+   "paths": [
+    15
+   ],
+   "ref": {
+    "doc": "WHO TRS 1030, Annex 2",
+    "clause": "A.2",
+    "citation": "Paraphrase: GMP guidance should be followed; all assay procedures for QC of the conjugate vaccine and intermediates should be validated; production strains may represent a hazard and should be handled under appropriate containment; animal-origin raw materials must follow WHO TSE guidelines.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Typhoid Conjugate",
+   "item": "Is Vi production based on a master/working seed lot system from a single well-characterized stock, with new seeds shown to give comparable yields and animal-origin media components avoided or approved?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 3,
+   "elements": [
+    14,
+    16
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    15
+   ],
+   "ref": {
+    "doc": "WHO TRS 1030, Annex 2",
+    "clause": "A.3.1-A.3.3",
+    "citation": "Paraphrase: Strain from a single well-characterized stock; production based on a seed lot system of master and working seed; each new seed lot needs comparable yields before use; animal-origin materials should be avoided and use approved by the NRA.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Typhoid Conjugate",
+   "item": "Are cultures monitored for consistency and purity (contaminated cultures discarded), inactivation validated, and purified Vi stored at defined temperatures?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 6,
+   "elements": [
+    16,
+    4
+   ],
+   "areas": [
+    1,
+    2
+   ],
+   "paths": [
+    15
+   ],
+   "ref": {
+    "doc": "WHO TRS 1030, Annex 2",
+    "clause": "A.4",
+    "citation": "Paraphrase: Consistency shown by monitoring growth rate, pH, pO2 and Vi yield; if contamination is found the culture and derived product should be discarded; inactivation validated; purified Vi stored at 2-8 C or lower as powder or -20 C or lower as solution.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Typhoid Conjugate",
+   "item": "Is each purified Vi lot tested for identity, molecular size, content, O-acetyl (>=2.0 mmol/g), protein (<=1%), nucleic acid (<=2%), endotoxin and residual CTAB/formaldehyde/phenol?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    15
+   ],
+   "ref": {
+    "doc": "WHO TRS 1030, Annex 2",
+    "clause": "A.4",
+    "citation": "Paraphrase: Identity; molecular size (at least 50% eluting below predefined KD); content by NMR/HPAEC-PAD; O-acetyl at least 2.0 mmol/g; protein no more than 1% w/w; nucleic acid no more than 2%; phenol, CTAB, formaldehyde, antifoam residuals within NRA-agreed limits; endotoxin within agreed limits.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Typhoid Conjugate",
+   "item": "Are carrier proteins tested for identity, purity (CRM197 >=90%), concentration and non-toxicity, and are activation and linker-modification levels controlled?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 3,
+   "elements": [
+    14,
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    15
+   ],
+   "ref": {
+    "doc": "WHO TRS 1030, Annex 2",
+    "clause": "A.4",
+    "citation": "Paraphrase: Carrier proteins should be assayed for purity and concentration and tested to ensure they are nontoxic; CRM197 purity not less than 90%; identity by MS or immunoassay; activated polysaccharide size controlled; linker-modified carrier levels monitored and consistent.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Typhoid Conjugate",
+   "item": "Is each purified bulk conjugate tested for identity, endotoxin, O-acetyl, residual reagents, Vi content, free Vi, unbound protein, size, ratio, sterility, carrier toxicity and pH/appearance?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    15
+   ],
+   "ref": {
+    "doc": "WHO TRS 1030, Annex 2",
+    "clause": "A.4",
+    "citation": "Paraphrase: Bulk conjugate: identity of Vi and carrier; endotoxin; O-acetyl; residual reagents (ADH, phenol, EDC); polysaccharide content; free Vi limit relative to total; unbound protein; conjugation markers and size; ratio within approved range; bacterial and fungal sterility; carrier toxicity for DT/TT; pH and appearance.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Typhoid Conjugate",
+   "item": "Is the final bulk prepared by a validated process, sterility-tested, and is the effect of any preservative on antigenicity assessed?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 6,
+   "elements": [
+    4,
+    16,
+    17
+   ],
+   "areas": [
+    1,
+    2
+   ],
+   "paths": [
+    15,
+    10
+   ],
+   "ref": {
+    "doc": "WHO TRS 1030, Annex 2",
+    "clause": "A.4.5",
+    "citation": "Paraphrase: The final bulk should be prepared using a validated process; if a preservative has been added its effect on antigenicity and immunogenicity must be assessed; bacterial and fungal sterility testing.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Typhoid Conjugate",
+   "item": "Is each final lot inspected against black and white backgrounds and tested for identity, sterility, Vi and free Vi, endotoxin, aluminium (<=1.25 mg/SHD), adsorption, preservative, pH and moisture?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    17,
+    16
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    10
+   ],
+   "ref": {
+    "doc": "WHO TRS 1030, Annex 2",
+    "clause": "A.6.1-A.6.2",
+    "citation": "Paraphrase: Inspection against a black and a white background; tests on each final lot: appearance, identity, sterility, polysaccharide content, free polysaccharide, O-acetyl, molecular size, endotoxin, aluminium not exceeding 1.25 mg/SHD, degree of adsorption, preservative, pH, moisture, osmolality.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Typhoid Conjugate",
+   "item": "Are diluents controlled with stability-based expiry and lot release tests (appearance, identity, volume, sterility, key components)?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    17,
+    14
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    10
+   ],
+   "ref": {
+    "doc": "WHO TRS 1030, Annex 2",
+    "clause": "A.6.3",
+    "citation": "Paraphrase: Diluent expiry date set from stability data; lot release tests cover appearance, identity, volume, sterility and key component concentrations.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Typhoid Conjugate",
+   "item": "Are sufficient samples of each lot retained for future studies, including clinical-trial lots as potential reference materials?",
+   "activity": 1,
+   "risk": "Minor",
+   "system": 2,
+   "elements": [
+    17,
+    15
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    10
+   ],
+   "ref": {
+    "doc": "WHO TRS 1030, Annex 2",
+    "clause": "A.8",
+    "citation": "Paraphrase: A sufficient number of lot samples of the product should be retained for future studies and needs.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Typhoid Conjugate",
+   "item": "Are TCV shipments kept within specified temperature ranges with cold-chain monitors in packages?",
+   "activity": 2,
+   "risk": "Major",
+   "system": 3,
+   "elements": [
+    2
+   ],
+   "areas": [
+    3
+   ],
+   "paths": [
+    10
+   ],
+   "ref": {
+    "doc": "WHO TRS 1030, Annex 2",
+    "clause": "A.10",
+    "citation": "Paraphrase: Shipments should be maintained within specified temperature ranges, and packages should contain cold-chain monitors.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Typhoid Conjugate",
+   "item": "Is stability shown on >=3 final lots from different bulk conjugates, with an annual real-time study on at least one final lot, and shelf-life not based on accelerated data?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    10
+   ],
+   "ref": {
+    "doc": "WHO TRS 1030, Annex 2",
+    "clause": "A.11",
+    "citation": "Paraphrase: Stability on at least three final lots from different bulk conjugates; real-time real-condition study on at least one final container lot produced each year; accelerated studies not recommended for establishing shelf-life; reconstituted multidose use follows WHO policy.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-BCG",
+   "item": "Is BCG production carried out in a dedicated area with dedicated equipment through to sealing of final containers, with no animals and no other mycobacterial strains permitted?",
+   "activity": 2,
+   "risk": "Critical",
+   "system": 1,
+   "elements": [
+    12,
+    13
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    4,
+    13
+   ],
+   "ref": {
+    "doc": "WHO TRS 979, Annex 3",
+    "clause": "A.2",
+    "citation": "Paraphrase: Production of BCG vaccine should take place in a dedicated area with dedicated equipment covering all steps up to sealing in final containers; no animals should be permitted in vaccine production areas; only the approved BCG strain may be introduced and no strains of other mycobacterial species should be permitted.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-BCG",
+   "item": "Are BCG cultures and vaccine protected from direct sunlight and UV light at all stages of production?",
+   "activity": 2,
+   "risk": "Major",
+   "system": 6,
+   "elements": [
+    16,
+    12
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    4,
+    13
+   ],
+   "ref": {
+    "doc": "WHO TRS 979, Annex 3",
+    "clause": "A.2",
+    "citation": "Paraphrase: Cultures and vaccines must be protected from direct sunlight and UV light at all stages.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-BCG",
+   "item": "Are BCG production staff medically shown free from TB before assignment and periodically screened, not working with virulent M. tuberculosis, and is there a procedure to remove a suspected case, discard cultures, decontaminate and recall product?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 5,
+   "elements": [
+    9,
+    11,
+    6
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    4,
+    13
+   ],
+   "ref": {
+    "doc": "WHO TRS 979, Annex 3",
+    "clause": "A.2",
+    "citation": "Paraphrase: Staff must be healthy and not work with virulent M. tuberculosis or face known TB exposure; shown by medical examination to be free from TB before working in production, with periodic screening (chest X-ray and/or immunological assay); a worker with suspected TB removed, cultures discarded, areas decontaminated, vaccine made during that period discarded and distributed batches recalled if TB confirmed.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-BCG",
+   "item": "Have more than two consecutive lots been produced satisfactorily before release, and is production stopped when lots repeatedly fail?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 5,
+   "elements": [
+    1,
+    4
+   ],
+   "areas": [
+    1,
+    2
+   ],
+   "paths": [
+    4,
+    13
+   ],
+   "ref": {
+    "doc": "WHO TRS 979, Annex 3",
+    "clause": "A.2",
+    "citation": "Paraphrase: More than two consecutive vaccine lots should have been satisfactorily prepared before release; if lots repeatedly fail, production stops until the NRA is satisfied.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-BCG",
+   "item": "Is BCG production based on a seed lot system with total passages from master seed to production harvest not exceeding 12?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 3,
+   "elements": [
+    14,
+    16
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 979, Annex 3",
+    "clause": "A.3.1",
+    "citation": "Paraphrase: Production must be based on the seed lot system; the total number of passages for a single production harvest should not exceed 12, including those used to prepare the working seed lot.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-BCG",
+   "item": "Are seed lots tested for identity, contamination, virulent mycobacteria, dermal reactivity and antimicrobial sensitivity, and is the medium free of toxic/allergenic substances with animal materials approved?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    17,
+    14
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 979, Annex 3",
+    "clause": "A.3.2-A.3.3",
+    "citation": "Paraphrase: Seed tests: antimicrobial sensitivity, delayed hypersensitivity, identity as M. bovis BCG, bacterial and fungal contamination, absence of virulent mycobacteria (>=10 guinea-pigs, 6 weeks), excessive dermal reactivity; production medium should contain no substances causing toxic or allergic reactions; animal-derived materials need approval and TSE assessment.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-BCG",
+   "item": "Are abnormal cultures rejected, and is each final bulk tested for contamination, virulent mycobacteria, bacterial concentration and culturable particles, with added stabilizers sterile and of consistent quality?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    17,
+    16
+   ],
+   "areas": [
+    1,
+    2
+   ],
+   "paths": [
+    4
+   ],
+   "ref": {
+    "doc": "WHO TRS 979, Annex 3",
+    "clause": "A.4.1-A.4.2",
+    "citation": "Paraphrase: Cultures showing abnormal growth must not be used; no lot passed unless the final bulk is free from contamination; virulent mycobacteria test in guinea-pigs (>=6, >=50 doses, 6 weeks); bacterial concentration within approved range; culturable particles; freeze-drying aids and stabilizers sterile and of high and consistent quality.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-BCG",
+   "item": "Is each final lot inspected and tested for identity, contamination, total bacterial content, residual moisture, culturable particles (survival >=20%) and thermal stability?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    17,
+    16
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    13
+   ],
+   "ref": {
+    "doc": "WHO TRS 979, Annex 3",
+    "clause": "A.6",
+    "citation": "Paraphrase: Every container visually inspected; identity by smear/colony or PCR; bacterial and fungal contamination; total bacterial content; residual moisture; culturable particle count within a range not wider than fourfold, survival on freeze-drying not less than 20%; thermal stability (e.g. 37 C 28 days, >=20% of control).",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-BCG",
+   "item": "Are written records kept for all seed lots, cultures, single harvests, final bulks and final containers including all test results irrespective of outcome?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 5,
+   "elements": [
+    15
+   ],
+   "areas": [
+    1,
+    2
+   ],
+   "paths": [
+    4,
+    13
+   ],
+   "ref": {
+    "doc": "WHO TRS 979, Annex 3",
+    "clause": "A.7",
+    "citation": "Paraphrase: Written records must cover all seed lots, cultures, single harvests, final bulks and final containers, including all tests irrespective of their results.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-BCG",
+   "item": "Are retained samples of each BCG final lot kept for at least one year after expiry?",
+   "activity": 2,
+   "risk": "Minor",
+   "system": 2,
+   "elements": [
+    17,
+    15
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    13
+   ],
+   "ref": {
+    "doc": "WHO TRS 979, Annex 3",
+    "clause": "A.8",
+    "citation": "Paraphrase: Retain samples for at least one year after the expiry date of the final lot.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-BCG",
+   "item": "Does labelling state diluent nature and volume, light protection, antimicrobial sensitivity, use of reconstituted vaccine within six hours at 2-8 C, and is the diluent labelled 'Reconstituting fluid for BCG vaccine'?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 4,
+   "elements": [
+    15
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    13
+   ],
+   "ref": {
+    "doc": "WHO TRS 979, Annex 3",
+    "clause": "A.9",
+    "citation": "Paraphrase: Label shows diluent volume and nature; protect from sunlight; reconstituted vaccine used as soon as possible or stored at 2-8 C protected from light and used within six hours; antimicrobial sensitivity information; diluent labelled 'Reconstituting fluid for BCG vaccine [proprietary name]'.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-BCG",
+   "item": "Are final containers stored constantly at 2-8 C protected from light, and is shelf-life (and any -20 C extension) validated by stability studies including reconstituted vaccine?",
+   "activity": 2,
+   "risk": "Major",
+   "system": 3,
+   "elements": [
+    2,
+    17
+   ],
+   "areas": [
+    4,
+    2
+   ],
+   "paths": [
+    13
+   ],
+   "ref": {
+    "doc": "WHO TRS 979, Annex 3",
+    "clause": "A.11",
+    "citation": "Paraphrase: Final containers stored constantly at 2-8 C before distribution and protected from light; storage at -20 C to extend shelf-life must be validated; stability studies required for reconstituted vaccine.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Oral Cholera",
+   "item": "Is V. cholerae handled under appropriate biosafety conditions with emergency spill procedures and trained, vaccinated staff?",
+   "activity": 2,
+   "risk": "Major",
+   "system": 6,
+   "elements": [
+    9,
+    10,
+    12
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    7
+   ],
+   "ref": {
+    "doc": "WHO TRS 924, Annex 3",
+    "clause": "3",
+    "citation": "Paraphrase: GMP should be applied; the organism should be handled under appropriate conditions for this class of organism; emergency procedures for spills; staff trained and vaccinated; process changes need prior approval.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Oral Cholera",
+   "item": "Is production based on a master and working seed lot system, with culture media free of human blood-derived reagents and animal materials approved?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 3,
+   "elements": [
+    14
+   ],
+   "areas": [
+    1
+   ],
+   "paths": [
+    7
+   ],
+   "ref": {
+    "doc": "WHO TRS 924, Annex 3",
+    "clause": "3.1.2-3.1.3",
+    "citation": "Paraphrase: Production should be based on a master and working seed lot system; animal-derived materials need approval; non-animal materials preferred; human blood or blood-derived reagents must not be used in media.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Oral Cholera",
+   "item": "Are production cultures checked for consistency, purity, identity and cell density, unsatisfactory cultures discarded, and killed bulks checked for viability, purity and pH?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 6,
+   "elements": [
+    16,
+    17
+   ],
+   "areas": [
+    1,
+    2
+   ],
+   "paths": [
+    7
+   ],
+   "ref": {
+    "doc": "WHO TRS 924, Annex 3",
+    "clause": "3.2.1",
+    "citation": "Paraphrase: Growth rate, pH and yield consistent with acceptance specifications; cultures checked for purity, identity and cell density and unsatisfactory cultures must be discarded; killed bulks checked for viability (inactivation), purity and pH; specific LPS assays required.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Oral Cholera",
+   "item": "For recombinant CTB, are expression systems documented and stable, beta-lactam antibiotics avoided, and removal of holotoxin and impurities demonstrated against limits?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 6,
+   "elements": [
+    16,
+    17
+   ],
+   "areas": [
+    1,
+    2
+   ],
+   "paths": [
+    7,
+    8
+   ],
+   "ref": {
+    "doc": "WHO TRS 924, Annex 3",
+    "clause": "3.2.2",
+    "citation": "Paraphrase: Host, vector and gene details documented; sensitizing agents such as beta-lactam antibiotics should not be used; unstable systems should not be used; purification must show removal of holotoxin and other toxins, with impurity limits established.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Oral Cholera",
+   "item": "Is each final bulk tested for antigen content, residual formaldehyde, sterility, preservative and residual cholera toxin (or validated removal)?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    7,
+    10
+   ],
+   "ref": {
+    "doc": "WHO TRS 924, Annex 3",
+    "clause": "3.3",
+    "citation": "Paraphrase: Final bulk: each protective antigen assayed within limits of clinically safe lots; residual formaldehyde within limits; bacterial and fungal sterility; preservative concentration; residual toxin assayed or process validated to show insignificant levels.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Oral Cholera",
+   "item": "Is each final lot checked for appearance (abnormal containers discarded), identity, antigen content, sterility, preservative and pH?",
+   "activity": 1,
+   "risk": "Critical",
+   "system": 2,
+   "elements": [
+    17,
+    16
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    10
+   ],
+   "ref": {
+    "doc": "WHO TRS 924, Annex 3",
+    "clause": "3.4",
+    "citation": "Paraphrase: Appearance uniform turbid suspension without aggregates, abnormal containers discarded; identity (O1/O139, CTB); antigen content; sterility; preservative; pH within range of safe, stable lots.",
+    "verbatim": false
+   },
+   "old_ids": []
+  },
+  {
+   "category": "Vaccine-Oral Cholera",
+   "item": "Is real-time stability shown on >=3 consecutive final lots from separate antigen lots, and does the manufacturer maintain a reference lot and reference reagents?",
+   "activity": 1,
+   "risk": "Major",
+   "system": 2,
+   "elements": [
+    17
+   ],
+   "areas": [
+    2
+   ],
+   "paths": [
+    10
+   ],
+   "ref": {
+    "doc": "WHO TRS 924, Annex 3",
+    "clause": "3.5-3.6",
+    "citation": "Paraphrase: Real-time stability studies on at least three consecutive final lots from separate antigen production lots; accelerated studies supplementary; process changes require new data; manufacturers should keep a reference lot and reference B-subunit, holotoxin and antisera.",
+    "verbatim": false
+   },
+   "old_ids": []
+  }
+ ],
+ "crosswalk": [],
+ "unreached": [
+  {
+   "doc": "WHO TRS 897, Annex 1",
+   "title": "Recommendations for the production and control of Haemophilus influenzae type b conjugate vaccines",
+   "reason": "cdn.who.int PDF is a scanned image with no machine-readable text; IRIS full TRS 897 PDF fetch failed"
+  }
+ ],
+ "notes": [
+  "Tetanus items are verbatim from local text; all other vaccines paraphrased from WebFetch summaries of cdn.who.int PDFs (verbatim:false); clause numbers as reported by those summaries should be spot-checked.",
+  "TRS 1030 A2 polysaccharide/carrier/bulk-conjugate sub-clause numbers not resolved; cited at section level 'A.4'.",
+  "TRS 924 A3 (cholera) has no Part A; clauses cited by its own numbering (sections 3.x).",
+  "Related 2018 items in category Biological (418-421, 469: BCG staff/dedicated area) overlap with BCG items here but are from TRS 999; not crosswalked."
+ ]
+}
