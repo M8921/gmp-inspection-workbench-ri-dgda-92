@@ -72,3 +72,7 @@ Tests: copy the built HTML into `app/test/`, then from that folder run `NPM_ROOT
 ## Status
 
 The 2026 vaccine checklist is a **draft awaiting regulatory review**. Many references are paraphrased from WHO summaries because the source PDFs could not be downloaded, and these are flagged in the workbook.
+
+## GSDP edition
+
+`gsdp/` holds the good storage and distribution practices edition of the app and its checklist: 237 items from WHO TRS 1025 Annex 7, PIC/S PE 011-1, PIC/S PI 044-1 and WHO TRS 961 Annex 9. See `gsdp/README.md`.
