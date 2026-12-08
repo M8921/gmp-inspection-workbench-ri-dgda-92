@@ -21,6 +21,23 @@ The checklist is organised as follows:
 
 All guideline text is **paraphrased**, not quoted. Check each citation against the source before you quote it in a report.
 
+## Observations in RED form
+
+When an item is marked **Deficiency**, the card asks for three things:
+
+- **R (Requirement)**: what the guideline requires. It is filled in from the item's WHO TRS 1025 Annex 7 or PIC/S clause, and you can shorten or edit it.
+- **E (Evidence)**: what you saw or reviewed. Name the document and its number, the batch, the location, the date and the person.
+- **D (Deficiency)**: the gap, worded as it should appear in the report.
+
+Observations that are not in the checklist use the same three fields.
+
+The Word report follows the layout of the inspectorate's GSDP reports:
+- **Part 1, General information**: warehouse, inspected site, inspection details and introduction.
+- **Part 2, Brief summary of findings and comments**: a short narrative for each area. The Report tab can draft the empty areas from the evidence you recorded.
+- **Part 3, List of deficiencies**: grouped as Critical, Major and Minor, then by GSDP element and numbered 2.1, 2.1.1 and so on. Each deficiency shows its Requirement, Evidence and Deficiency, with the reference beside it.
+
+The report ends with the definitions, the conclusion (CAPA within 30 working days by default), the signatures and the photo annex. The CAPA and checklist Excel files also have Requirement and Evidence columns.
+
 ## Files
 
 | Path | Contents |

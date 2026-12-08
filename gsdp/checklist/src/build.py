@@ -33,7 +33,7 @@ for r in R:
 refs, refid = [], {}
 items, seq = [], {}
 for i, r in enumerate(R, 1):
-    key = tuple(r["refs"])
+    key = tuple(sorted(r["refs"], key=lambda k: ["A7", "GDP", "A9", "AM"].index(k.split()[0])))
     if key not in refid:
         refid[key] = "g%d" % (len(refs) + 1)
         refs.append({"id": refid[key], "v": 1, "c": "; ".join(code(k) for k in key),
@@ -49,7 +49,7 @@ dc = [["Source", "Classification used for GSDP findings. WHO TRS 1025 Annex 7 (2
 version_text = ("WHO TRS 1025 Annex 7 (2020) Good storage and distribution practices for medical products; PIC/S PE 011-1 (2014) Guide to GDP; "
                 "PIC/S PI 044-1 (2023) GDP inspection aide-memoire; WHO TRS 961 Annex 9 (2011) storage and transport of time- and temperature-sensitive products. "
                 "All citations are paraphrased and should be verified against the source before quoting.")
-data = {"stamp": stamp, "versions": [{"id": 1, "name": "WHO/PIC/S GSDP 2026 (draft)", "text": version_text, "ready": True}],
+data = {"stamp": stamp, "red": True, "reportStyle": "gsdp", "versions": [{"id": 1, "name": "WHO/PIC/S GSDP 2026 (draft)", "text": version_text, "ready": True}],
         "elements": ELEMENTS, "systems": SYSTEMS, "risks": RISKS, "activities": ACT, "areas": AREAS,
         "paths": [{"id": i, "l": l, "new": False} for i, l in PATHS], "items": items, "refs": refs, "defClasses": dc}
 json.dump(data, open(data_out, "w"), ensure_ascii=False, separators=(",", ":"))

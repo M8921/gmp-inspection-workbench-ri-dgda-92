@@ -36,6 +36,7 @@ A = [  # (old, new, expected count or None for >=1)
  ("<h3>17 essential GMP elements (TRS 986 Annex 2)</h3>", "<h3>Essential GSDP elements</h3>", 1),
  ("(p.systems || [1, 2, 3, 4, 5, 6])", "(p.systems || S.lib.systems.map((e, i) => i + 1))", 1),
  ("<h3>FDA six systems</h3>", "<h3>Inspected systems</h3>", 1),
+ ("x = x || {id: uid(), cls: 'Major', def: '', ref: '', el: [], sys: 5,", "x = x || {id: uid(), cls: 'Major', def: '', ref: '', el: [], sys: 1,", 1),
  ("Choose a manufacturing site first.", "Choose a site first.", 1),
  ("Tick more product paths, areas or risk levels.", "Tick more storage conditions/activities, areas or risk levels.", 1),
  ("aria-label=\"GMP element\">${opt('', 'All 17 GMP elements', f.el)}", "aria-label=\"GSDP element\">${opt('', 'All GSDP elements', f.el)}", 1),

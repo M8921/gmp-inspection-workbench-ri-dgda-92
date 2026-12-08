@@ -159,6 +159,7 @@ details>summary::-webkit-details-marker{display:none}
   #print-area table{font-size:9pt}
   #print-area th{position:static;background:#eee;color:#000}
 }
+.redk{display:inline-grid;place-items:center;width:1.35em;height:1.35em;border-radius:4px;background:var(--crit,#b42318);color:#fff;font-size:.75rem;margin-right:4px}
 </style>
 </head>
 <body>
@@ -209,6 +210,13 @@ var o=[];var l=Array.isArray(e);for(f=n.s.c;f<=n.e.c;++f)s[f]=ya(f);for(var c=n.
 /* GMP Inspection Workbench: offline single-file app. Data lives in this browser's IndexedDB. */
 const APP_VERSION = '1.0 (2026-10)';
 const SEED = JSON.parse(document.getElementById('seed').textContent);
+/* RED observations (Requirement, Evidence, Deficiency) and the report layout are set by the built-in data of each edition */
+const RED = !!SEED.red, RSTYLE = SEED.reportStyle || 'gmp';
+const TXTF = ['def', 'note', 'req', 'ev'], TXTSEL = TXTF.map(k => `[data-${k}]`).join(',');
+const txtKey = t => TXTF.find(k => t.hasAttribute('data-' + k));
+const reqDefault = ref => { // the guideline clauses of the item; inspection aide-memoire rows are left out when a guideline clause is present
+  const seg = (ref.t || ref.c || '').split(' | '), g = seg.filter(x => !/^PIC\/S PI 044/.test(x));
+  return (g.length ? g : seg).join('\n'); };
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -276,14 +284,14 @@ function sanitizeInsp(insp) {
   for (const [k, r] of Object.entries(insp.resp || {})) {
     checkId(k, 'answer id'); if (!r || typeof r !== 'object') continue;
     r.s = RESP_S.includes(r.s) ? r.s : ''; if (r.cls && !CLS.includes(r.cls)) r.cls = 'Major';
-    checkId(r.by, 'inspector id'); checkId(r.as, 'inspector id'); resp[k] = r;
+    checkId(r.by, 'inspector id'); checkId(r.as, 'inspector id'); for (const f of TXTF) if (f in r) r[f] = String(r[f] ?? ''); resp[k] = r;
   }
   insp.resp = resp;
   for (const k of ['extra', 'docs', 'interviews', 'samples', 'met', 'photos']) {
     insp[k] = (Array.isArray(insp[k]) ? insp[k] : []).filter(x => x && SAFE_ID.test(String(x.id)));
     insp[k].forEach(x => { checkId(x.item, 'item id'); checkId(x.by, 'inspector id'); });
   }
-  insp.extra.forEach(x => { x.cls = CLS.includes(x.cls) ? x.cls : 'Major'; x.el = ints(x.el); x.sys = parseInt(x.sys, 10) || 5; });
+  insp.extra.forEach(x => { x.cls = CLS.includes(x.cls) ? x.cls : 'Major'; x.el = ints(x.el); x.sys = parseInt(x.sys, 10) || 5; for (const f of ['def', 'req', 'ev', 'ref', 'area']) x[f] = String(x[f] ?? ''); });
   insp.del = (insp.del || []).filter(x => SAFE_ID.test(String(x)));
   insp.scopeCfg = insp.scopeCfg || {}; for (const k of ['paths', 'areas', 'acts', 'elements', 'systems']) insp.scopeCfg[k] = ints(insp.scopeCfg[k]);
   insp.scopeCfg.risks = (insp.scopeCfg.risks || []).filter(r => risks.includes(r));
@@ -710,7 +718,7 @@ function cardHtml(insp, it) {
     ${r.s === 'D' ? `<div class="defbox">
       <div class="row"><span style="font-size:.8rem;font-weight:600">Classification</span><div class="seg">${['Critical', 'Major', 'Other'].map(k => `<button type="button" data-cls="${k}" class="cls-${k}${cls === k ? ' on' : ''}"${lk ? ' disabled' : ''}>${k}</button>`).join('')}</div>
       <label class="chk"><input type="checkbox" data-rep${r.rep ? ' checked' : ''}${lk ? ' disabled' : ''}>Repeat from last inspection</label>${cls !== suggestedClass(it.risk) ? `<span class="muted" style="font-size:.78rem">Item risk is ${it.risk}; justify the change in the statement.</span>` : ''}</div>
-      <label class="f">Deficiency statement (as it will appear in the report)<textarea data-def rows="3" placeholder="State what was observed, with evidence (document number, room, batch)."${lk ? ' disabled' : ''}>${esc(r.def || '')}</textarea></label>
+      ${RED ? redFields(r, lk) : `<label class="f">Deficiency statement (as it will appear in the report)<textarea data-def rows="3" placeholder="State what was observed, with evidence (document number, room, batch)."${lk ? ' disabled' : ''}>${esc(r.def || '')}</textarea></label>`}
     </div>` : ''}
     <details${open ? ' open' : ''}><summary>Notes, photos and documents${photos.length || docs.length ? ` (${photos.length} photo${photos.length === 1 ? '' : 's'}, ${docs.length} doc${docs.length === 1 ? '' : 's'})` : ''}</summary>
       <div style="display:grid;gap:8px;margin-top:8px">
@@ -721,6 +729,14 @@ function cardHtml(insp, it) {
       </div>
     </details>
   </article>`;
+}
+function redFields(r, lk, idp) {
+  const ta = (k, lab, ph, rows) => `<label class="f"><span><b class="redk">${k === 'req' ? 'R' : k === 'ev' ? 'E' : 'D'}</b> ${lab}</span><textarea ${idp ? `id="${idp}${k}"` : `data-${k}`} rows="${rows}" placeholder="${esc(ph)}"${lk ? ' disabled' : ''}>${esc(r[k] || '')}</textarea></label>`;
+  return `<div class="red" style="display:grid;gap:8px">
+    ${ta('req', 'Requirement: what the guideline requires (filled from the item reference; shorten or edit it)', 'Clause and requirement, e.g. WHO TRS 1025 Annex 7, 12.36: storage areas should be temperature mapped.', 3)}
+    ${ta('ev', 'Evidence: what was seen or reviewed (document and number, batch, location, date, person)', 'e.g. Cold room 2 temperature log 1 to 15 Nov 2025 had no readings for 8 and 9 Nov; data logger SN 1234 last calibrated March 2023.', 3)}
+    ${ta('def', 'Deficiency: the gap, as it will appear in the report', 'e.g. The temperature of cold room 2 was not monitored continuously, and the monitoring device was not calibrated.', 2)}
+  </div>`;
 }
 function redrawCard(insp, id) {
   const el = $(`[data-item="${CSS.escape(id)}"]`); if (!el) return;
@@ -738,8 +754,9 @@ document.addEventListener('click', e => {
     const r = respOf(insp, id);
     r.s = b.dataset.s === r.s ? '' : b.dataset.s;
     if (r.s === 'D' && !r.cls) r.cls = suggestedClass(it.risk);
+    if (r.s === 'D' && RED && !r.req) r.req = reqDefault(it.ref);
     stamp(r); touch(insp); redrawCard(insp, id);
-    if (r.s === 'D') { const t = $(`[data-item="${CSS.escape(id)}"] [data-def]`); if (t) t.focus(); }
+    if (r.s === 'D') { const t = $(`[data-item="${CSS.escape(id)}"] [data-${RED ? 'ev' : 'def'}]`); if (t) t.focus(); }
   } else if (b.dataset.cls) { const r = respOf(insp, id); r.cls = b.dataset.cls; stamp(r); touch(insp); redrawCard(insp, id); }
   else if (b.dataset.delphoto) { armed(b, () => { const pid = b.dataset.delphoto; insp.photos = insp.photos.filter(p => p.id !== pid); tomb(insp, pid); S.ph.delete(pid); KV.del('ph:' + pid); touch(insp); redrawCard(insp, id); }); }
   else if (b.dataset.adddoc !== undefined) docDrawer(insp, id);
@@ -748,15 +765,15 @@ document.addEventListener('click', e => {
 document.addEventListener('change', async e => {
   const card = e.target.closest('[data-item]'); if (!card || !S.cur) return;
   const insp = S.cur, id = card.dataset.item, t = e.target;
-  if (t.matches('[data-def],[data-note]')) { const r = respOf(insp, id); r[t.matches('[data-def]') ? 'def' : 'note'] = t.value; stamp(r); touch(insp); }
+  if (t.matches(TXTSEL)) { const r = respOf(insp, id); r[txtKey(t)] = t.value; stamp(r); touch(insp); }
   else if (t.matches('[data-rep]')) { respOf(insp, id).rep = t.checked; touch(insp); }
   else if (t.matches('[data-as]')) { respOf(insp, id).as = t.value; touch(insp); }
   else if (t.matches('[data-photo]')) { await addPhotos(insp, id, t.files); redrawCard(insp, id); }
 });
 document.addEventListener('input', e => {
   const card = e.target.closest('[data-item]'); if (!card || !S.cur) return;
-  const t = e.target; if (!t.matches('[data-def],[data-note]')) return;
-  const r = respOf(S.cur, card.dataset.item); r[t.matches('[data-def]') ? 'def' : 'note'] = t.value; markDirty('insp:' + S.cur.id);
+  const t = e.target; if (!t.matches(TXTSEL)) return;
+  const r = respOf(S.cur, card.dataset.item); r[txtKey(t)] = t.value; markDirty('insp:' + S.cur.id);
 });
 document.addEventListener('click', e => { const im = e.target.closest('img[data-view]'); if (!im || !S.cur) return; const p = S.cur.photos.find(x => x.id === im.dataset.view); if (!p) return;
   openDrawer(`<div class="spread"><h2>Photo</h2><button class="btn sm" type="button" data-close>Close</button></div><img src="${phSrc(p.id)}" alt="" style="width:100%;border-radius:6px"><label class="f">Caption<input type="text" id="pcap" value="${esc(p.cap || '')}"${locked(S.cur) ? ' disabled' : ''}></label><div class="muted" style="font-size:.8rem">Taken ${new Date(p.ts).toLocaleString()} by ${esc(inspName(p.by) || 'unknown')}</div>`, d => {
@@ -792,11 +809,15 @@ function docDrawer(insp, itemId) {
 /* deficiencies tab */
 function defList(insp) {
   const out = [];
-  for (const it of insp.items) { const r = insp.resp[it.id]; if (r && r.s === 'D') out.push({key: it.id, item: it, cls: r.cls || suggestedClass(it.risk), def: r.def || '', rep: r.rep, ref: it.ref.c, el: it.el, sys: it.sys, code: it.code, q: it.q, cat: it.cat}); }
-  for (const x of insp.extra || []) out.push({key: x.id, extra: x, cls: x.cls, def: x.def, rep: x.rep, ref: x.ref, el: x.el || [], sys: x.sys, code: 'Additional', q: '', cat: x.area || ''});
+  for (const it of insp.items) { const r = insp.resp[it.id]; if (r && r.s === 'D') out.push({key: it.id, item: it, cls: r.cls || suggestedClass(it.risk), def: r.def || '', req: r.req || '', ev: r.ev || '', rep: r.rep, ref: it.ref.c, el: it.el, sys: it.sys, code: it.code, q: it.q, cat: it.cat}); }
+  for (const x of insp.extra || []) out.push({key: x.id, extra: x, cls: x.cls, def: x.def, req: x.req || '', ev: x.ev || '', rep: x.rep, ref: x.ref, el: x.el || [], sys: x.sys, code: 'Additional', q: '', cat: x.area || ''});
   const ord = {Critical: 0, Major: 1, Other: 2};
   out.sort((a, b) => ord[a.cls] - ord[b.cls] || (a.el[0] || 99) - (b.el[0] || 99));
   let n = 0; out.forEach(d => d.no = ++n);
+  if (RED) { // numbered as in GSDP reports: class (1 critical, 2 major, 3 minor) . element group . item
+    const ci = {Critical: 1, Major: 2, Other: 3}; let lc, lg, g = 0, k = 0;
+    out.forEach(d => { if (d.cls !== lc) { lc = d.cls; lg = undefined; g = 0; } const gk = d.el[0] || 0; if (gk !== lg) { lg = gk; g++; k = 0; } d.grp = `${ci[d.cls]}.${g}`; d.no = `${d.grp}.${++k}`; });
+  }
   return out;
 }
 function tabDeficiencies(insp) {
@@ -810,7 +831,7 @@ function tabDeficiencies(insp) {
     <div style="display:grid;gap:4px;border-top:1px solid var(--line);padding-top:10px">
       <div class="meta muted" style="font-size:.78rem;display:flex;gap:8px;flex-wrap:wrap"><b class="num" style="color:var(--ink)">${d.no}.</b><span class="mono">${esc(d.code)}</span><span>${esc(d.ref || '')}</span><span>Element ${d.el.join(', ') || '-'}</span><span>${esc(d.sys ? L.sys(d.sys) : '')}</span>${d.rep ? '<span class="pill Major">Repeat</span>' : ''}</div>
       ${d.q ? `<div class="muted" style="font-size:.85rem">${esc(d.q)}</div>` : ''}
-      <div>${d.def ? esc(d.def) : '<span style="color:var(--crit)">No deficiency statement written yet.</span>'}</div>
+      ${RED ? redView(d) : `<div>${d.def ? esc(d.def) : '<span style="color:var(--crit)">No deficiency statement written yet.</span>'}</div>`}
       <div class="row">${d.extra ? `<button class="btn sm" type="button" data-editx="${d.key}"${lk ? ' disabled' : ''}>Edit</button>` : `<a class="btn sm" href="#insp/${insp.id}/checklist" data-jump="${d.key}">Open in checklist</a>`}</div>
     </div>`).join('')}</div></div>` : ''; }).join('')}
   ${dc.length ? `<details class="panel"><summary>Classification guidance (PIC/S PI 040-1)</summary><div style="display:grid;gap:6px;margin-top:8px;font-size:.86rem">${dc.map(r => `<div><b>${esc(r[0])}:</b> ${esc(r[1])}</div>`).join('')}</div></details>` : ''}
@@ -819,11 +840,15 @@ function tabDeficiencies(insp) {
   $$('[data-editx]').forEach(b => b.onclick = () => extraDrawer(insp, insp.extra.find(x => x.id === b.dataset.editx)));
   $$('[data-jump]').forEach(a => a.onclick = () => { const it = insp.items.find(x => x.id === a.dataset.jump); S.ui.f = {id: insp.id, q: it.code.toLowerCase(), st: '', risk: '', el: '', sys: '', area: '', act: '', cat: '', mine: false, page: 0}; });
 }
+function redView(d) {
+  const miss = t => `<span style="color:var(--crit)">${t}</span>`, br = s => esc(s).replace(/\n/g, '<br>');
+  return `<div style="display:grid;gap:3px;font-size:.9rem"><div><b class="redk">R</b> ${d.req ? br(d.req) : miss('No requirement written yet.')}</div><div><b class="redk">E</b> ${d.ev ? br(d.ev) : miss('No evidence recorded yet.')}</div><div><b class="redk">D</b> ${d.def ? br(d.def) : miss('No deficiency statement written yet.')}</div></div>`;
+}
 function extraDrawer(insp, x) {
   const isNew = !x; x = x || {id: uid(), cls: 'Major', def: '', ref: '', el: [], sys: 5, area: '', rep: false};
   openDrawer(`<h2>${isNew ? 'Add an observation' : 'Edit observation'}</h2>
   <form id="xf" style="display:grid;gap:10px">
-    <label class="f">Deficiency statement<textarea id="x-def" rows="4" required>${esc(x.def)}</textarea></label>
+    ${RED ? redFields(x, false, 'x-').replace('id="x-def"', 'id="x-def" required') : `<label class="f">Deficiency statement<textarea id="x-def" rows="4" required>${esc(x.def)}</textarea></label>`}
     <label class="f">Classification<select id="x-cls">${['Critical', 'Major', 'Other'].map(c => `<option${c === x.cls ? ' selected' : ''}>${c}</option>`).join('')}</select></label>
     <label class="f">Guideline reference<input type="text" id="x-ref" value="${esc(x.ref)}" placeholder="e.g. WHO TRS 1044, Annex 2, 8.12"></label>
     <label class="f">Area or location<input type="text" id="x-area" value="${esc(x.area)}"></label>
@@ -835,7 +860,7 @@ function extraDrawer(insp, x) {
     d.querySelector('[data-close]').onclick = closeDrawer;
     const del = d.querySelector('#x-del'); if (del) del.onclick = () => armed(del, () => { insp.extra = insp.extra.filter(y => y.id !== x.id); tomb(insp, x.id); touch(insp); closeDrawer(); tabDeficiencies(insp); });
     d.querySelector('#xf').onsubmit = e => { e.preventDefault();
-      Object.assign(x, {def: $('#x-def').value.trim(), cls: $('#x-cls').value, ref: $('#x-ref').value.trim(), area: $('#x-area').value.trim(), sys: +$('#x-sys').value, el: readChecks(d, 'xel', 1), rep: $('#x-rep').checked, by: S.me, ts: nowIso()});
+      Object.assign(x, RED ? {req: $('#x-req').value.trim(), ev: $('#x-ev').value.trim()} : {}, {def: $('#x-def').value.trim(), cls: $('#x-cls').value, ref: $('#x-ref').value.trim(), area: $('#x-area').value.trim(), sys: +$('#x-sys').value, el: readChecks(d, 'xel', 1), rep: $('#x-rep').checked, by: S.me, ts: nowIso()});
       if (isNew) insp.extra.push(x); touch(insp); closeDrawer(); tabDeficiencies(insp); };
   });
 }
@@ -935,15 +960,18 @@ const COMPLIANCE = ['Operating at an acceptable level of compliance with GMP', '
 function tabReport(insp) {
   const R = insp.report || (insp.report = {}), lk = locked(insp), st = stats(insp);
   const ta = (k, l, ph) => `<label class="f">${l}<textarea data-r="${k}" rows="3" placeholder="${esc(ph || '')}"${lk ? ' disabled' : ''}>${esc(R[k] || '')}</textarea></label>`;
-  const noStmt = defList(insp).filter(d => !d.def).length;
+  const noStmt = defList(insp).filter(d => !d.def).length, noEv = RED ? defList(insp).filter(d => !d.ev).length : 0;
+  const G = RSTYLE === 'gsdp', cats = [...new Set(insp.items.map(i => i.cat))];
   $('#itab').innerHTML = `<div class="grid2" style="margin-top:12px">
    <div class="panel" style="display:grid;gap:10px;align-content:start"><h2>Report content</h2>
+    ${G ? ta('activities', 'Brief description of the inspection activities undertaken', 'e.g. Visited receiving, storage and dispatch areas; reviewed temperature monitoring, security, status labelling, quarantine and the server room.') + ta('general', 'General information about the site', 'e.g. Started operation in 2019; 324 customers and 49 suppliers; rented building of about 4,500 sq ft on three floors; about 3,200 products; 2 refrigerators.') : ''}
     ${ta('past', 'Summary of previous inspection', 'Date, outcome and key deficiencies of the last inspection')}
     ${ta('changes', 'Major changes since the previous inspection')}
     ${ta('recalls', 'Recalls and complaints in the last two years')}
     ${ta('outscope', 'Areas or activities not inspected')}
     ${ta('limits', 'Limitations of this inspection')}
-    ${ta('summary', 'Summary of inspection findings', 'Brief narrative of what was inspected and the main findings')}
+    ${ta('summary', G ? 'Overall summary (optional, shown before the area summaries)' : 'Summary of inspection findings', 'Brief narrative of what was inspected and the main findings')}
+    ${G ? `<h3>Part 2: findings and comments by area</h3><p class="muted" style="margin:0;font-size:.8rem">One short narrative per area, as in the report's Part 2. Leave an area empty to leave it out.</p>${lk ? '' : '<div class="row"><button class="btn sm" type="button" id="o-draft">Draft empty areas from the recorded evidence</button></div>'}${cats.map(c => ta('sum:' + c, c, '')).join('')}` : ''}
     <label class="f">Compliance conclusion<select data-r="compliance"${lk ? ' disabled' : ''}><option value="">Not decided</option>${COMPLIANCE.map(c => `<option${R.compliance === c ? ' selected' : ''}>${c}</option>`).join('')}</select></label>
     ${ta('conclusion', 'Inspectors\' conclusion')}
     <h3>Recommendation for the next inspection</h3>
@@ -953,6 +981,7 @@ function tabReport(insp) {
    <div style="display:grid;gap:14px;align-content:start">
     <div class="panel" style="display:grid;gap:10px"><h2>Outputs</h2>
       <div class="counts num"><span class="pill Critical">${st.Critical} critical</span><span class="pill Major">${st.Major} major</span><span class="pill Other">${st.Other} other</span><span class="pill acc">${st.open} items not answered</span></div>
+      ${noEv ? `<div class="banner">${noEv} deficienc${noEv === 1 ? 'y has' : 'ies have'} no evidence recorded yet.</div>` : ''}
       ${noStmt ? `<div class="banner">${noStmt} deficienc${noStmt === 1 ? 'y has' : 'ies have'} no statement yet. The report will show the checklist question instead.</div>` : ''}
       <button class="btn primary" type="button" id="o-word">Inspection report (Word)</button>
       <button class="btn" type="button" id="o-capa">Deficiency list for the company's CAPA (Excel)</button>
@@ -967,6 +996,9 @@ function tabReport(insp) {
     </div>
    </div></div>`;
   $$('#itab [data-r]').forEach(x => x.addEventListener('change', () => { R[x.dataset.r] = x.value; touch(insp); }));
+  const dr = $('#o-draft'); if (dr) dr.onclick = () => { let n = 0;
+    for (const c of cats) { if ((R['sum:' + c] || '').trim()) continue; const t = draftSummary(insp, c); if (t) { R['sum:' + c] = t; n++; } }
+    touch(insp); tabReport(insp); toast(n ? `Drafted ${n} area summaries. Edit them before issuing the report.` : 'Nothing to draft: no answers recorded in the empty areas.'); };
   $('#o-word').onclick = () => exportWord(insp);
   $('#o-capa').onclick = () => exportCapa(insp);
   $('#o-xlsx').onclick = () => exportChecklistXlsx(insp);
@@ -975,8 +1007,17 @@ function tabReport(insp) {
   $('#o-close').onclick = e => armed(e.target, () => { if (locked(insp)) { insp.status = 'In progress'; delete insp.closedAt; } else { insp.status = 'Closed'; insp.closedAt = nowIso(); const live = S.reg.sites.find(x => x.id === insp.siteId); if (live) insp.siteSnap = clone(live); } touch(insp); tabReport(insp); updateNavCount(); });
 }
 
+function draftSummary(insp, cat) {
+  const its = insp.items.filter(i => i.cat === cat), rs = its.map(i => [i, insp.resp[i.id] || {}]);
+  const D = rs.filter(([, r]) => r.s === 'D'), done = rs.filter(([, r]) => r.s).length;
+  const ex = (insp.extra || []).filter(x => (x.area || '') === cat);
+  const parts = [...D.map(([i, r]) => (r.ev || r.def || i.q).trim()), ...ex.map(x => (x.ev || x.def).trim())].filter(Boolean).map(t => /[.!?]$/.test(t) ? t : t + '.');
+  if (parts.length) return parts.join(' ');
+  return done ? `No deficiencies were observed in the ${done} item${done === 1 ? '' : 's'} assessed.` : '';
+}
 /* ---------- report generation ---------- */
 function reportHtml(insp, mode) {
+  if (RSTYLE === 'gsdp') return reportHtmlGsdp(insp, mode);
   const site = (locked(insp) && insp.siteSnap) || S.reg.sites.find(x => x.id === insp.siteId) || insp.siteSnap || {};
   const R = insp.report || {}, st = stats(insp), defs = defList(insp), cfg = insp.scopeCfg;
   const p = s => esc(s || '').replace(/\n/g, '<br>');
@@ -1016,6 +1057,69 @@ function reportHtml(insp, mode) {
   ${photos.length ? `<h2 style="font-size:13pt;color:#145a74;margin:18pt 0 6pt;page-break-before:always">Annex: Photographs</h2>${photos.map((ph, i) => { const it = insp.items.find(x => x.id === ph.item); return `<p style="page-break-inside:avoid"><img src="${imgSrc(ph)}" width="420" style="max-width:100%"><br><b>Photo ${i + 1}.</b> ${esc(ph.cap || '')}${it ? ' (' + esc(it.code) + ')' : ''}</p>`; }).join('')}` : ''}
   </div>`;
 }
+function reportHtmlGsdp(insp, mode) {
+  /* layout of the GSDP inspection reports used by the inspectorate: Part 1 general information, Part 2 findings by area, Part 3 deficiencies in RED form */
+  const site = (locked(insp) && insp.siteSnap) || S.reg.sites.find(x => x.id === insp.siteId) || insp.siteSnap || {};
+  const R = insp.report || {}, st = stats(insp), defs = defList(insp), cfg = insp.scopeCfg;
+  const p = s => esc(s || '').replace(/\n/g, '<br>');
+  const imgSrc = ph => mode === 'word' ? `file:///C:/gmp/${esc(ph.id)}.jpg` : phSrc(ph.id);
+  const T = 'border-collapse:collapse;width:100%;font-size:10pt', C = 'border:1px solid #888;padding:4px 6px;vertical-align:top', H = C + ';background:#e6ecf0;font-weight:bold', SH = C + ';background:#145a74;color:#fff;font-weight:bold';
+  const row = (k, v) => `<tr><td style="${H};width:30%">${k}</td><td style="${C}">${v}</td></tr>`, head = t => `<tr><td colspan="2" style="${SH}">${t}</td></tr>`;
+  const sec = t => `<h2 style="font-size:13pt;color:#145a74;margin:18pt 0 6pt">${t}</h2>`;
+  const photos = (insp.photos || []).filter(ph => phSrc(ph.id));
+  const phNo = new Map(photos.map((ph, i) => [ph.id, i + 1]));
+  const insName = id => { const i = S.reg.inspectors.find(x => x.id === id); return i ? esc(i.name) + (i.position ? ', ' + esc(i.position) : '') : ''; };
+  const dates = fmtDate(insp.dateFrom) + (insp.dateTo !== insp.dateFrom ? ' to ' + fmtDate(insp.dateTo) : '');
+  const ver = L.ver(insp.version) || {};
+  const scope = [p(insp.scope), cfg.paths.length ? 'Storage conditions and activities: ' + esc(cfg.paths.map(x => pathLabel(L.path(x))).join('; ')) : '', cfg.areas.length ? 'Areas: ' + esc(cfg.areas.map(L.area).join('; ')) : '', R.outscope ? 'Not inspected: ' + p(R.outscope) : '', R.limits ? 'Limitations: ' + p(R.limits) : ''].filter(Boolean).join('<br>');
+  const cats = [...new Set(insp.items.map(i => i.cat))];
+  const part2 = cats.filter(c => (R['sum:' + c] || '').trim()).map(c => `<p style="margin:8pt 0 2pt"><b>${esc(c)}</b></p><p style="margin:0">${p(R['sum:' + c])}</p>`).join('');
+  const cl = {Critical: 'Critical', Major: 'Major', Other: 'Minor'};
+  const redCell = d => { const ph = (insp.photos || []).filter(x => d.item && x.item === d.item.id && phNo.has(x.id)).map(x => phNo.get(x.id));
+    return `<b>Requirement:</b> ${p(d.req) || '<i>not recorded</i>'}<br><b>Evidence:</b> ${p(d.ev) || '<i>not recorded</i>'}${ph.length ? ` (see photo${ph.length > 1 ? 's' : ''} ${ph.join(', ')})` : ''}<br><b>Deficiency:</b> ${p(d.def || d.q)}${d.rep ? ' <i>(repeat deficiency)</i>' : ''}`; };
+  let part3 = '';
+  for (const c of ['Critical', 'Major', 'Other']) {
+    const g = defs.filter(d => d.cls === c);
+    part3 += `<tr><td style="${H}">${cl[c]}</td><td colspan="2" style="${H}">${g.length ? g.length + ' deficienc' + (g.length === 1 ? 'y' : 'ies') : 'None'}</td></tr>`;
+    let lg = null;
+    for (const d of g) {
+      if (d.grp !== lg) { lg = d.grp; part3 += `<tr><td style="${C};font-weight:bold">${d.grp}</td><td colspan="2" style="${C};font-weight:bold">${d.el[0] ? esc(L.el(d.el[0])) + ' was found deficient in:' : 'Other observations:'}</td></tr>`; }
+      part3 += `<tr><td style="${C}">${d.no}</td><td style="${C}">${redCell(d)}</td><td style="${C};width:22%">${esc(d.ref)}</td></tr>`;
+    }
+  }
+  const dc = (S.lib.defClasses || []).filter(r => !/^source$/i.test(r[0]));
+  const concl = R.conclusion || `The site was inspected to assess its compliance with ${ver.name || 'the applicable GSDP guidelines'}. The company is asked to submit a corrective and preventive action (CAPA) plan addressing the deficiencies listed above within 30 working days, for assessment by the inspectors. After reviewing the CAPA, the inspection team will conclude on the site's level of compliance.`;
+  return `<div style="font-family:Calibri,Arial,sans-serif;font-size:10.5pt;color:#000">
+  <p style="font-size:8.5pt;color:#555;margin:0">${esc(insp.ref)} · Generated ${new Date().toLocaleString()} with GSDP Inspection Workbench</p>
+  <h1 style="font-size:18pt;margin:8pt 0 4pt;text-align:center">GSDP Inspection Report</h1>
+  <p style="margin:0;font-size:13pt;text-align:center;font-weight:bold">${esc((site.company || site.name || '').toUpperCase())}</p>
+  <p style="margin:0 0 10pt;text-align:center">${p(site.address)}</p>
+  ${sec('Part 1: General information')}
+  <table style="${T}">
+  ${head('Warehouse details')}${row('Name of distributor', esc(site.company))}${row('Contact person', p([site.contact, site.phone && 'Phone: ' + site.phone, site.email].filter(Boolean).join('\n')))}
+  ${head('Inspected site')}${row('Site', esc(site.name))}${row('Address of inspected site', p(site.address))}${row('Facility registration / licence number', esc(site.license))}${site.gps ? row('GPS', esc(site.gps)) : ''}
+  ${head('Inspection details')}${row('Date of inspection', dates)}${row('Inspection reference', esc(insp.ref))}${row('Type of inspection', esc(insp.type))}${row('Inspector(s)', [insName(insp.lead) + ' (lead)', ...insp.team.filter(id => id !== insp.lead).map(insName)].filter(x => x && x !== ' (lead)').join('<br>'))}
+  ${head('Introduction')}${row('References', esc(insp.versionName) + (ver.text ? '<br><span style="font-size:9pt">' + esc(ver.text) + '</span>' : ''))}${row('Brief description of the inspection activities undertaken', p(R.activities))}${row('General information', p([site.activities, R.general].filter(Boolean).join('\n')))}${row('Inspection scope', scope)}${row('Key persons met', (insp.met || []).map(m => esc(m.name) + (m.position ? ', ' + esc(m.position) : '')).join('<br>'))}
+  ${R.past ? row('Previous inspection', p(R.past)) : ''}${R.changes ? row('Changes since the previous inspection', p(R.changes)) : ''}${R.recalls ? row('Recalls and complaints (last 2 years)', p(R.recalls)) : ''}
+  </table>
+  ${sec('Part 2: Brief summary of findings and comments')}
+  ${R.summary ? `<p>${p(R.summary)}</p>` : ''}${part2 || (R.summary ? '' : '<p>No area summaries were written.</p>')}
+  <p style="font-size:9.5pt;color:#333">${st.total} checklist items were in scope and ${st.total - st.open} were assessed (${st.C} compliant, ${st.NA} not applicable). ${st.D} deficiencies were recorded: ${st.Critical} critical, ${st.Major} major and ${st.Other} minor.</p>
+  ${sec('Part 3: List of deficiencies')}
+  <p style="font-size:9pt;margin:0 0 4pt">Each deficiency gives the Requirement, the Evidence seen and the Deficiency (RED).</p>
+  <table style="${T}"><tr><th style="${SH};width:9%">No.</th><th style="${SH}">Deficiency</th><th style="${SH};width:22%">Reference(s)</th></tr>${part3}</table>
+  ${dc.length ? `<h3 style="font-size:11pt;margin:12pt 0 4pt">Definitions</h3>${dc.map(r => `<p style="margin:0 0 4pt;font-size:9.5pt"><b>${esc(r[0])}:</b> ${esc(r[1])}</p>`).join('')}<p style="margin:0 0 4pt;font-size:9.5pt">Classification of a deficiency depends on the assessed risk and may vary with the nature of the products.</p>` : ''}
+  ${sec('Conclusion')}
+  ${R.compliance ? `<p><b>Compliance status:</b> ${esc(R.compliance)}</p>` : ''}<p>${p(concl)}</p>
+  ${R.nextWhen || R.nextFocus ? `<p><b>Next inspection:</b> ${esc([R.nextWhen, R.nextDays && R.nextDays + ' days', R.nextNo && R.nextNo + ' inspectors'].filter(Boolean).join(', '))}${R.nextFocus ? '<br>' + p(R.nextFocus) : ''}</p>` : ''}
+  <p style="margin-top:20pt">Signatures:</p>
+  <table style="${T}">${insp.team.map(id => `<tr><td style="${C};width:40%">${insName(id)}</td><td style="${C};height:28pt"></td><td style="${C};width:20%">Date:</td></tr>`).join('')}</table>
+  ${insp.docs.length || insp.samples.length ? `<h2 style="font-size:13pt;color:#145a74;margin:18pt 0 6pt;page-break-before:always">Annex: Documents reviewed and samples</h2>
+  ${insp.docs.length ? `<table style="${T}"><tr><th style="${H}">Document</th><th style="${H}">Number / version</th><th style="${H}">Date</th></tr>${insp.docs.map(d => `<tr><td style="${C}">${esc(d.name)}</td><td style="${C}">${esc(d.no)}</td><td style="${C}">${esc(fmtDate(d.date))}</td></tr>`).join('')}</table><p></p>` : ''}
+  ${insp.samples.length ? `<table style="${T}"><tr><th style="${H}">Product</th><th style="${H}">Batch</th><th style="${H}">Quantity</th><th style="${H}">Purpose</th></tr>${insp.samples.map(d => `<tr><td style="${C}">${esc(d.product)}</td><td style="${C}">${esc(d.batch)}</td><td style="${C}">${esc(d.qty)}</td><td style="${C}">${esc(d.purpose)}</td></tr>`).join('')}</table>` : ''}` : ''}
+  ${photos.length ? `<h2 style="font-size:13pt;color:#145a74;margin:18pt 0 6pt;page-break-before:always">Annex: Photographs</h2>${photos.map((ph, i) => { const it = insp.items.find(x => x.id === ph.item); return `<p style="page-break-inside:avoid"><img src="${imgSrc(ph)}" width="420" style="max-width:100%"><br><b>Photo ${i + 1}.</b> ${esc(ph.cap || '')}${it ? ' (' + esc(it.code) + ')' : ''}</p>`; }).join('')}` : ''}
+  </div>`;
+}
 function b64utf8(s) { const bytes = new TextEncoder().encode(s); let bin = ''; for (let i = 0; i < bytes.length; i += 0x8000) bin += String.fromCharCode.apply(null, bytes.subarray(i, i + 0x8000)); return btoa(bin); }
 function wrap76(s) { return s.replace(/.{1,76}/g, '$&\r\n'); }
 function exportWord(insp) {
@@ -1034,20 +1138,21 @@ function sheet(rows, widths) { const ws = XLSX.utils.aoa_to_sheet(rows); if (wid
 function exportCapa(insp) {
   if (!xlsxOk()) return;
   const site = S.reg.sites.find(x => x.id === insp.siteId) || insp.siteSnap || {};
-  const rows = [['No.', 'Classification', 'Deficiency', 'Guideline reference', 'GMP element', 'System', 'Repeat', 'Root cause (company)', 'Corrective action (company)', 'Preventive action (company)', 'Responsible', 'Target date', 'Evidence submitted', 'Inspector assessment']];
-  defList(insp).forEach(d => rows.push([d.no, d.cls, d.def || d.q, d.ref, d.el.map(e => e + '. ' + L.el(e)).join('; '), d.sys ? L.sys(d.sys) : '', d.rep ? 'Yes' : '', '', '', '', '', '', '', '']));
+  const red = d => RED ? [d.req, d.ev] : [];
+  const rows = [['No.', 'Classification', ...(RED ? ['Requirement', 'Evidence'] : []), 'Deficiency', 'Guideline reference', 'GMP element', 'System', 'Repeat', 'Root cause (company)', 'Corrective action (company)', 'Preventive action (company)', 'Responsible', 'Target date', 'Evidence submitted', 'Inspector assessment']];
+  defList(insp).forEach(d => rows.push([d.no, RSTYLE === 'gsdp' && d.cls === 'Other' ? 'Minor' : d.cls, ...red(d), d.def || d.q, d.ref, d.el.map(e => e + '. ' + L.el(e)).join('; '), d.sys ? L.sys(d.sys) : '', d.rep ? 'Yes' : '', '', '', '', '', '', '', '']));
   const wb = XLSX.utils.book_new();
-  XLSX.utils.book_append_sheet(wb, sheet([[`Deficiencies: ${site.name}, ${site.company}`], [`Inspection ${insp.ref}, ${fmtDate(insp.dateFrom)} to ${fmtDate(insp.dateTo)}`], [], ...rows], [5, 12, 70, 28, 30, 24, 8, 30, 30, 30, 16, 12, 24, 24]), 'CAPA');
+  XLSX.utils.book_append_sheet(wb, sheet([[`Deficiencies: ${site.name}, ${site.company}`], [`Inspection ${insp.ref}, ${fmtDate(insp.dateFrom)} to ${fmtDate(insp.dateTo)}`], [], ...rows], [7, 12, ...(RED ? [50, 50] : []), 70, 28, 30, 24, 8, 30, 30, 30, 16, 12, 24, 24]), 'CAPA');
   XLSX.writeFile(wb, `CAPA_${fileSafe(insp.ref)}_${fileSafe(site.name)}.xlsx`);
 }
 function exportChecklistXlsx(insp) {
   if (!xlsxOk()) return;
   const lab = {C: 'Compliant', D: 'Deficiency', NA: 'Not applicable'};
-  const rows = [['Code', 'Category', 'GMP item', 'Activity', 'Risk', 'System', 'GMP element(s)', 'Area(s)', 'Reference', 'Citation', 'Result', 'Classification', 'Deficiency statement', 'Notes', 'Answered by', 'Time', 'Photos']];
+  const rows = [['Code', 'Category', 'GMP item', 'Activity', 'Risk', 'System', 'GMP element(s)', 'Area(s)', 'Reference', 'Citation', 'Result', 'Classification', ...(RED ? ['Requirement', 'Evidence'] : []), 'Deficiency statement', 'Notes', 'Answered by', 'Time', 'Photos']];
   for (const it of insp.items) { const r = insp.resp[it.id] || {};
-    rows.push([it.code, it.cat, it.q, L.act(it.act), it.risk, L.sys(it.sys), it.el.map(e => e + '. ' + L.el(e)).join('; '), it.ar.map(L.area).join('; '), it.ref.c, it.ref.t, lab[r.s] || '', r.s === 'D' ? (r.cls || suggestedClass(it.risk)) : '', r.def || '', r.note || '', inspName(r.by), r.ts ? new Date(r.ts).toLocaleString() : '', (insp.photos || []).filter(p => p.item === it.id).length || '']); }
+    rows.push([it.code, it.cat, it.q, L.act(it.act), it.risk, L.sys(it.sys), it.el.map(e => e + '. ' + L.el(e)).join('; '), it.ar.map(L.area).join('; '), it.ref.c, it.ref.t, lab[r.s] || '', r.s === 'D' ? (r.cls || suggestedClass(it.risk)) : '', ...(RED ? [r.s === 'D' ? r.req || '' : '', r.ev || ''] : []), r.def || '', r.note || '', inspName(r.by), r.ts ? new Date(r.ts).toLocaleString() : '', (insp.photos || []).filter(p => p.item === it.id).length || '']); }
   const wb = XLSX.utils.book_new();
-  XLSX.utils.book_append_sheet(wb, sheet(rows, [12, 14, 70, 14, 9, 22, 30, 20, 26, 50, 12, 12, 50, 40, 18, 18, 7]), 'Checklist');
+  XLSX.utils.book_append_sheet(wb, sheet(rows, [12, 14, 70, 14, 9, 22, 30, 20, 26, 50, 12, 12, ...(RED ? [50, 50] : []), 50, 40, 18, 18, 7]), 'Checklist');
   const cov = (t, rs) => [[t, 'Items', 'Compliant', 'Critical', 'Major', 'Other', 'N/A', 'Not covered'], ...rs.map(r => [r.l, r.n, r.C, r.crit, r.maj, r.oth, r.NA, r.n - r.C - r.D - r.NA]), []];
   XLSX.utils.book_append_sheet(wb, sheet([...cov('GMP element', coverageRows(insp, it => it.el, S.lib.elements.map((e, i) => (i + 1) + '. ' + e))), ...cov('System', coverageRows(insp, it => [it.sys], S.lib.systems)), ...cov('Area', coverageRows(insp, it => it.ar, S.lib.areas))], [50, 8, 10, 8, 8, 8, 8, 12]), 'Coverage');
   XLSX.utils.book_append_sheet(wb, sheet([['Document', 'Number', 'Date', 'Item'], ...insp.docs.map(d => [d.name, d.no, d.date, (insp.items.find(i => i.id === d.item) || {}).code || ''])], [50, 20, 12, 14]), 'Documents');
@@ -1084,7 +1189,7 @@ async function importTeamFile(file) {
   if (!mine) { mine = inc; msg = 'Inspection added'; }
   else {
     let n = 0, conflicts = 0;
-    const lab = r => ({s: r.s, by: r.by, ts: r.ts, cls: r.cls, def: r.def});
+    const lab = r => ({s: r.s, by: r.by, ts: r.ts, cls: r.cls, def: r.def, req: r.req, ev: r.ev});
     for (const [k, r] of Object.entries(inc.resp)) {
       const o = mine.resp[k];
       const differ = o && o.s && r.s && (o.s !== r.s || (o.s === 'D' && (o.cls || '') !== (r.cls || ''))) && o.by !== r.by;
